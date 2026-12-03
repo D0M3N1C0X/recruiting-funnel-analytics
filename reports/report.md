@@ -74,5 +74,40 @@ Referrals need the fewest applicants per hire (22.7) and the job board the most 
 
 The base is workforce-cost-model's external recruitment cost per hire by country; the channel costs are illustrative (agency fee 18% of base pay, referral bonus €1,000, adverts per requisition Job board €450, LinkedIn €650). Per hire who stayed, Careers site is the cheapest channel (€4,061) and Agency the dearest (€13,917). FY2026 recruiting cost €4,684,177 in all.
 
+## 4. Would it survive a sceptic?
+
+**Is it composition?** Each comparison repeated within department and level (Cochran-Mantel-Haenszel, 12 tests, Holm-adjusted): 50+ at the CV screen keeps an odds ratio of 0.40 against 0.40 crude, across 29 cells. The other 11 stay within chance. Where people applied does not explain the gap.
+
+**How often does the screen cry wolf?** With gender, age band and career break shuffled across candidates 200 times, so that no real link with selection is left, the screen found a gap in 2.5% of the shuffles - within the 5% it promises. The four-fifths rule on its own flagged something in 50.5%: on groups this small it is a coin toss.
+
+**Could it have seen a gap at all?** The smallest impact ratio each comparison would catch four times in five:
+
+| Stage | Group | Decided | Against | Decided | Impact ratio | Detectable at | Reading |
+|---|---|---:|---|---:|---:|---:|---|
+| CV screen | Women | 16,504 | Men | 15,630 | 0.99 | 0.95 | would see a four-fifths gap |
+| CV screen | 30-49 | 17,420 | Under 30 | 15,371 | 0.99 | 0.95 | would see a four-fifths gap |
+| CV screen | 50+ | 294 | Under 30 | 15,371 | 0.52 | 0.72 | would see only a gap larger than four-fifths |
+| CV screen | No career break | 29,044 | Career break | 4,041 | 0.98 | 0.92 | would see a four-fifths gap |
+| Phone screen | Women | 5,564 | Men | 5,365 | 0.99 | 0.94 | would see a four-fifths gap |
+| Phone screen | Under 30 | 5,250 | 30-49 | 5,934 | 0.98 | 0.94 | would see a four-fifths gap |
+| Phone screen | 50+ | 52 | 30-49 | 5,934 | 0.75 | 0.58 | could not see even a large gap |
+| Phone screen | Career break | 1,391 | No career break | 9,845 | 0.99 | 0.91 | would see a four-fifths gap |
+| Interview | Men | 2,966 | Women | 3,042 | 1.00 | 0.80 | would see a four-fifths gap |
+| Interview | Under 30 | 2,832 | 50+ | 22 | 0.94 | 0.12 | could not see even a large gap |
+| Interview | 30-49 | 3,302 | 50+ | 22 | 0.93 | 0.12 | could not see even a large gap |
+| Interview | No career break | 5,395 | Career break | 761 | 0.88 | 0.73 | would see only a gap larger than four-fifths |
+
+3 comparisons could not have seen even a large gap: a "no gap" there means *not enough data*, not *fair*. They are the ones to pool across quarters before drawing a conclusion.
+
+**How long until a channel can be judged on retention?** Leavers needed before a rate ratio of 1.5 against the other channels is visible (80% power):
+
+| Channel | Leavers this year | Leavers needed | Years of hiring at this volume |
+|---|---:|---:|---:|
+| Careers site | 29 | 59 | 2.0 |
+| Job board | 61 | 79 | 1.3 |
+| LinkedIn | 32 | 60 | 1.9 |
+| Referral | 16 | 53 | 3.3 |
+| Agency | 17 | 54 | 3.2 |
+
 ---
 Synthetic data. Not legal advice.

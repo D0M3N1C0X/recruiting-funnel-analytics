@@ -1,0 +1,13 @@
+stage,group,reference,crude_odds_ratio,mh_odds_ratio,strata,p,p_adjusted,survives
+CV screen,Women,Men,0.980731,0.983855,35,0.503574,1.0,False
+CV screen,30-49,Under 30,0.990289,0.990012,35,0.669528,1.0,False
+CV screen,50+,Under 30,0.402196,0.403778,29,0.0,0.0,True
+CV screen,No career break,Career break,0.974853,0.972863,35,0.438494,1.0,False
+Phone screen,Women,Men,0.982852,0.971844,34,0.490209,1.0,False
+Phone screen,Under 30,30-49,0.946074,0.946048,35,0.155494,1.0,False
+Phone screen,50+,30-49,0.545047,0.536881,18,0.032969,0.362657,False
+Phone screen,Career break,No career break,0.974283,0.972131,34,0.648375,1.0,False
+Interview,Men,Women,0.995752,0.916612,34,0.223389,1.0,False
+Interview,Under 30,50+,0.922979,0.860719,13,1.0,1.0,False
+Interview,30-49,50+,0.919037,0.851879,13,1.0,1.0,False
+Interview,No career break,Career break,0.860187,0.829217,29,0.071653,0.716528,False

@@ -10,6 +10,7 @@ import time
 
 import pandas as pd
 
+import build_brief
 import build_report
 import build_workbook
 import config as C
@@ -17,6 +18,7 @@ import fairness
 import funnel
 import generate
 import report_html
+import robustness
 import sources
 import tool_reference
 
@@ -43,9 +45,16 @@ def main() -> None:
     fs.round(6).to_csv(C.REPORTS / "fairness_screen.csv", index=False)
     opens.round(6).to_csv(C.REPORTS / "where_it_opens.csv", index=False)
     q.round(6).to_csv(C.REPORTS / "channel_quality.csv", index=False)
-    cost.round(2).to_csv(C.REPORTS / "channel_cost.csv")
-    build_report.write(st, lv, plan, ttf, reqs, fs, opens, q, cost)
+    cost.round(4).to_csv(C.REPORTS / "channel_cost.csv")
+    rb = {"stratified": robustness.stratified(apps), "power": robustness.power_table(apps),
+          "false_alarms": robustness.false_alarms(apps), "horizon": robustness.channel_horizon(q)}
+    rb["stratified"].round(6).to_csv(C.REPORTS / "robustness_stratified.csv", index=False)
+    rb["power"].round(6).to_csv(C.REPORTS / "robustness_power.csv", index=False)
+    pd.DataFrame([rb["false_alarms"]]).to_csv(C.REPORTS / "robustness_false_alarms.csv", index=False)
+    rb["horizon"].round(4).to_csv(C.REPORTS / "robustness_channel_horizon.csv", index=False)
+    build_report.write(st, lv, plan, ttf, reqs, fs, opens, q, cost, rb)
     report_html.build()
+    build_brief.build()
     n_cases = tool_reference.write(apps)
     wb = build_workbook.build(apps, reqs)
     print(f"{n_reqs} requisitions, {n_apps} applications -> reports/; workbook ({len(wb.checks)} checks); "

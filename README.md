@@ -7,7 +7,8 @@ lost, whether selection is fair at every stage, and which channels bring people 
 
 [Report](https://d0m3n1c0x.github.io/recruiting-funnel-analytics/) ·
 [Funnel check for your own ATS export](https://d0m3n1c0x.github.io/recruiting-funnel-analytics/tool/) ·
-[Excel model](https://d0m3n1c0x.github.io/recruiting-funnel-analytics/recruiting_funnel.xlsx)
+[Excel model](https://d0m3n1c0x.github.io/recruiting-funnel-analytics/recruiting_funnel.xlsx) ·
+[One-page brief (PDF)](deliverables/brief.pdf)
 
 | Question | Answer |
 |---|---|
@@ -39,6 +40,23 @@ analysis should *not* make.
    person-year of the hires, joined to the employee file; cost per hire from
    [workforce-cost-model](https://github.com/D0M3N1C0X/workforce-cost-model)'s cost per hire by country plus each
    channel's own cost; and cost per hire who stayed.
+
+4. **Would it survive a sceptic?** ([src/robustness.py](src/robustness.py)). The checks a people analytics
+   colleague would ask for next: every comparison repeated *within* department and level (Cochran-Mantel-Haenszel),
+   so a gap cannot be explained away by where people applied; the smallest gap each comparison could have detected
+   (power), so a "no gap" on 22 decisions is read as *not enough data*; the whole screen rerun on 200 shuffles of
+   the data with no bias left in it, to measure how often it raises a false alarm (2.5%, against 5% promised; the
+   four-fifths rule alone, 50.5%); and how many years of hiring each channel needs before it can be judged on
+   retention.
+
+## For the people who will use it
+
+| If you are | Start with |
+|---|---|
+| An HR director or business partner with five minutes | [The one-page brief](deliverables/brief.pdf): three decisions, the caveat each needs, and what the data cannot say yet. Built from the report's numbers on every run; printable on A4 |
+| The person who will run this every quarter | [The playbook](docs/playbook.md): the quarter week by week, who decides what, what to do with each verdict, the questions leaders ask, and seven pitfalls that make the exercise worthless |
+| A people analytics colleague checking the work | [The methodology](docs/methodology.md): every choice, the alternative considered, the robustness checks, and the limits |
+| Putting it into practice | [Templates in English and Italian](templates/): the ATS data request, the quarterly review record (the AI Act deployer's monitoring log), the notice to workers' representatives (AI Act Article 26(7); D.Lgs. 152/1997 art. 1-bis for Italy), and a blind re-review protocol for a flagged CV screen |
 
 ## What it gets right, and what it refuses to say
 
