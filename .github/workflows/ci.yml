@@ -36,7 +36,30 @@ jobs:
         run: python src/run_all.py
       - name: Outputs are unchanged
         run: |
-          git diff --exit-code --stat -- data reports \
+          git diff --exit-code --stat -- data reports tests/fixtures \
             || (echo "::error::Rebuilding changed a committed output - the pipeline is not deterministic" && exit 1)
+      - name: The workbook has the same content
+        run: python src/deterministic.py --check deliverables/recruiting_funnel.xlsx
       - name: Tests
         run: pytest -q
+      - name: The browser tool's JavaScript reproduces Python
+        run: node tests/js/check_engine.mjs
+
+  workbook:
+    # The whole analysis, recalculated by a real spreadsheet engine and checked against Python.
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install LibreOffice and the pipeline
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq --no-install-recommends libreoffice-calc
+          pip install -r requirements.txt
+      - name: Recalculate the workbook
+        run: python src/recalc_libreoffice.py deliverables/recruiting_funnel.xlsx build/
+      - name: Every formula reproduces Python
+        run: python src/check_workbook.py build/recruiting_funnel.xlsx

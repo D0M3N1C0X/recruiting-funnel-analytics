@@ -1,0 +1,120 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Recruiting funnel analytics, FY2026</title>
+<style>
+/* Portfolio identity 1.0 (brand/tokens.css in d0m3n1c0x.github.io): light in the Apple manner, dark in the
+   Revolut manner. System fonts only, so the page loads nothing from other sites. */
+:root{
+  --paper:#ffffff; --paper-2:#f5f5f7; --surface:#ffffff; --ink:#1d1d1f; --ink-soft:#424245; --muted:#6e6e73;
+  --line:#e8e8ed; --line-strong:#d2d2d7; --accent:#0066cc; --accent-2:#5e5ce6; --accent-wash:#eef5fd;
+  --flag:#d70015; --flag-wash:#fdeceb; --ok:#17783a; --ok-wash:#e6f4ea; --warn:#b25000; --warn-wash:#fff4e5;
+  --plate:#ffffff; --plate-edge:#e8e8ed; --shadow:0 1px 2px rgba(0,0,0,.04),0 12px 32px rgba(0,0,0,.06); --glow:none;
+  --font:-apple-system,BlinkMacSystemFont,"SF Pro Text","Inter","Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --display:-apple-system,BlinkMacSystemFont,"SF Pro Display","Inter","Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --mono:ui-monospace,"SF Mono",SFMono-Regular,Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --paper:#000000; --paper-2:#0b0c0f; --surface:#15171c; --ink:#f5f5f7; --ink-soft:#c7c9d1; --muted:#8b8f9a;
+    --line:#23262e; --line-strong:#343844; --accent:#4f8cff; --accent-2:#8b5cf6; --accent-wash:#101b33;
+    --flag:#ff6961; --flag-wash:#331314; --ok:#32d74b; --ok-wash:#0f2a17; --warn:#ffb340; --warn-wash:#2e220c;
+    --plate:#15171c; --plate-edge:#23262e; --shadow:none;
+    --glow:radial-gradient(60% 120% at 90% 0%,rgba(79,140,255,.22),transparent 70%),radial-gradient(40% 100% at 100% 40%,rgba(139,92,246,.18),transparent 70%);
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#000000; --paper-2:#0b0c0f; --surface:#15171c; --ink:#f5f5f7; --ink-soft:#c7c9d1; --muted:#8b8f9a;
+  --line:#23262e; --line-strong:#343844; --accent:#4f8cff; --accent-2:#8b5cf6; --accent-wash:#101b33;
+  --flag:#ff6961; --flag-wash:#331314; --ok:#32d74b; --ok-wash:#0f2a17; --warn:#ffb340; --warn-wash:#2e220c;
+  --plate:#15171c; --plate-edge:#23262e; --shadow:none;
+  --glow:radial-gradient(60% 120% at 90% 0%,rgba(79,140,255,.22),transparent 70%),radial-gradient(40% 100% at 100% 40%,rgba(139,92,246,.18),transparent 70%);
+}
+
+*{box-sizing:border-box}
+body{margin:0; background:var(--paper); color:var(--ink); font-family:var(--font);
+  font-size:17px; line-height:1.6; -webkit-font-smoothing:antialiased; letter-spacing:-.003em}
+.page{padding:0 clamp(1rem,4vw,2rem) 5rem}
+.doc{display:grid; grid-template-columns:minmax(0,1fr); gap:1.4rem; justify-items:center}
+.doc > *{width:100%; max-width:44rem; margin:0}
+.doc > figure, .doc > .table-wrap{max-width:60rem}
+
+h1,h2,h3{font-family:var(--display); text-wrap:balance; margin:0; color:var(--ink)}
+h1{font-size:clamp(2.3rem,6vw,3.6rem); font-weight:700; letter-spacing:-.03em; line-height:1.05}
+h2{font-size:clamp(1.55rem,3.4vw,2.1rem); font-weight:700; letter-spacing:-.02em; line-height:1.15;
+   display:flex; align-items:baseline; gap:.8rem; padding-top:2.75rem; margin-top:1.25rem; border-top:1px solid var(--line)}
+h2 .num{font:600 .8rem/1 var(--font); color:var(--accent); background:var(--accent-wash);
+  padding:.35em .6em; border-radius:999px; font-variant-numeric:tabular-nums; transform:translateY(-.2em)}
+h3{font-size:1.2rem; font-weight:600; letter-spacing:-.01em; padding-top:1rem}
+p{margin:0; color:var(--ink-soft)}
+strong{color:var(--ink); font-weight:600}
+a{color:var(--accent); text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:3px}
+a:hover{text-decoration-thickness:2px}
+a:focus-visible{outline:3px solid var(--accent); outline-offset:3px; border-radius:6px}
+
+.masthead{position:relative; padding:clamp(2.5rem,7vw,5rem) 0 2rem; margin:0 0 .5rem}
+.masthead::before{content:""; position:absolute; inset:0 calc(50% - 50vw); background:var(--glow); z-index:-1; pointer-events:none}
+.eyebrow{font:600 .8rem/1.2 var(--font); letter-spacing:.06em; text-transform:uppercase; color:var(--accent); margin-bottom:1rem}
+dl.meta{display:grid; grid-template-columns:auto 1fr; gap:.5rem 1.4rem; margin:2rem 0 0; font-size:.95rem;
+  padding:1.2rem 1.4rem; background:var(--paper-2); border-radius:18px}
+dl.meta dt{font:600 .72rem/1.6 var(--font); letter-spacing:.06em; text-transform:uppercase; color:var(--muted); padding-top:.2em}
+dl.meta dd{margin:0; color:var(--ink-soft)}
+
+.notice{background:var(--accent-wash); border-radius:18px; padding:1.1rem 1.35rem; font-size:.97rem; color:var(--ink-soft)}
+p.note{font-size:.9rem; color:var(--muted)}
+
+figure{display:flex; flex-direction:column; gap:.7rem}
+figure .plate{background:var(--plate); border:1px solid var(--plate-edge); border-radius:20px; box-shadow:var(--shadow);
+  padding:.4rem; overflow-x:auto}
+figure svg{display:block; width:100%; height:auto; min-width:32rem}
+figcaption{font-size:.85rem; color:var(--muted); padding:0 .4rem}
+
+.table-wrap{overflow-x:auto; border:1px solid var(--line); border-radius:18px; background:var(--surface)}
+table{border-collapse:collapse; width:100%; font-size:.93rem; font-variant-numeric:tabular-nums}
+th,td{padding:.7rem 1rem; text-align:left; border-bottom:1px solid var(--line)}
+thead th{font:600 .72rem/1.3 var(--font); letter-spacing:.05em; text-transform:uppercase; color:var(--muted);
+  background:var(--paper-2); border-bottom:1px solid var(--line-strong); white-space:nowrap}
+tbody tr:last-child td{border-bottom:none}
+td.r,th.r{text-align:right}
+td.r{font-variant-numeric:tabular-nums}
+
+.pill{display:inline-block; padding:.2em .7em; border-radius:999px; font-size:.75rem; font-weight:600; white-space:nowrap}
+.pill.flag{background:var(--flag-wash); color:var(--flag)}
+.pill.ok{background:var(--ok-wash); color:var(--ok)}
+.pill.warn{background:var(--warn-wash); color:var(--warn)}
+ul{margin:0; padding-left:1.2rem; display:grid; gap:.55rem; color:var(--ink-soft)}
+ul li::marker{color:var(--accent)}
+
+code{font-family:var(--mono); font-size:.86em; background:var(--paper-2); color:var(--ink); padding:.12em .4em; border-radius:6px}
+ol{margin:0; padding-left:1.3rem; display:grid; gap:.75rem; color:var(--ink-soft)}
+ol li::marker{color:var(--accent); font-weight:600}
+hr{border:none; height:1px; background:var(--line); margin:1rem 0}
+
+footer.colophon{max-width:44rem; margin:3.5rem auto 0; padding-top:1.25rem; border-top:1px solid var(--line);
+  font-size:.85rem; color:var(--muted)}
+@media (max-width:640px){
+  body{font-size:16px}
+  dl.meta{grid-template-columns:1fr; gap:.15rem}
+  dl.meta dd{margin-bottom:.5rem}
+}
+</style>
+</head><body><main class="page"><article class="doc"><header class="masthead"><p class="eyebrow">Recruiting analytics &middot; one year of the applicant tracking system</p><h1>Recruiting funnel analytics &ndash; report</h1>
+</header>
+<p>One fiscal year of recruiting (July 2025 to June 2026) at the portfolio's organisation: 859 requisitions, 34,819 applications, 859 hires. The hires are the real people of hr-people-analytics' employee file; every other candidate is synthetic, with the effects listed in data/README.md planted.</p>
+<h2><span class="num">01</span><span>The funnel</span></h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table: Stage (1)"><table><thead><tr><th>Stage</th><th class="r">Reached</th><th class="r">Went on</th><th class="r">Rejected</th><th class="r">Withdrew</th><th class="r">Pass rate</th></tr></thead><tbody><tr><td>Applied</td><td class="r">34,819</td><td class="r">34,819</td><td class="r">0</td><td class="r">0</td><td class="r">100.0%</td></tr><tr><td>CV screen</td><td class="r">34,819</td><td class="r">12,288</td><td class="r">20,797</td><td class="r">1,734</td><td class="r">35.3%</td></tr><tr><td>Phone screen</td><td class="r">12,288</td><td class="r">6,581</td><td class="r">4,655</td><td class="r">1,052</td><td class="r">53.6%</td></tr><tr><td>Interview</td><td class="r">6,581</td><td class="r">1,046</td><td class="r">5,110</td><td class="r">425</td><td class="r">15.9%</td></tr><tr><td>Offer</td><td class="r">1,046</td><td class="r">859</td><td class="r">0</td><td class="r">187</td><td class="r">82.1%</td></tr></tbody></table></div>
+<p>The narrowest step is the interview: 15.9% of the candidates who reach it go on. 3,398 candidates withdrew along the way, 9.8% of all applicants: the loss a recruiting team can act on, by moving faster or saying more about the role.</p>
+<p>Applicants per hire by level:</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table: Level (2)"><table><thead><tr><th>Level</th><th class="r">Applicants</th><th class="r">Hires</th><th class="r">Per hire</th></tr></thead><tbody><tr><td>L1</td><td class="r">12,257</td><td class="r">226</td><td class="r">54.2</td></tr><tr><td>L2</td><td class="r">11,764</td><td class="r">243</td><td class="r">48.4</td></tr><tr><td>L3</td><td class="r">6,869</td><td class="r">198</td><td class="r">34.7</td></tr><tr><td>L4</td><td class="r">2,653</td><td class="r">115</td><td class="r">23.1</td></tr><tr><td>L5</td><td class="r">1,060</td><td class="r">60</td><td class="r">17.7</td></tr><tr><td>L6</td><td class="r">216</td><td class="r">17</td><td class="r">12.7</td></tr></tbody></table></div>
+<p><strong>What the plan needs.</strong> The strategic workforce plan asks for 681 hires in FY2027. At this year's yield by department that means attracting about 26,510 applicants, Customer Service the most (7,027).</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table: Department (3)"><table><thead><tr><th>Department</th><th class="r">FY2027 hires</th><th class="r">Applicants per hire</th><th class="r">Applicants needed</th></tr></thead><tbody><tr><td>Customer Service</td><td class="r">143</td><td class="r">49.3</td><td class="r">7,027</td></tr><tr><td>Operations</td><td class="r">150</td><td class="r">42.9</td><td class="r">6,454</td></tr><tr><td>Tech</td><td class="r">159</td><td class="r">32.1</td><td class="r">5,117</td></tr><tr><td>Sales</td><td class="r">103</td><td class="r">36.5</td><td class="r">3,750</td></tr><tr><td>Finance</td><td class="r">66</td><td class="r">30.7</td><td class="r">2,012</td></tr><tr><td>HR</td><td class="r">61</td><td class="r">35.5</td><td class="r">2,150</td></tr></tbody></table></div>
+<p><strong>Time to fill.</strong> Median 40 days from a requisition opening to the hire's start; the slowest cell is Customer Service in DE (129 days). These follow the workforce plan's months by construction: they check the plumbing, not the plan.</p>
+<h2><span class="num">02</span><span>Is selection fair?</span></h2>
+<p>Selection rates at the three stages where the employer decides, for gender, age band and career break: 12 comparisons with the highest group at each stage, adjusted for their number (Holm). Withdrawals are left out: a candidate who withdrew decided, the employer did not.</p>
+<ul><li><strong>Gap: 50+, CV screen.</strong> 19.4% moved on against 37.4% for Under 30: an impact ratio of 0.52, below four-fifths, on 294 decisions, and beyond chance (adjusted p 3e-09).</li><li><strong>Below four-fifths, within chance: 50+, phone screen.</strong> Impact ratio 0.75 on only 52 decisions (adjusted p 0.31). The four-fifths rule alone would flag it; with so few candidates it could be noise. A reason to keep watching, not a finding.</li><li><strong>No gap</strong> in the other 10 comparisons, gender and career break included.</li></ul>
+<p><strong>Where it opens.</strong> Multiplying the stage ratios gives the ratio of overall chances: 50+ candidates are 0.42 times as likely to reach an offer as Under 30. CV screen: 0.52. Phone screen: 0.76. Interview: 1.07. The gap is made at the CV screen, and that is where to look: who screens CVs, against what criteria, and whether a tool ranks them. A flag is a reason to look, not a finding of discrimination: the analysis does not see what candidates bring.</p>
+<p>If a tool does rank or filter CVs, it is a high-risk AI system under the AI Act (Annex III, point 4(a)); the deployer must monitor it in operation (Article 26(5)). This screen, run each quarter, is that monitoring in practice.</p>
+<h2><span class="num">03</span><span>Which channels, at what cost?</span></h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table: Channel (4)"><table><thead><tr><th>Channel</th><th class="r">Applicants</th><th class="r">Hires</th><th class="r">Per hire</th><th class="r">CV pass</th><th class="r">Left by June</th><th class="r">Leavers per person-year</th><th class="r">vs others</th><th>95% interval</th></tr></thead><tbody><tr><td>Careers site</td><td class="r">9,804</td><td class="r">216</td><td class="r">45.4</td><td class="r">35.5%</td><td class="r">29</td><td class="r">0.27</td><td class="r">0.69</td><td>0.46-1.03</td></tr><tr><td>Job board</td><td class="r">12,481</td><td class="r">256</td><td class="r">48.8</td><td class="r">31.4%</td><td class="r">61</td><td class="r">0.47</td><td class="r">1.49</td><td>1.08-2.06</td></tr><tr><td>LinkedIn</td><td class="r">7,257</td><td class="r">184</td><td class="r">39.4</td><td class="r">37.8%</td><td class="r">32</td><td class="r">0.34</td><td class="r">0.93</td><td>0.63-1.38</td></tr><tr><td>Referral</td><td class="r">2,796</td><td class="r">123</td><td class="r">22.7</td><td class="r">55.4%</td><td class="r">16</td><td class="r">0.26</td><td class="r">0.70</td><td>0.42-1.18</td></tr><tr><td>Agency</td><td class="r">2,481</td><td class="r">80</td><td class="r">31.0</td><td class="r">49.8%</td><td class="r">17</td><td class="r">0.45</td><td class="r">1.28</td><td>0.77-2.11</td></tr></tbody></table></div>
+<p>Referrals need the fewest applicants per hire (22.7) and the job board the most (48.8).</p>
+<p><strong>No channel's leaving rate is beyond chance once the five comparisons are adjusted.</strong> Job board hires leave 1.49 times as fast as the others (95% interval before the adjustment, 1.08 to 2.06) and Agency hires leave 1.28 times as fast as the others (95% interval before the adjustment, 0.77 to 2.11). Both are planted in this data, so the direction is right; a year of 859 hires is too few to confirm a channel on retention. The honest reading is a watch item: pool a second year before moving budget on retention grounds.</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table: Channel (5)"><table><thead><tr><th>Channel</th><th class="r">Hires</th><th class="r">Base (cost model)</th><th class="r">Channel cost</th><th class="r">Cost per hire</th><th class="r">Stayed to June</th><th class="r">Per hire who stayed</th></tr></thead><tbody><tr><td>Careers site</td><td class="r">216</td><td class="r">€3,516</td><td class="r">€0</td><td class="r">€3,516</td><td class="r">86.6%</td><td class="r">€4,061</td></tr><tr><td>Job board</td><td class="r">256</td><td class="r">€3,525</td><td class="r">€1,510</td><td class="r">€5,035</td><td class="r">76.2%</td><td class="r">€6,611</td></tr><tr><td>LinkedIn</td><td class="r">184</td><td class="r">€3,462</td><td class="r">€3,035</td><td class="r">€6,496</td><td class="r">82.6%</td><td class="r">€7,864</td></tr><tr><td>Referral</td><td class="r">123</td><td class="r">€3,581</td><td class="r">€1,000</td><td class="r">€4,581</td><td class="r">87.0%</td><td class="r">€5,266</td></tr><tr><td>Agency</td><td class="r">80</td><td class="r">€3,675</td><td class="r">€7,285</td><td class="r">€10,960</td><td class="r">78.8%</td><td class="r">€13,917</td></tr></tbody></table></div>
+<p>The base is workforce-cost-model's external recruitment cost per hire by country; the channel costs are illustrative (agency fee 18% of base pay, referral bonus €1,000, adverts per requisition Job board €450, LinkedIn €650). Per hire who stayed, Careers site is the cheapest channel (€4,061) and Agency the dearest (€13,917). FY2026 recruiting cost €4,684,177 in all.</p>
+<p>Synthetic data. Not legal advice.</p></article><footer class="colophon">Generated from <code>reports/report.md</code> by <code>python3 src/run_all.py</code>. Synthetic data, fixed seed: no real candidate. Not legal advice. Source: <a href="https://github.com/D0M3N1C0X/recruiting-funnel-analytics">recruiting-funnel-analytics</a> · <a href="tool/">funnel check for your own ATS export</a> · <a href="recruiting_funnel.xlsx">Excel model</a>.</footer></main></body></html>

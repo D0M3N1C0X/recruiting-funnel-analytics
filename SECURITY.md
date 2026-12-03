@@ -1,6 +1,6 @@
 # Security
 
-**recruiting-funnel-analytics** is a portfolio project: a recruiting funnel analysis on a **synthetic** applicant tracking system, with a report.
+**recruiting-funnel-analytics** is a portfolio project: a recruiting funnel analysis on a **synthetic** applicant tracking system, with a report, a workbook and a browser tool.
 It holds no real personal data and runs no service.
 
 ## Reporting a problem
@@ -11,6 +11,7 @@ Say what you ran and what happened. It is maintained by one person: expect an an
 
 ## What it is built to withstand
 
+- **The browser tool keeps your file on your machine.** It runs in the page: a file you load is read in your browser and sent nowhere; the page fetches only its own files from the same site, and its Content Security Policy forbids anything else.
 - **The pipeline reads only its own files**: the synthetic ATS and the copies of other portfolio files in `data/source`, each pinned by checksum.
 - **Dependencies are pinned** and the outputs are rebuilt and compared in CI, so a changed package shows up as a
   changed file. CodeQL scans the code and the workflows on every change; Dependabot raises security fixes.
