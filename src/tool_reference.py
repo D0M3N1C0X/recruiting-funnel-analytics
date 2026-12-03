@@ -19,11 +19,12 @@ OUT = C.ROOT / "tests" / "fixtures" / "tool_vectors.json"
 
 
 def _clean(v: object) -> object:
-    if isinstance(v, float) and math.isnan(v):
-        return None
+    """NaN as null, and floats to 12 significant digits: the last bits of a p-value differ between platforms' maths
+    libraries, and the JavaScript check compares to 1e-9, far coarser."""
     if hasattr(v, "item"):
         v = v.item()
-        return None if isinstance(v, float) and math.isnan(v) else v
+    if isinstance(v, float):
+        return None if math.isnan(v) else float(f"{v:.12g}")
     return v
 
 
@@ -41,8 +42,8 @@ def yields(apps: pd.DataFrame, by: str) -> list[dict]:
         passed = int((f[m] > 1).sum())
         rejected = int(((apps.loc[m, "furthest_stage"] == "CV screen") & (apps.loc[m, "outcome"] == "Rejected")).sum())
         out.append({"key": k, "applicants": int(m.sum()), "hires": hires,
-                    "per_hire": int(m.sum()) / hires if hires else None,
-                    "cv_pass_rate": passed / (passed + rejected) if passed + rejected else None})
+                    "per_hire": _clean(int(m.sum()) / hires) if hires else None,
+                    "cv_pass_rate": _clean(passed / (passed + rejected)) if passed + rejected else None})
     return out
 
 

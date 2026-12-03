@@ -22,7 +22,7 @@
       "went_on": 12288,
       "rejected": 20797,
       "withdrew": 1734,
-      "pass_rate": 0.35291076710991126
+      "pass_rate": 0.35291076711
      },
      {
       "stage": "Phone screen",
@@ -30,7 +30,7 @@
       "went_on": 6581,
       "rejected": 4655,
       "withdrew": 1052,
-      "pass_rate": 0.5355631510416666
+      "pass_rate": 0.535563151042
      },
      {
       "stage": "Interview",
@@ -38,7 +38,7 @@
       "went_on": 1046,
       "rejected": 5110,
       "withdrew": 425,
-      "pass_rate": 0.15894240996808995
+      "pass_rate": 0.158942409968
      },
      {
       "stage": "Offer",
@@ -46,7 +46,7 @@
       "went_on": 859,
       "rejected": 0,
       "withdrew": 187,
-      "pass_rate": 0.8212237093690249
+      "pass_rate": 0.821223709369
      }
     ],
     "screen": [
@@ -56,10 +56,10 @@
       "group": "Women",
       "decided": 16504,
       "passed": 6100,
-      "rate": 0.3696073679108095,
+      "rate": 0.369607367911,
       "reference": "Men",
-      "impact_ratio": 0.987852797613877,
-      "p": 0.3994663579774505,
+      "impact_ratio": 0.987852797614,
+      "p": 0.399466357977,
       "p_adjusted": 1.0,
       "verdict": "No gap"
      },
@@ -69,7 +69,7 @@
       "group": "Men",
       "decided": 15630,
       "passed": 5848,
-      "rate": 0.37415227127319256,
+      "rate": 0.374152271273,
       "reference": "Men",
       "impact_ratio": 1.0,
       "p": null,
@@ -82,7 +82,7 @@
       "group": "Under 30",
       "decided": 15371,
       "passed": 5752,
-      "rate": 0.37421117689154904,
+      "rate": 0.374211176892,
       "reference": "Under 30",
       "impact_ratio": 1.0,
       "p": null,
@@ -95,10 +95,10 @@
       "group": "30-49",
       "decided": 17420,
       "passed": 6479,
-      "rate": 0.3719288174512055,
+      "rate": 0.371928817451,
       "reference": "Under 30",
-      "impact_ratio": 0.9939008784844366,
-      "p": 0.6697614806314148,
+      "impact_ratio": 0.993900878484,
+      "p": 0.669761480631,
       "p_adjusted": 1.0,
       "verdict": "No gap"
      },
@@ -108,11 +108,11 @@
       "group": "50+",
       "decided": 294,
       "passed": 57,
-      "rate": 0.19387755102040816,
+      "rate": 0.19387755102,
       "reference": "Under 30",
-      "impact_ratio": 0.5180966336465045,
-      "p": 2.2810870422850226e-10,
-      "p_adjusted": 2.737304450742027e-09,
+      "impact_ratio": 0.518096633647,
+      "p": 2.28108704229e-10,
+      "p_adjusted": 2.73730445074e-09,
       "verdict": "Gap: below four-fifths and beyond chance"
      },
      {
@@ -121,10 +121,10 @@
       "group": "No career break",
       "decided": 29044,
       "passed": 10766,
-      "rate": 0.37067896983886517,
+      "rate": 0.370678969839,
       "reference": "Career break",
-      "impact_ratio": 0.9841745841779593,
-      "p": 0.46250351239829507,
+      "impact_ratio": 0.984174584178,
+      "p": 0.462503512398,
       "p_adjusted": 1.0,
       "verdict": "No gap"
      },
@@ -134,7 +134,7 @@
       "group": "Career break",
       "decided": 4041,
       "passed": 1522,
-      "rate": 0.37663944568176194,
+      "rate": 0.376639445682,
       "reference": "Career break",
       "impact_ratio": 1.0,
       "p": null,
@@ -147,10 +147,10 @@
       "group": "Women",
       "decided": 5564,
       "passed": 3257,
-      "rate": 0.5853702372393961,
+      "rate": 0.585370237239,
       "reference": "Men",
-      "impact_ratio": 0.9928900799207586,
-      "p": 0.6563233241984509,
+      "impact_ratio": 0.992890079921,
+      "p": 0.656323324198,
       "p_adjusted": 1.0,
       "verdict": "No gap"
      },
@@ -160,7 +160,7 @@
       "group": "Men",
       "decided": 5365,
       "passed": 3163,
-      "rate": 0.5895619757688724,
+      "rate": 0.589561975769,
       "reference": "Men",
       "impact_ratio": 1.0,
       "p": null,
@@ -173,10 +173,10 @@
       "group": "Under 30",
       "decided": 5250,
       "passed": 3041,
-      "rate": 0.5792380952380952,
+      "rate": 0.579238095238,
       "reference": "30-49",
-      "impact_ratio": 0.9773098826109914,
-      "p": 0.149527441280721,
+      "impact_ratio": 0.977309882611,
+      "p": 0.149527441281,
       "p_adjusted": 1.0,
       "verdict": "No gap"
      },
@@ -186,7 +186,7 @@
       "group": "30-49",
       "decided": 5934,
       "passed": 3517,
-      "rate": 0.5926862150320189,
+      "rate": 0.592686215032,
       "reference": "30-49",
       "impact_ratio": 1.0,
       "p": null,
@@ -199,11 +199,11 @@
       "group": "50+",
       "decided": 52,
       "passed": 23,
-      "rate": 0.4423076923076923,
+      "rate": 0.442307692308,
       "reference": "30-49",
-      "impact_ratio": 0.7462763281643008,
-      "p": 0.02806754989530233,
-      "p_adjusted": 0.3087430488483256,
+      "impact_ratio": 0.746276328164,
+      "p": 0.0280675498953,
+      "p_adjusted": 0.308743048848,
       "verdict": "Below four-fifths, within chance"
      },
      {
@@ -212,7 +212,7 @@
       "group": "No career break",
       "decided": 9845,
       "passed": 5774,
-      "rate": 0.5864906043676993,
+      "rate": 0.586490604368,
       "reference": "No career break",
       "impact_ratio": 1.0,
       "p": null,
@@ -225,10 +225,10 @@
       "group": "Career break",
       "decided": 1391,
       "passed": 807,
-      "rate": 0.5801581595974119,
+      "rate": 0.580158159597,
       "reference": "No career break",
-      "impact_ratio": 0.9892028197500036,
-      "p": 0.6535833456938808,
+      "impact_ratio": 0.98920281975,
+      "p": 0.653583345694,
       "p_adjusted": 1.0,
       "verdict": "No gap"
      },
@@ -238,7 +238,7 @@
       "group": "Women",
       "decided": 3042,
       "passed": 528,
-      "rate": 0.17357001972386588,
+      "rate": 0.173570019724,
       "reference": "Women",
       "impact_ratio": 1.0,
       "p": null,
@@ -251,10 +251,10 @@
       "group": "Men",
       "decided": 2966,
       "passed": 513,
-      "rate": 0.1729602157788267,
+      "rate": 0.172960215779,
       "reference": "Women",
-      "impact_ratio": 0.9964866977257402,
-      "p": 0.9502141555168695,
+      "impact_ratio": 0.996486697726,
+      "p": 0.950214155517,
       "p_adjusted": 1.0,
       "verdict": "No gap"
      },
@@ -264,10 +264,10 @@
       "group": "Under 30",
       "decided": 2832,
       "passed": 482,
-      "rate": 0.17019774011299435,
+      "rate": 0.170197740113,
       "reference": "50+",
-      "impact_ratio": 0.9360875706214689,
-      "p": 0.8851501116661455,
+      "impact_ratio": 0.936087570621,
+      "p": 0.885150111666,
       "p_adjusted": 1.0,
       "verdict": "No gap"
      },
@@ -277,10 +277,10 @@
       "group": "30-49",
       "decided": 3302,
       "passed": 560,
-      "rate": 0.16959418534221685,
+      "rate": 0.169594185342,
       "reference": "50+",
-      "impact_ratio": 0.9327680193821927,
-      "p": 0.8789919147534941,
+      "impact_ratio": 0.932768019382,
+      "p": 0.878991914753,
       "p_adjusted": 1.0,
       "verdict": "No gap"
      },
@@ -290,7 +290,7 @@
       "group": "50+",
       "decided": 22,
       "passed": 4,
-      "rate": 0.18181818181818182,
+      "rate": 0.181818181818,
       "reference": "50+",
       "impact_ratio": 1.0,
       "p": null,
@@ -303,10 +303,10 @@
       "group": "No career break",
       "decided": 5395,
       "passed": 902,
-      "rate": 0.16719184430027803,
+      "rate": 0.1671918443,
       "reference": "Career break",
-      "impact_ratio": 0.883562454947997,
-      "p": 0.12975534675869976,
+      "impact_ratio": 0.883562454948,
+      "p": 0.129755346759,
       "p_adjusted": 1.0,
       "verdict": "No gap"
      },
@@ -316,7 +316,7 @@
       "group": "Career break",
       "decided": 761,
       "passed": 144,
-      "rate": 0.18922470433639949,
+      "rate": 0.189224704336,
       "reference": "Career break",
       "impact_ratio": 1.0,
       "p": null,
@@ -330,35 +330,35 @@
       "applicants": 2481,
       "hires": 80,
       "per_hire": 31.0125,
-      "cv_pass_rate": 0.4976842105263158
+      "cv_pass_rate": 0.497684210526
      },
      {
       "key": "Careers site",
       "applicants": 9804,
       "hires": 216,
-      "per_hire": 45.388888888888886,
-      "cv_pass_rate": 0.35520240523998714
+      "per_hire": 45.3888888889,
+      "cv_pass_rate": 0.35520240524
      },
      {
       "key": "Job board",
       "applicants": 12481,
       "hires": 256,
       "per_hire": 48.75390625,
-      "cv_pass_rate": 0.31414098775854793
+      "cv_pass_rate": 0.314140987759
      },
      {
       "key": "LinkedIn",
       "applicants": 7257,
       "hires": 184,
-      "per_hire": 39.44021739130435,
-      "cv_pass_rate": 0.3778841967784066
+      "per_hire": 39.4402173913,
+      "cv_pass_rate": 0.377884196778
      },
      {
       "key": "Referral",
       "applicants": 2796,
       "hires": 123,
-      "per_hire": 22.73170731707317,
-      "cv_pass_rate": 0.5535512965050733
+      "per_hire": 22.7317073171,
+      "cv_pass_rate": 0.553551296505
      }
     ],
     "levels": [
@@ -366,43 +366,43 @@
       "key": "L1",
       "applicants": 12257,
       "hires": 226,
-      "per_hire": 54.23451327433628,
-      "cv_pass_rate": 0.3715635738831615
+      "per_hire": 54.2345132743,
+      "cv_pass_rate": 0.371563573883
      },
      {
       "key": "L2",
       "applicants": 11764,
       "hires": 243,
-      "per_hire": 48.41152263374486,
-      "cv_pass_rate": 0.3675786838340486
+      "per_hire": 48.4115226337,
+      "cv_pass_rate": 0.367578683834
      },
      {
       "key": "L3",
       "applicants": 6869,
       "hires": 198,
-      "per_hire": 34.69191919191919,
-      "cv_pass_rate": 0.37626494940202393
+      "per_hire": 34.6919191919,
+      "cv_pass_rate": 0.376264949402
      },
      {
       "key": "L4",
       "applicants": 2653,
       "hires": 115,
-      "per_hire": 23.069565217391304,
-      "cv_pass_rate": 0.3779184804115552
+      "per_hire": 23.0695652174,
+      "cv_pass_rate": 0.377918480412
      },
      {
       "key": "L5",
       "applicants": 1060,
       "hires": 60,
-      "per_hire": 17.666666666666668,
-      "cv_pass_rate": 0.36019900497512436
+      "per_hire": 17.6666666667,
+      "cv_pass_rate": 0.360199004975
      },
      {
       "key": "L6",
       "applicants": 216,
       "hires": 17,
-      "per_hire": 12.705882352941176,
-      "cv_pass_rate": 0.391304347826087
+      "per_hire": 12.7058823529,
+      "cv_pass_rate": 0.391304347826
      }
     ],
     "departments": [
@@ -410,43 +410,43 @@
       "key": "Customer Service",
       "applicants": 13008,
       "hires": 264,
-      "per_hire": 49.27272727272727,
-      "cv_pass_rate": 0.36393176279447603
+      "per_hire": 49.2727272727,
+      "cv_pass_rate": 0.363931762794
      },
      {
       "key": "Finance",
       "applicants": 2824,
       "hires": 92,
-      "per_hire": 30.695652173913043,
-      "cv_pass_rate": 0.3818589025755879
+      "per_hire": 30.6956521739,
+      "cv_pass_rate": 0.381858902576
      },
      {
       "key": "HR",
       "applicants": 2485,
       "hires": 70,
       "per_hire": 35.5,
-      "cv_pass_rate": 0.3827004219409283
+      "cv_pass_rate": 0.382700421941
      },
      {
       "key": "Operations",
       "applicants": 8622,
       "hires": 201,
-      "per_hire": 42.8955223880597,
-      "cv_pass_rate": 0.3730979914790018
+      "per_hire": 42.8955223881,
+      "cv_pass_rate": 0.373097991479
      },
      {
       "key": "Sales",
       "applicants": 3580,
       "hires": 98,
-      "per_hire": 36.53061224489796,
-      "cv_pass_rate": 0.38025271818983253
+      "per_hire": 36.5306122449,
+      "cv_pass_rate": 0.38025271819
      },
      {
       "key": "Tech",
       "applicants": 4300,
       "hires": 134,
-      "per_hire": 32.08955223880597,
-      "cv_pass_rate": 0.36976630963972734
+      "per_hire": 32.0895522388,
+      "cv_pass_rate": 0.36976630964
      }
     ]
    }
@@ -475,7 +475,7 @@
       "went_on": 3714,
       "rejected": 6394,
       "withdrew": 539,
-      "pass_rate": 0.3488306565229642
+      "pass_rate": 0.348830656523
      },
      {
       "stage": "Phone screen",
@@ -483,7 +483,7 @@
       "went_on": 1964,
       "rejected": 1430,
       "withdrew": 320,
-      "pass_rate": 0.5288099084544965
+      "pass_rate": 0.528809908454
      },
      {
       "stage": "Interview",
@@ -491,7 +491,7 @@
       "went_on": 315,
       "rejected": 1516,
       "withdrew": 133,
-      "pass_rate": 0.16038696537678207
+      "pass_rate": 0.160386965377
      },
      {
       "stage": "Offer",
@@ -499,7 +499,7 @@
       "went_on": 264,
       "rejected": 0,
       "withdrew": 51,
-      "pass_rate": 0.8380952380952381
+      "pass_rate": 0.838095238095
      }
     ],
     "screen": [
@@ -509,10 +509,10 @@
       "group": "Women",
       "decided": 5009,
       "passed": 1821,
-      "rate": 0.36354561788780193,
+      "rate": 0.363545617888,
       "reference": "Men",
-      "impact_ratio": 0.9805950186525241,
-      "p": 0.4596527135389299,
+      "impact_ratio": 0.980595018653,
+      "p": 0.459652713539,
       "p_adjusted": 1.0,
       "verdict": "No gap"
      },
@@ -522,7 +522,7 @@
       "group": "Men",
       "decided": 4812,
       "passed": 1784,
-      "rate": 0.370739817123857,
+      "rate": 0.370739817124,
       "reference": "Men",
       "impact_ratio": 1.0,
       "p": null,
@@ -535,10 +535,10 @@
       "group": "Under 30",
       "decided": 4711,
       "passed": 1736,
-      "rate": 0.3684992570579495,
+      "rate": 0.368499257058,
       "reference": "30-49",
-      "impact_ratio": 0.9970494154816414,
-      "p": 0.9100866589403669,
+      "impact_ratio": 0.997049415482,
+      "p": 0.91008665894,
       "p_adjusted": 1.0,
       "verdict": "No gap"
      },
@@ -548,7 +548,7 @@
       "group": "30-49",
       "decided": 5314,
       "passed": 1964,
-      "rate": 0.36958976289047796,
+      "rate": 0.36958976289,
       "reference": "30-49",
       "impact_ratio": 1.0,
       "p": null,
@@ -561,11 +561,11 @@
       "group": "50+",
       "decided": 83,
       "passed": 14,
-      "rate": 0.1686746987951807,
+      "rate": 0.168674698795,
       "reference": "30-49",
-      "impact_ratio": 0.45638357912300936,
-      "p": 0.00016361991356070814,
-      "p_adjusted": 0.0019634389627284977,
+      "impact_ratio": 0.456383579123,
+      "p": 0.000163619913561,
+      "p_adjusted": 0.00196343896273,
       "verdict": "Gap: below four-fifths and beyond chance"
      },
      {
@@ -574,10 +574,10 @@
       "group": "No career break",
       "decided": 8885,
       "passed": 3255,
-      "rate": 0.3663477771525042,
+      "rate": 0.366347777153,
       "reference": "Career break",
-      "impact_ratio": 0.9761292624346681,
-      "p": 0.5423365929778159,
+      "impact_ratio": 0.976129262435,
+      "p": 0.542336592978,
       "p_adjusted": 1.0,
       "verdict": "No gap"
      },
@@ -587,7 +587,7 @@
       "group": "Career break",
       "decided": 1223,
       "passed": 459,
-      "rate": 0.37530662305805396,
+      "rate": 0.375306623058,
       "reference": "Career break",
       "impact_ratio": 1.0,
       "p": null,
@@ -600,7 +600,7 @@
       "group": "Women",
       "decided": 1653,
       "passed": 965,
-      "rate": 0.5837870538415003,
+      "rate": 0.583787053842,
       "reference": "Women",
       "impact_ratio": 1.0,
       "p": null,
@@ -613,10 +613,10 @@
       "group": "Men",
       "decided": 1646,
       "passed": 950,
-      "rate": 0.5771567436208992,
+      "rate": 0.577156743621,
       "reference": "Women",
-      "impact_ratio": 0.988642587777561,
-      "p": 0.6996042026756617,
+      "impact_ratio": 0.988642587778,
+      "p": 0.699604202676,
       "p_adjusted": 1.0,
       "verdict": "No gap"
      },
@@ -626,10 +626,10 @@
       "group": "Under 30",
       "decided": 1593,
       "passed": 914,
-      "rate": 0.5737602008788449,
+      "rate": 0.573760200879,
       "reference": "30-49",
-      "impact_ratio": 0.9820972020790192,
-      "p": 0.5386537381388502,
+      "impact_ratio": 0.982097202079,
+      "p": 0.538653738139,
       "p_adjusted": 1.0,
       "verdict": "No gap"
      },
@@ -639,7 +639,7 @@
       "group": "30-49",
       "decided": 1787,
       "passed": 1044,
-      "rate": 0.5842193620593172,
+      "rate": 0.584219362059,
       "reference": "30-49",
       "impact_ratio": 1.0,
       "p": null,
@@ -652,10 +652,10 @@
       "group": "50+",
       "decided": 14,
       "passed": 6,
-      "rate": 0.42857142857142855,
+      "rate": 0.428571428571,
       "reference": "30-49",
-      "impact_ratio": 0.7335796387520526,
-      "p": 0.23937353815366652,
+      "impact_ratio": 0.733579638752,
+      "p": 0.239373538154,
       "p_adjusted": 1.0,
       "verdict": "Below four-fifths, within chance"
      },
@@ -665,7 +665,7 @@
       "group": "No career break",
       "decided": 2984,
       "passed": 1737,
-      "rate": 0.5821045576407506,
+      "rate": 0.582104557641,
       "reference": "No career break",
       "impact_ratio": 1.0,
       "p": null,
@@ -678,10 +678,10 @@
       "group": "Career break",
       "decided": 410,
       "passed": 227,
-      "rate": 0.5536585365853659,
+      "rate": 0.553658536585,
       "reference": "No career break",
-      "impact_ratio": 0.9511324543297248,
-      "p": 0.27405142749625866,
+      "impact_ratio": 0.95113245433,
+      "p": 0.274051427496,
       "p_adjusted": 1.0,
       "verdict": "No gap"
      },
@@ -691,7 +691,7 @@
       "group": "Women",
       "decided": 902,
       "passed": 173,
-      "rate": 0.1917960088691796,
+      "rate": 0.191796008869,
       "reference": "Women",
       "impact_ratio": 1.0,
       "p": null,
@@ -704,11 +704,11 @@
       "group": "Men",
       "decided": 883,
       "passed": 141,
-      "rate": 0.159682899207248,
+      "rate": 0.159682899207,
       "reference": "Women",
-      "impact_ratio": 0.8325663299707382,
-      "p": 0.07481198827192066,
-      "p_adjusted": 0.8229318709911273,
+      "impact_ratio": 0.832566329971,
+      "p": 0.0748119882719,
+      "p_adjusted": 0.822931870991,
       "verdict": "No gap"
      },
      {
@@ -717,10 +717,10 @@
       "group": "Under 30",
       "decided": 847,
       "passed": 146,
-      "rate": 0.17237308146399055,
+      "rate": 0.172373081464,
       "reference": "30-49",
-      "impact_ratio": 0.9975199625549275,
-      "p": 0.9807246303278304,
+      "impact_ratio": 0.997519962555,
+      "p": 0.980724630328,
       "p_adjusted": 1.0,
       "verdict": "No gap"
      },
@@ -730,7 +730,7 @@
       "group": "30-49",
       "decided": 978,
       "passed": 169,
-      "rate": 0.17280163599182005,
+      "rate": 0.172801635992,
       "reference": "30-49",
       "impact_ratio": 1.0,
       "p": null,
@@ -746,7 +746,7 @@
       "rate": 0.0,
       "reference": "30-49",
       "impact_ratio": 0.0,
-      "p": 0.263208062463457,
+      "p": 0.263208062463,
       "p_adjusted": 1.0,
       "verdict": "Below four-fifths, within chance"
      },
@@ -756,10 +756,10 @@
       "group": "No career break",
       "decided": 1615,
       "passed": 277,
-      "rate": 0.1715170278637771,
+      "rate": 0.171517027864,
       "reference": "Career break",
-      "impact_ratio": 0.9749388952256803,
-      "p": 0.8719015409818895,
+      "impact_ratio": 0.974938895226,
+      "p": 0.871901540982,
       "p_adjusted": 1.0,
       "verdict": "No gap"
      },
@@ -769,7 +769,7 @@
       "group": "Career break",
       "decided": 216,
       "passed": 38,
-      "rate": 0.17592592592592593,
+      "rate": 0.175925925926,
       "reference": "Career break",
       "impact_ratio": 1.0,
       "p": null,
@@ -783,35 +783,35 @@
       "applicants": 798,
       "hires": 32,
       "per_hire": 24.9375,
-      "cv_pass_rate": 0.4960835509138381
+      "cv_pass_rate": 0.496083550914
      },
      {
       "key": "Careers site",
       "applicants": 2982,
       "hires": 69,
-      "per_hire": 43.21739130434783,
-      "cv_pass_rate": 0.35179268725594603
+      "per_hire": 43.2173913043,
+      "cv_pass_rate": 0.351792687256
      },
      {
       "key": "Job board",
       "applicants": 3813,
       "hires": 74,
-      "per_hire": 51.527027027027025,
-      "cv_pass_rate": 0.31255195344970904
+      "per_hire": 51.527027027,
+      "cv_pass_rate": 0.31255195345
      },
      {
       "key": "LinkedIn",
       "applicants": 2174,
       "hires": 47,
-      "per_hire": 46.255319148936174,
-      "cv_pass_rate": 0.3565593464680442
+      "per_hire": 46.2553191489,
+      "cv_pass_rate": 0.356559346468
      },
      {
       "key": "Referral",
       "applicants": 880,
       "hires": 42,
-      "per_hire": 20.952380952380953,
-      "cv_pass_rate": 0.5664670658682635
+      "per_hire": 20.9523809524,
+      "cv_pass_rate": 0.566467065868
      }
     ],
     "levels": [
@@ -819,36 +819,36 @@
       "key": "L1",
       "applicants": 3796,
       "hires": 71,
-      "per_hire": 53.46478873239437,
-      "cv_pass_rate": 0.36484983314794217
+      "per_hire": 53.4647887324,
+      "cv_pass_rate": 0.364849833148
      },
      {
       "key": "L2",
       "applicants": 3534,
       "hires": 72,
-      "per_hire": 49.083333333333336,
-      "cv_pass_rate": 0.36763386180077773
+      "per_hire": 49.0833333333,
+      "cv_pass_rate": 0.367633861801
      },
      {
       "key": "L3",
       "applicants": 2134,
       "hires": 61,
-      "per_hire": 34.98360655737705,
-      "cv_pass_rate": 0.36452719255267024
+      "per_hire": 34.9836065574,
+      "cv_pass_rate": 0.364527192553
      },
      {
       "key": "L4",
       "applicants": 758,
       "hires": 34,
-      "per_hire": 22.294117647058822,
-      "cv_pass_rate": 0.3828016643550624
+      "per_hire": 22.2941176471,
+      "cv_pass_rate": 0.382801664355
      },
      {
       "key": "L5",
       "applicants": 374,
       "hires": 21,
-      "per_hire": 17.80952380952381,
-      "cv_pass_rate": 0.36768802228412256
+      "per_hire": 17.8095238095,
+      "cv_pass_rate": 0.367688022284
      },
      {
       "key": "L6",
@@ -863,43 +863,43 @@
       "key": "Customer Service",
       "applicants": 3783,
       "hires": 77,
-      "per_hire": 49.12987012987013,
-      "cv_pass_rate": 0.3600337268128162
+      "per_hire": 49.1298701299,
+      "cv_pass_rate": 0.360033726813
      },
      {
       "key": "Finance",
       "applicants": 900,
       "hires": 29,
-      "per_hire": 31.03448275862069,
-      "cv_pass_rate": 0.3916083916083916
+      "per_hire": 31.0344827586,
+      "cv_pass_rate": 0.391608391608
      },
      {
       "key": "HR",
       "applicants": 792,
       "hires": 22,
       "per_hire": 36.0,
-      "cv_pass_rate": 0.39947437582128775
+      "cv_pass_rate": 0.399474375821
      },
      {
       "key": "Operations",
       "applicants": 2769,
       "hires": 64,
       "per_hire": 43.265625,
-      "cv_pass_rate": 0.3607738998482549
+      "cv_pass_rate": 0.360773899848
      },
      {
       "key": "Sales",
       "applicants": 1195,
       "hires": 34,
-      "per_hire": 35.14705882352941,
-      "cv_pass_rate": 0.37785588752196836
+      "per_hire": 35.1470588235,
+      "cv_pass_rate": 0.377855887522
      },
      {
       "key": "Tech",
       "applicants": 1208,
       "hires": 38,
-      "per_hire": 31.789473684210527,
-      "cv_pass_rate": 0.3560933448573898
+      "per_hire": 31.7894736842,
+      "cv_pass_rate": 0.356093344857
      }
     ]
    }
@@ -928,7 +928,7 @@
       "went_on": 4657,
       "rejected": 7612,
       "withdrew": 650,
-      "pass_rate": 0.3604768170911061
+      "pass_rate": 0.360476817091
      },
      {
       "stage": "Phone screen",
@@ -936,7 +936,7 @@
       "went_on": 2519,
       "rejected": 1749,
       "withdrew": 389,
-      "pass_rate": 0.540906162765729
+      "pass_rate": 0.540906162766
      },
      {
       "stage": "Interview",
@@ -944,7 +944,7 @@
       "went_on": 382,
       "rejected": 1973,
       "withdrew": 164,
-      "pass_rate": 0.1516474791583962
+      "pass_rate": 0.151647479158
      },
      {
       "stage": "Offer",
@@ -952,7 +952,7 @@
       "went_on": 311,
       "rejected": 0,
       "withdrew": 71,
-      "pass_rate": 0.8141361256544503
+      "pass_rate": 0.814136125654
      }
     ],
     "screen": [
@@ -962,7 +962,7 @@
       "group": "Women",
       "decided": 6070,
       "passed": 2338,
-      "rate": 0.38517298187808896,
+      "rate": 0.385172981878,
       "reference": "Women",
       "impact_ratio": 1.0,
       "p": null,
@@ -975,10 +975,10 @@
       "group": "Men",
       "decided": 5826,
       "passed": 2185,
-      "rate": 0.3750429110882252,
+      "rate": 0.375042911088,
       "reference": "Women",
-      "impact_ratio": 0.9736999445275992,
-      "p": 0.2552136303911503,
+      "impact_ratio": 0.973699944528,
+      "p": 0.255213630391,
       "p_adjusted": 1.0,
       "verdict": "No gap"
      },
@@ -988,7 +988,7 @@
       "group": "Under 30",
       "decided": 5685,
       "passed": 2192,
-      "rate": 0.3855760773966579,
+      "rate": 0.385576077397,
       "reference": "Under 30",
       "impact_ratio": 1.0,
       "p": null,
@@ -1001,10 +1001,10 @@
       "group": "30-49",
       "decided": 6476,
       "passed": 2442,
-      "rate": 0.37708462013588634,
+      "rate": 0.377084620136,
       "reference": "Under 30",
-      "impact_ratio": 0.9779772196498694,
-      "p": 0.3360257010699417,
+      "impact_ratio": 0.97797721965,
+      "p": 0.33602570107,
       "p_adjusted": 1.0,
       "verdict": "No gap"
      },
@@ -1014,11 +1014,11 @@
       "group": "50+",
       "decided": 108,
       "passed": 23,
-      "rate": 0.21296296296296297,
+      "rate": 0.212962962963,
       "reference": "Under 30",
-      "impact_ratio": 0.552324107866991,
-      "p": 0.00025543024954966155,
-      "p_adjusted": 0.0030651629945959383,
+      "impact_ratio": 0.552324107867,
+      "p": 0.00025543024955,
+      "p_adjusted": 0.0030651629946,
       "verdict": "Gap: below four-fifths and beyond chance"
      },
      {
@@ -1027,7 +1027,7 @@
       "group": "No career break",
       "decided": 10771,
       "passed": 4092,
-      "rate": 0.3799090149475443,
+      "rate": 0.379909014948,
       "reference": "No career break",
       "impact_ratio": 1.0,
       "p": null,
@@ -1040,10 +1040,10 @@
       "group": "Career break",
       "decided": 1498,
       "passed": 565,
-      "rate": 0.3771695594125501,
+      "rate": 0.377169559413,
       "reference": "No career break",
-      "impact_ratio": 0.9927891799688605,
-      "p": 0.8377945851993447,
+      "impact_ratio": 0.992789179969,
+      "p": 0.837794585199,
       "p_adjusted": 1.0,
       "verdict": "No gap"
      },
@@ -1053,10 +1053,10 @@
       "group": "Women",
       "decided": 2150,
       "passed": 1261,
-      "rate": 0.5865116279069768,
+      "rate": 0.586511627907,
       "reference": "Men",
-      "impact_ratio": 0.9819514576377091,
-      "p": 0.48053653222740744,
+      "impact_ratio": 0.981951457638,
+      "p": 0.480536532227,
       "p_adjusted": 1.0,
       "verdict": "No gap"
      },
@@ -1066,7 +1066,7 @@
       "group": "Men",
       "decided": 1994,
       "passed": 1191,
-      "rate": 0.5972918756268807,
+      "rate": 0.597291875627,
       "reference": "Men",
       "impact_ratio": 1.0,
       "p": null,
@@ -1079,10 +1079,10 @@
       "group": "Under 30",
       "decided": 1995,
       "passed": 1156,
-      "rate": 0.5794486215538847,
+      "rate": 0.579448621554,
       "reference": "30-49",
-      "impact_ratio": 0.9640346246251251,
-      "p": 0.15274554678859037,
+      "impact_ratio": 0.964034624625,
+      "p": 0.152745546789,
       "p_adjusted": 1.0,
       "verdict": "No gap"
      },
@@ -1092,7 +1092,7 @@
       "group": "30-49",
       "decided": 2251,
       "passed": 1353,
-      "rate": 0.6010661928031986,
+      "rate": 0.601066192803,
       "reference": "30-49",
       "impact_ratio": 1.0,
       "p": null,
@@ -1105,10 +1105,10 @@
       "group": "50+",
       "decided": 22,
       "passed": 10,
-      "rate": 0.45454545454545453,
+      "rate": 0.454545454545,
       "reference": "30-49",
-      "impact_ratio": 0.756231942484714,
-      "p": 0.16276883863820812,
+      "impact_ratio": 0.756231942485,
+      "p": 0.162768838638,
       "p_adjusted": 1.0,
       "verdict": "Below four-fifths, within chance"
      },
@@ -1118,7 +1118,7 @@
       "group": "No career break",
       "decided": 3742,
       "passed": 2220,
-      "rate": 0.5932656333511491,
+      "rate": 0.593265633351,
       "reference": "No career break",
       "impact_ratio": 1.0,
       "p": null,
@@ -1131,10 +1131,10 @@
       "group": "Career break",
       "decided": 526,
       "passed": 299,
-      "rate": 0.5684410646387833,
+      "rate": 0.568441064639,
       "reference": "No career break",
-      "impact_ratio": 0.9581560648100572,
-      "p": 0.2783643446588542,
+      "impact_ratio": 0.95815606481,
+      "p": 0.278364344659,
       "p_adjusted": 1.0,
       "verdict": "No gap"
      },
@@ -1144,7 +1144,7 @@
       "group": "Women",
       "decided": 1174,
       "passed": 198,
-      "rate": 0.1686541737649063,
+      "rate": 0.168654173765,
       "reference": "Women",
       "impact_ratio": 1.0,
       "p": null,
@@ -1159,8 +1159,8 @@
       "passed": 182,
       "rate": 0.1625,
       "reference": "Women",
-      "impact_ratio": 0.963510101010101,
-      "p": 0.6918684586067243,
+      "impact_ratio": 0.96351010101,
+      "p": 0.691868458607,
       "p_adjusted": 1.0,
       "verdict": "No gap"
      },
@@ -1170,10 +1170,10 @@
       "group": "Under 30",
       "decided": 1086,
       "passed": 175,
-      "rate": 0.16114180478821363,
+      "rate": 0.161141804788,
       "reference": "50+",
-      "impact_ratio": 0.7251381215469613,
-      "p": 0.6200913231236158,
+      "impact_ratio": 0.725138121547,
+      "p": 0.620091323124,
       "p_adjusted": 1.0,
       "verdict": "Below four-fifths, within chance"
      },
@@ -1183,10 +1183,10 @@
       "group": "30-49",
       "decided": 1260,
       "passed": 205,
-      "rate": 0.1626984126984127,
+      "rate": 0.162698412698,
       "reference": "50+",
-      "impact_ratio": 0.7321428571428572,
-      "p": 0.6300947376185764,
+      "impact_ratio": 0.732142857143,
+      "p": 0.630094737619,
       "p_adjusted": 1.0,
       "verdict": "Below four-fifths, within chance"
      },
@@ -1196,7 +1196,7 @@
       "group": "50+",
       "decided": 9,
       "passed": 2,
-      "rate": 0.2222222222222222,
+      "rate": 0.222222222222,
       "reference": "50+",
       "impact_ratio": 1.0,
       "p": null,
@@ -1209,11 +1209,11 @@
       "group": "No career break",
       "decided": 2071,
       "passed": 322,
-      "rate": 0.15548044422984067,
+      "rate": 0.15548044423,
       "reference": "Career break",
-      "impact_ratio": 0.7359407693545792,
-      "p": 0.01677632893654794,
-      "p_adjusted": 0.18453961830202734,
+      "impact_ratio": 0.735940769355,
+      "p": 0.0167763289365,
+      "p_adjusted": 0.184539618302,
       "verdict": "Below four-fifths, within chance"
      },
      {
@@ -1222,7 +1222,7 @@
       "group": "Career break",
       "decided": 284,
       "passed": 60,
-      "rate": 0.2112676056338028,
+      "rate": 0.211267605634,
       "reference": "Career break",
       "impact_ratio": 1.0,
       "p": null,
@@ -1236,35 +1236,35 @@
       "applicants": 912,
       "hires": 20,
       "per_hire": 45.6,
-      "cv_pass_rate": 0.4844649021864212
+      "cv_pass_rate": 0.484464902186
      },
      {
       "key": "Careers site",
       "applicants": 3646,
       "hires": 79,
-      "per_hire": 46.151898734177216,
-      "cv_pass_rate": 0.3695023148148148
+      "per_hire": 46.1518987342,
+      "cv_pass_rate": 0.369502314815
      },
      {
       "key": "Job board",
       "applicants": 4647,
       "hires": 95,
-      "per_hire": 48.915789473684214,
-      "cv_pass_rate": 0.3221643649535884
+      "per_hire": 48.9157894737,
+      "cv_pass_rate": 0.322164364954
      },
      {
       "key": "LinkedIn",
       "applicants": 2649,
       "hires": 76,
-      "per_hire": 34.85526315789474,
-      "cv_pass_rate": 0.38979673176564367
+      "per_hire": 34.8552631579,
+      "cv_pass_rate": 0.389796731766
      },
      {
       "key": "Referral",
       "applicants": 1065,
       "hires": 41,
-      "per_hire": 25.975609756097562,
-      "cv_pass_rate": 0.5481335952848723
+      "per_hire": 25.9756097561,
+      "cv_pass_rate": 0.548133595285
      }
     ],
     "levels": [
@@ -1272,42 +1272,42 @@
       "key": "L1",
       "applicants": 5018,
       "hires": 93,
-      "per_hire": 53.956989247311824,
-      "cv_pass_rate": 0.3825193879689793
+      "per_hire": 53.9569892473,
+      "cv_pass_rate": 0.382519387969
      },
      {
       "key": "L2",
       "applicants": 4233,
       "hires": 88,
-      "per_hire": 48.10227272727273,
-      "cv_pass_rate": 0.3680676448644616
+      "per_hire": 48.1022727273,
+      "cv_pass_rate": 0.368067644864
      },
      {
       "key": "L3",
       "applicants": 2520,
       "hires": 73,
-      "per_hire": 34.52054794520548,
-      "cv_pass_rate": 0.39571968107427613
+      "per_hire": 34.5205479452,
+      "cv_pass_rate": 0.395719681074
      },
      {
       "key": "L4",
       "applicants": 742,
       "hires": 32,
       "per_hire": 23.1875,
-      "cv_pass_rate": 0.36671368124118475
+      "cv_pass_rate": 0.366713681241
      },
      {
       "key": "L5",
       "applicants": 304,
       "hires": 18,
-      "per_hire": 16.88888888888889,
-      "cv_pass_rate": 0.3894736842105263
+      "per_hire": 16.8888888889,
+      "cv_pass_rate": 0.389473684211
      },
      {
       "key": "L6",
       "applicants": 102,
       "hires": 7,
-      "per_hire": 14.571428571428571,
+      "per_hire": 14.5714285714,
       "cv_pass_rate": 0.38
      }
     ],
@@ -1316,43 +1316,43 @@
       "key": "Customer Service",
       "applicants": 4564,
       "hires": 90,
-      "per_hire": 50.71111111111111,
-      "cv_pass_rate": 0.3710386305806153
+      "per_hire": 50.7111111111,
+      "cv_pass_rate": 0.371038630581
      },
      {
       "key": "Finance",
       "applicants": 993,
       "hires": 33,
-      "per_hire": 30.09090909090909,
-      "cv_pass_rate": 0.3874734607218684
+      "per_hire": 30.0909090909,
+      "cv_pass_rate": 0.387473460722
      },
      {
       "key": "HR",
       "applicants": 972,
       "hires": 25,
       "per_hire": 38.88,
-      "cv_pass_rate": 0.38244853737811485
+      "cv_pass_rate": 0.382448537378
      },
      {
       "key": "Operations",
       "applicants": 3015,
       "hires": 67,
       "per_hire": 45.0,
-      "cv_pass_rate": 0.3987452073893343
+      "cv_pass_rate": 0.398745207389
      },
      {
       "key": "Sales",
       "applicants": 1361,
       "hires": 34,
-      "per_hire": 40.029411764705884,
-      "cv_pass_rate": 0.3851508120649652
+      "per_hire": 40.0294117647,
+      "cv_pass_rate": 0.385150812065
      },
      {
       "key": "Tech",
       "applicants": 2014,
       "hires": 62,
-      "per_hire": 32.483870967741936,
-      "cv_pass_rate": 0.3611255862428348
+      "per_hire": 32.4838709677,
+      "cv_pass_rate": 0.361125586243
      }
     ]
    }
@@ -1381,7 +1381,7 @@
       "went_on": 4480,
       "rejected": 7830,
       "withdrew": 698,
-      "pass_rate": 0.34440344403444034
+      "pass_rate": 0.344403444034
      },
      {
       "stage": "Phone screen",
@@ -1389,7 +1389,7 @@
       "went_on": 2374,
       "rejected": 1707,
       "withdrew": 399,
-      "pass_rate": 0.5299107142857142
+      "pass_rate": 0.529910714286
      },
      {
       "stage": "Interview",
@@ -1397,7 +1397,7 @@
       "went_on": 329,
       "rejected": 1882,
       "withdrew": 163,
-      "pass_rate": 0.13858466722830665
+      "pass_rate": 0.138584667228
      },
      {
       "stage": "Offer",
@@ -1405,7 +1405,7 @@
       "went_on": 264,
       "rejected": 0,
       "withdrew": 65,
-      "pass_rate": 0.8024316109422492
+      "pass_rate": 0.802431610942
      }
     ],
     "screen": [
@@ -1415,10 +1415,10 @@
       "group": "Women",
       "decided": 7462,
       "passed": 2685,
-      "rate": 0.35982310372554277,
+      "rate": 0.359823103726,
       "reference": "Men",
-      "impact_ratio": 0.965784193872455,
-      "p": 0.16121215729899882,
+      "impact_ratio": 0.965784193872,
+      "p": 0.161212157299,
       "p_adjusted": 1.0,
       "verdict": "No gap"
      },
@@ -1428,7 +1428,7 @@
       "group": "Men",
       "decided": 4477,
       "passed": 1668,
-      "rate": 0.3725709180254635,
+      "rate": 0.372570918025,
       "reference": "Men",
       "impact_ratio": 1.0,
       "p": null,
@@ -1441,7 +1441,7 @@
       "group": "Under 30",
       "decided": 5703,
       "passed": 2089,
-      "rate": 0.36629843941785023,
+      "rate": 0.366298439418,
       "reference": "Under 30",
       "impact_ratio": 1.0,
       "p": null,
@@ -1454,10 +1454,10 @@
       "group": "30-49",
       "decided": 6492,
       "passed": 2368,
-      "rate": 0.3647566235366605,
+      "rate": 0.364756623537,
       "reference": "Under 30",
-      "impact_ratio": 0.9957908205024294,
-      "p": 0.8599701007557257,
+      "impact_ratio": 0.995790820502,
+      "p": 0.859970100756,
       "p_adjusted": 1.0,
       "verdict": "No gap"
      },
@@ -1469,9 +1469,9 @@
       "passed": 23,
       "rate": 0.2,
       "reference": "Under 30",
-      "impact_ratio": 0.5460028721876496,
-      "p": 0.00024087239534470296,
-      "p_adjusted": 0.0028904687441364354,
+      "impact_ratio": 0.546002872188,
+      "p": 0.000240872395345,
+      "p_adjusted": 0.00289046874414,
       "verdict": "Gap: below four-fifths and beyond chance"
      },
      {
@@ -1480,10 +1480,10 @@
       "group": "No career break",
       "decided": 10688,
       "passed": 3876,
-      "rate": 0.3626497005988024,
+      "rate": 0.362649700599,
       "reference": "Career break",
-      "impact_ratio": 0.9738705535947972,
-      "p": 0.44789718884099505,
+      "impact_ratio": 0.973870553595,
+      "p": 0.447897188841,
       "p_adjusted": 1.0,
       "verdict": "No gap"
      },
@@ -1493,7 +1493,7 @@
       "group": "Career break",
       "decided": 1622,
       "passed": 604,
-      "rate": 0.3723797780517879,
+      "rate": 0.372379778052,
       "reference": "Career break",
       "impact_ratio": 1.0,
       "p": null,
@@ -1506,10 +1506,10 @@
       "group": "Women",
       "decided": 2438,
       "passed": 1412,
-      "rate": 0.579163248564397,
+      "rate": 0.579163248564,
       "reference": "Men",
-      "impact_ratio": 0.9836785995572686,
-      "p": 0.5499927492375482,
+      "impact_ratio": 0.983678599557,
+      "p": 0.549992749238,
       "p_adjusted": 1.0,
       "verdict": "No gap"
      },
@@ -1519,7 +1519,7 @@
       "group": "Men",
       "decided": 1532,
       "passed": 902,
-      "rate": 0.5887728459530026,
+      "rate": 0.588772845953,
       "reference": "Men",
       "impact_ratio": 1.0,
       "p": null,
@@ -1532,10 +1532,10 @@
       "group": "Under 30",
       "decided": 1893,
       "passed": 1083,
-      "rate": 0.572107765451664,
+      "rate": 0.572107765452,
       "reference": "30-49",
-      "impact_ratio": 0.9673578610213147,
-      "p": 0.2134422382561224,
+      "impact_ratio": 0.967357861021,
+      "p": 0.213442238256,
       "p_adjusted": 1.0,
       "verdict": "No gap"
      },
@@ -1545,7 +1545,7 @@
       "group": "30-49",
       "decided": 2166,
       "passed": 1281,
-      "rate": 0.5914127423822715,
+      "rate": 0.591412742382,
       "reference": "30-49",
       "impact_ratio": 1.0,
       "p": null,
@@ -1558,10 +1558,10 @@
       "group": "50+",
       "decided": 22,
       "passed": 10,
-      "rate": 0.45454545454545453,
+      "rate": 0.454545454545,
       "reference": "30-49",
-      "impact_ratio": 0.7685756866084734,
-      "p": 0.19405131502109974,
+      "impact_ratio": 0.768575686608,
+      "p": 0.194051315021,
       "p_adjusted": 1.0,
       "verdict": "Below four-fifths, within chance"
      },
@@ -1571,10 +1571,10 @@
       "group": "No career break",
       "decided": 3532,
       "passed": 2054,
-      "rate": 0.5815402038505096,
+      "rate": 0.581540203851,
       "reference": "Career break",
-      "impact_ratio": 0.9977049122310305,
-      "p": 0.9528603011881507,
+      "impact_ratio": 0.997704912231,
+      "p": 0.952860301188,
       "p_adjusted": 1.0,
       "verdict": "No gap"
      },
@@ -1584,7 +1584,7 @@
       "group": "Career break",
       "decided": 549,
       "passed": 320,
-      "rate": 0.5828779599271403,
+      "rate": 0.582877959927,
       "reference": "Career break",
       "impact_ratio": 1.0,
       "p": null,
@@ -1597,10 +1597,10 @@
       "group": "Women",
       "decided": 1310,
       "passed": 186,
-      "rate": 0.14198473282442747,
+      "rate": 0.141984732824,
       "reference": "Men",
-      "impact_ratio": 0.8469089345231695,
-      "p": 0.10499329266079672,
+      "impact_ratio": 0.846908934523,
+      "p": 0.104993292661,
       "p_adjusted": 1.0,
       "verdict": "No gap"
      },
@@ -1610,7 +1610,7 @@
       "group": "Men",
       "decided": 847,
       "passed": 142,
-      "rate": 0.16765053128689492,
+      "rate": 0.167650531287,
       "reference": "Men",
       "impact_ratio": 1.0,
       "p": null,
@@ -1623,7 +1623,7 @@
       "group": "Under 30",
       "decided": 1001,
       "passed": 151,
-      "rate": 0.15084915084915085,
+      "rate": 0.150849150849,
       "reference": "Under 30",
       "impact_ratio": 1.0,
       "p": null,
@@ -1636,10 +1636,10 @@
       "group": "30-49",
       "decided": 1201,
       "passed": 177,
-      "rate": 0.14737718567860117,
+      "rate": 0.147377185679,
       "reference": "Under 30",
-      "impact_ratio": 0.9769838600283428,
-      "p": 0.8197621155899442,
+      "impact_ratio": 0.976983860028,
+      "p": 0.81976211559,
       "p_adjusted": 1.0,
       "verdict": "No gap"
      },
@@ -1649,10 +1649,10 @@
       "group": "50+",
       "decided": 9,
       "passed": 1,
-      "rate": 0.1111111111111111,
+      "rate": 0.111111111111,
       "reference": "Under 30",
-      "impact_ratio": 0.7365710080941869,
-      "p": 0.7399458817765985,
+      "impact_ratio": 0.736571008094,
+      "p": 0.739945881777,
       "p_adjusted": 1.0,
       "verdict": "Below four-fifths, within chance"
      },
@@ -1662,10 +1662,10 @@
       "group": "No career break",
       "decided": 1913,
       "passed": 280,
-      "rate": 0.14636696288552012,
+      "rate": 0.146366962886,
       "reference": "Career break",
-      "impact_ratio": 0.8901501008139794,
-      "p": 0.4151001314752994,
+      "impact_ratio": 0.890150100814,
+      "p": 0.415100131475,
       "p_adjusted": 1.0,
       "verdict": "No gap"
      },
@@ -1675,7 +1675,7 @@
       "group": "Career break",
       "decided": 298,
       "passed": 49,
-      "rate": 0.1644295302013423,
+      "rate": 0.164429530201,
       "reference": "Career break",
       "impact_ratio": 1.0,
       "p": null,
@@ -1689,35 +1689,35 @@
       "applicants": 920,
       "hires": 23,
       "per_hire": 40.0,
-      "cv_pass_rate": 0.4869762174405436
+      "cv_pass_rate": 0.486976217441
      },
      {
       "key": "Careers site",
       "applicants": 3729,
       "hires": 62,
-      "per_hire": 60.145161290322584,
-      "cv_pass_rate": 0.34560906515580736
+      "per_hire": 60.1451612903,
+      "cv_pass_rate": 0.345609065156
      },
      {
       "key": "Job board",
       "applicants": 4647,
       "hires": 87,
-      "per_hire": 53.41379310344828,
-      "cv_pass_rate": 0.3125142466377935
+      "per_hire": 53.4137931034,
+      "cv_pass_rate": 0.312514246638
      },
      {
       "key": "LinkedIn",
       "applicants": 2705,
       "hires": 58,
-      "per_hire": 46.63793103448276,
-      "cv_pass_rate": 0.37079091620986687
+      "per_hire": 46.6379310345,
+      "cv_pass_rate": 0.37079091621
      },
      {
       "key": "Referral",
       "applicants": 1007,
       "hires": 34,
-      "per_hire": 29.61764705882353,
-      "cv_pass_rate": 0.5355648535564853
+      "per_hire": 29.6176470588,
+      "cv_pass_rate": 0.535564853556
      }
     ],
     "levels": [
@@ -1725,43 +1725,43 @@
       "key": "L1",
       "applicants": 4147,
       "hires": 61,
-      "per_hire": 67.98360655737704,
-      "cv_pass_rate": 0.36335799948966574
+      "per_hire": 67.9836065574,
+      "cv_pass_rate": 0.36335799949
      },
      {
       "key": "L2",
       "applicants": 4810,
       "hires": 81,
-      "per_hire": 59.382716049382715,
-      "cv_pass_rate": 0.3652878091486102
+      "per_hire": 59.3827160494,
+      "cv_pass_rate": 0.365287809149
      },
      {
       "key": "L3",
       "applicants": 2490,
       "hires": 58,
-      "per_hire": 42.93103448275862,
-      "cv_pass_rate": 0.3622013651877133
+      "per_hire": 42.9310344828,
+      "cv_pass_rate": 0.362201365188
      },
      {
       "key": "L4",
       "applicants": 982,
       "hires": 35,
-      "per_hire": 28.057142857142857,
-      "cv_pass_rate": 0.3701716738197425
+      "per_hire": 28.0571428571,
+      "cv_pass_rate": 0.37017167382
      },
      {
       "key": "L5",
       "applicants": 476,
       "hires": 22,
-      "per_hire": 21.636363636363637,
-      "cv_pass_rate": 0.34966592427616927
+      "per_hire": 21.6363636364,
+      "cv_pass_rate": 0.349665924276
      },
      {
       "key": "L6",
       "applicants": 103,
       "hires": 7,
-      "per_hire": 14.714285714285714,
-      "cv_pass_rate": 0.3711340206185567
+      "per_hire": 14.7142857143,
+      "cv_pass_rate": 0.371134020619
      }
     ],
     "departments": [
@@ -1769,8 +1769,8 @@
       "key": "Customer Service",
       "applicants": 13008,
       "hires": 264,
-      "per_hire": 49.27272727272727,
-      "cv_pass_rate": 0.36393176279447603
+      "per_hire": 49.2727272727,
+      "cv_pass_rate": 0.363931762794
      }
     ]
    }
@@ -1799,7 +1799,7 @@
       "went_on": 1023,
       "rejected": 1656,
       "withdrew": 145,
-      "pass_rate": 0.36225212464589235
+      "pass_rate": 0.362252124646
      },
      {
       "stage": "Phone screen",
@@ -1807,7 +1807,7 @@
       "went_on": 580,
       "rejected": 359,
       "withdrew": 84,
-      "pass_rate": 0.5669599217986315
+      "pass_rate": 0.566959921799
      },
      {
       "stage": "Interview",
@@ -1815,7 +1815,7 @@
       "went_on": 113,
       "rejected": 432,
       "withdrew": 35,
-      "pass_rate": 0.19482758620689655
+      "pass_rate": 0.194827586207
      },
      {
       "stage": "Offer",
@@ -1823,7 +1823,7 @@
       "went_on": 92,
       "rejected": 0,
       "withdrew": 21,
-      "pass_rate": 0.8141592920353983
+      "pass_rate": 0.814159292035
      }
     ],
     "screen": [
@@ -1833,10 +1833,10 @@
       "group": "Women",
       "decided": 1356,
       "passed": 500,
-      "rate": 0.3687315634218289,
+      "rate": 0.368731563422,
       "reference": "Men",
-      "impact_ratio": 0.9292931102432732,
-      "p": 0.1413000711344189,
+      "impact_ratio": 0.929293110243,
+      "p": 0.141300071134,
       "p_adjusted": 1.0,
       "verdict": "No gap"
      },
@@ -1846,7 +1846,7 @@
       "group": "Men",
       "decided": 1245,
       "passed": 494,
-      "rate": 0.3967871485943775,
+      "rate": 0.396787148594,
       "reference": "Men",
       "impact_ratio": 1.0,
       "p": null,
@@ -1859,7 +1859,7 @@
       "group": "Under 30",
       "decided": 1275,
       "passed": 507,
-      "rate": 0.3976470588235294,
+      "rate": 0.397647058824,
       "reference": "Under 30",
       "impact_ratio": 1.0,
       "p": null,
@@ -1872,10 +1872,10 @@
       "group": "30-49",
       "decided": 1378,
       "passed": 512,
-      "rate": 0.37155297532656023,
+      "rate": 0.371552975327,
       "reference": "Under 30",
-      "impact_ratio": 0.934378784105255,
-      "p": 0.16739280343564275,
+      "impact_ratio": 0.934378784105,
+      "p": 0.167392803436,
       "p_adjusted": 1.0,
       "verdict": "No gap"
      },
@@ -1885,11 +1885,11 @@
       "group": "50+",
       "decided": 26,
       "passed": 4,
-      "rate": 0.15384615384615385,
+      "rate": 0.153846153846,
       "reference": "Under 30",
-      "impact_ratio": 0.38689121529358217,
-      "p": 0.011737187584694098,
-      "p_adjusted": 0.1408462510163292,
+      "impact_ratio": 0.386891215294,
+      "p": 0.0117371875847,
+      "p_adjusted": 0.140846251016,
       "verdict": "Below four-fifths, within chance"
      },
      {
@@ -1898,7 +1898,7 @@
       "group": "No career break",
       "decided": 2349,
       "passed": 899,
-      "rate": 0.38271604938271603,
+      "rate": 0.382716049383,
       "reference": "No career break",
       "impact_ratio": 1.0,
       "p": null,
@@ -1911,10 +1911,10 @@
       "group": "Career break",
       "decided": 330,
       "passed": 124,
-      "rate": 0.37575757575757573,
+      "rate": 0.375757575758,
       "reference": "No career break",
-      "impact_ratio": 0.9818181818181818,
-      "p": 0.8075173602031454,
+      "impact_ratio": 0.981818181818,
+      "p": 0.807517360203,
       "p_adjusted": 1.0,
       "verdict": "No gap"
      },
@@ -1924,10 +1924,10 @@
       "group": "Women",
       "decided": 456,
       "passed": 278,
-      "rate": 0.6096491228070176,
+      "rate": 0.609649122807,
       "reference": "Men",
-      "impact_ratio": 0.952054794520548,
-      "p": 0.33827469150355055,
+      "impact_ratio": 0.952054794521,
+      "p": 0.338274691504,
       "p_adjusted": 1.0,
       "verdict": "No gap"
      },
@@ -1937,7 +1937,7 @@
       "group": "Men",
       "decided": 456,
       "passed": 292,
-      "rate": 0.6403508771929824,
+      "rate": 0.640350877193,
       "reference": "Men",
       "impact_ratio": 1.0,
       "p": null,
@@ -1950,7 +1950,7 @@
       "group": "Under 30",
       "decided": 464,
       "passed": 292,
-      "rate": 0.6293103448275862,
+      "rate": 0.629310344828,
       "reference": "Under 30",
       "impact_ratio": 1.0,
       "p": null,
@@ -1963,10 +1963,10 @@
       "group": "30-49",
       "decided": 471,
       "passed": 286,
-      "rate": 0.6072186836518046,
+      "rate": 0.607218683652,
       "reference": "Under 30",
-      "impact_ratio": 0.9648954425151964,
-      "p": 0.4869341526834011,
+      "impact_ratio": 0.964895442515,
+      "p": 0.486934152683,
       "p_adjusted": 1.0,
       "verdict": "No gap"
      },
@@ -1978,8 +1978,8 @@
       "passed": 2,
       "rate": 0.5,
       "reference": "Under 30",
-      "impact_ratio": 0.7945205479452055,
-      "p": 0.5941442796720183,
+      "impact_ratio": 0.794520547945,
+      "p": 0.594144279672,
       "p_adjusted": 1.0,
       "verdict": "Below four-fifths, within chance"
      },
@@ -1989,7 +1989,7 @@
       "group": "No career break",
       "decided": 825,
       "passed": 515,
-      "rate": 0.6242424242424243,
+      "rate": 0.624242424242,
       "reference": "No career break",
       "impact_ratio": 1.0,
       "p": null,
@@ -2002,10 +2002,10 @@
       "group": "Career break",
       "decided": 114,
       "passed": 65,
-      "rate": 0.5701754385964912,
+      "rate": 0.570175438596,
       "reference": "No career break",
-      "impact_ratio": 0.9133878385283597,
-      "p": 0.26550155011630727,
+      "impact_ratio": 0.913387838528,
+      "p": 0.265501550116,
       "p_adjusted": 1.0,
       "verdict": "No gap"
      },
@@ -2015,10 +2015,10 @@
       "group": "Women",
       "decided": 263,
       "passed": 55,
-      "rate": 0.20912547528517111,
+      "rate": 0.209125475285,
       "reference": "Men",
-      "impact_ratio": 0.9843319784974434,
-      "p": 0.9247500180876875,
+      "impact_ratio": 0.984331978497,
+      "p": 0.924750018088,
       "p_adjusted": 1.0,
       "verdict": "No gap"
      },
@@ -2028,7 +2028,7 @@
       "group": "Men",
       "decided": 273,
       "passed": 58,
-      "rate": 0.21245421245421245,
+      "rate": 0.212454212454,
       "reference": "Men",
       "impact_ratio": 1.0,
       "p": null,
@@ -2041,10 +2041,10 @@
       "group": "Under 30",
       "decided": 278,
       "passed": 54,
-      "rate": 0.19424460431654678,
+      "rate": 0.194244604317,
       "reference": "30-49",
-      "impact_ratio": 0.8724545787099135,
-      "p": 0.415195619023386,
+      "impact_ratio": 0.87245457871,
+      "p": 0.415195619023,
       "p_adjusted": 1.0,
       "verdict": "No gap"
      },
@@ -2054,7 +2054,7 @@
       "group": "30-49",
       "decided": 265,
       "passed": 59,
-      "rate": 0.22264150943396227,
+      "rate": 0.222641509434,
       "reference": "30-49",
       "impact_ratio": 1.0,
       "p": null,
@@ -2070,7 +2070,7 @@
       "rate": 0.0,
       "reference": "30-49",
       "impact_ratio": 0.0,
-      "p": 0.4496280771396562,
+      "p": 0.44962807714,
       "p_adjusted": 1.0,
       "verdict": "Below four-fifths, within chance"
      },
@@ -2080,11 +2080,11 @@
       "group": "No career break",
       "decided": 483,
       "passed": 95,
-      "rate": 0.19668737060041408,
+      "rate": 0.1966873706,
       "reference": "Career break",
-      "impact_ratio": 0.6774787209569818,
-      "p": 0.08688069083497128,
-      "p_adjusted": 0.9556875991846842,
+      "impact_ratio": 0.677478720957,
+      "p": 0.086880690835,
+      "p_adjusted": 0.955687599185,
       "verdict": "Below four-fifths, within chance"
      },
      {
@@ -2093,7 +2093,7 @@
       "group": "Career break",
       "decided": 62,
       "passed": 18,
-      "rate": 0.2903225806451613,
+      "rate": 0.290322580645,
       "reference": "Career break",
       "impact_ratio": 1.0,
       "p": null,
@@ -2107,35 +2107,35 @@
       "applicants": 204,
       "hires": 10,
       "per_hire": 20.4,
-      "cv_pass_rate": 0.5026178010471204
+      "cv_pass_rate": 0.502617801047
      },
      {
       "key": "Careers site",
       "applicants": 807,
       "hires": 18,
-      "per_hire": 44.833333333333336,
-      "cv_pass_rate": 0.3346508563899868
+      "per_hire": 44.8333333333,
+      "cv_pass_rate": 0.33465085639
      },
      {
       "key": "Job board",
       "applicants": 989,
       "hires": 32,
       "per_hire": 30.90625,
-      "cv_pass_rate": 0.3641188959660297
+      "cv_pass_rate": 0.364118895966
      },
      {
       "key": "LinkedIn",
       "applicants": 596,
       "hires": 21,
-      "per_hire": 28.38095238095238,
-      "cv_pass_rate": 0.3591549295774648
+      "per_hire": 28.380952381,
+      "cv_pass_rate": 0.359154929577
      },
      {
       "key": "Referral",
       "applicants": 228,
       "hires": 11,
-      "per_hire": 20.727272727272727,
-      "cv_pass_rate": 0.5753424657534246
+      "per_hire": 20.7272727273,
+      "cv_pass_rate": 0.575342465753
      }
     ],
     "levels": [
@@ -2144,42 +2144,42 @@
       "applicants": 1212,
       "hires": 30,
       "per_hire": 40.4,
-      "cv_pass_rate": 0.36387434554973824
+      "cv_pass_rate": 0.36387434555
      },
      {
       "key": "L2",
       "applicants": 740,
       "hires": 22,
-      "per_hire": 33.63636363636363,
-      "cv_pass_rate": 0.3835227272727273
+      "per_hire": 33.6363636364,
+      "cv_pass_rate": 0.383522727273
      },
      {
       "key": "L3",
       "applicants": 563,
       "hires": 20,
       "per_hire": 28.15,
-      "cv_pass_rate": 0.3902439024390244
+      "cv_pass_rate": 0.390243902439
      },
      {
       "key": "L4",
       "applicants": 240,
       "hires": 14,
-      "per_hire": 17.142857142857142,
-      "cv_pass_rate": 0.4224137931034483
+      "per_hire": 17.1428571429,
+      "cv_pass_rate": 0.422413793103
      },
      {
       "key": "L5",
       "applicants": 45,
       "hires": 4,
       "per_hire": 11.25,
-      "cv_pass_rate": 0.43902439024390244
+      "cv_pass_rate": 0.439024390244
      },
      {
       "key": "L6",
       "applicants": 24,
       "hires": 2,
       "per_hire": 12.0,
-      "cv_pass_rate": 0.5217391304347826
+      "cv_pass_rate": 0.521739130435
      }
     ],
     "departments": [
@@ -2187,8 +2187,8 @@
       "key": "Finance",
       "applicants": 2824,
       "hires": 92,
-      "per_hire": 30.695652173913043,
-      "cv_pass_rate": 0.3818589025755879
+      "per_hire": 30.6956521739,
+      "cv_pass_rate": 0.381858902576
      }
     ]
    }

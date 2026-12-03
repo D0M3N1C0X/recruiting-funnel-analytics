@@ -1,3 +1,5 @@
+<a href="https://d0m3n1c0x.github.io/recruiting-funnel-analytics/"><picture><source media="(prefers-color-scheme: dark)" srcset="site-assets/cover-dark.png"><img alt="Where candidates are lost, and is selection fair? The 50+ impact ratio at the CV screen is 0.52, the one gap; 0 of 10 other comparisons flagged; €13,917 per agency hire who stayed, against €4,061 from the careers site." src="site-assets/cover-light.png" width="100%"></picture></a>
+
 # recruiting-funnel-analytics
 
 **One year of recruiting at a 4,000-person employer, read from its applicant tracking system: where candidates are
