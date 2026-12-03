@@ -1,0 +1,13 @@
+stage,group,decided,reference,reference_decided,impact_ratio,detectable_ratio,reading
+CV screen,Women,16504,Men,15630,0.987853,0.946797,would see a four-fifths gap
+CV screen,30-49,17420,Under 30,15371,0.993901,0.947258,would see a four-fifths gap
+CV screen,50+,294,Under 30,15371,0.518097,0.723145,would see only a gap larger than four-fifths
+CV screen,No career break,29044,Career break,4041,0.984175,0.920919,would see a four-fifths gap
+Phone screen,Women,5564,Men,5365,0.99289,0.940479,would see a four-fifths gap
+Phone screen,Under 30,5250,30-49,5934,0.97731,0.941444,would see a four-fifths gap
+Phone screen,50+,52,30-49,5934,0.746276,0.575114,could not see even a large gap
+Phone screen,Career break,1391,No career break,9845,0.989203,0.910459,would see a four-fifths gap
+Interview,Men,2966,Women,3042,0.996487,0.799911,would see a four-fifths gap
+Interview,Under 30,2832,50+,22,0.936088,0.117623,could not see even a large gap
+Interview,30-49,3302,50+,22,0.932768,0.118366,could not see even a large gap
+Interview,No career break,5395,Career break,761,0.883562,0.727603,would see only a gap larger than four-fifths

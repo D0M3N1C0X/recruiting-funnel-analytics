@@ -20,8 +20,50 @@ def _eur(x: float) -> str:
     return f"€{x:,.0f}"
 
 
+def _robustness(rb: dict, gaps: pd.DataFrame) -> list[str]:
+    """Section 4: the sceptic's questions, answered from robustness.py."""
+    sv, pw, fa, hz = rb["stratified"], rb["power"], rb["false_alarms"], rb["horizon"]
+    kept = sv[sv["survives"]]
+    blind = pw[pw["reading"] == "could not see even a large gap"]
+    lines = [
+        "## 4. Would it survive a sceptic?",
+        "",
+        "**Is it composition?** Each comparison repeated within department and level (Cochran-Mantel-Haenszel, "
+        f"{len(sv)} tests, Holm-adjusted): "
+        + ("; ".join(f"{r.group} at the {_stage(r.stage)} keeps an odds ratio of {r.mh_odds_ratio:.2f} against "
+                     f"{r.crude_odds_ratio:.2f} crude, across {r.strata} cells" for r in kept.itertuples())
+           if len(kept) else "nothing survives")
+        + f". The other {len(sv) - len(kept)} stay within chance. Where people applied does not explain the gap.",
+        "",
+        f"**How often does the screen cry wolf?** With gender, age band and career break shuffled across candidates "
+        f"{fa['shuffles']} times, so that no real link with selection is left, the screen found a gap in "
+        f"{_pct(fa['screen_gap'])} of the shuffles - within the 5% it promises. The four-fifths rule on its own flagged "
+        f"something in {_pct(fa['four_fifths_alone'])}: on groups this small it is a coin toss.",
+        "",
+        "**Could it have seen a gap at all?** The smallest impact ratio each comparison would catch four times in five:",
+        "",
+        "| Stage | Group | Decided | Against | Decided | Impact ratio | Detectable at | Reading |",
+        "|---|---|---:|---|---:|---:|---:|---|",
+        *[f"| {r.stage} | {r.group} | {r.decided:,} | {r.reference} | {r.reference_decided:,} | {r.impact_ratio:.2f} | "
+          + ("-" if r.detectable_ratio != r.detectable_ratio else f"{r.detectable_ratio:.2f}") + f" | {r.reading} |"
+          for r in pw.itertuples()],
+        "",
+        f"{len(blind)} comparisons could not have seen even a large gap: a \"no gap\" there means *not enough data*, "
+        "not *fair*. They are the ones to pool across quarters before drawing a conclusion.",
+        "",
+        "**How long until a channel can be judged on retention?** Leavers needed before a rate ratio of 1.5 against "
+        "the other channels is visible (80% power):",
+        "",
+        "| Channel | Leavers this year | Leavers needed | Years of hiring at this volume |",
+        "|---|---:|---:|---:|",
+        *[f"| {r.source} | {r.leavers_now} | {r.leavers_needed:.0f} | {r.years_of_hiring:.1f} |" for r in hz.itertuples()],
+        "",
+    ]
+    return lines
+
+
 def write(st: pd.DataFrame, lv: pd.DataFrame, plan: pd.DataFrame, ttf: pd.DataFrame, reqs: pd.DataFrame,
-          fs: pd.DataFrame, opens: pd.DataFrame, q: pd.DataFrame, cost: pd.DataFrame) -> str:
+          fs: pd.DataFrame, opens: pd.DataFrame, q: pd.DataFrame, cost: pd.DataFrame, rb: dict | None = None) -> str:
     apps = int(st.iloc[0]["reached"])
     hires = int(lv["hires"].sum())
     leaky = st.iloc[1:].sort_values("pass_rate").iloc[0]
@@ -153,6 +195,7 @@ def write(st: pd.DataFrame, lv: pd.DataFrame, plan: pd.DataFrame, ttf: pd.DataFr
         f"({_eur(cost.loc[dear, 'cost_per_hire_who_stayed'])}). FY2026 recruiting cost {_eur(cost['total'].sum())} in "
         "all.",
         "",
+        *(_robustness(rb, gaps) if rb else []),
         "---",
         "Synthetic data. Not legal advice.",
         "",

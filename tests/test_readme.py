@@ -44,3 +44,10 @@ def test_readme_figures_match_the_report():
         if f"compares {figure} values" in readme:
             continue                                     # the JavaScript check's count, tested above
         assert figure in report or figure in data_readme or figure in derived, figure
+
+
+def test_readme_false_alarm_figures_match():
+    readme = (C.ROOT / "README.md").read_text(encoding="utf-8")
+    fa = pd.read_csv(C.REPORTS / "robustness_false_alarms.csv").iloc[0]
+    assert f"({100 * fa.screen_gap:.1f}%, against 5% promised" in readme
+    assert f"four-fifths rule alone, {100 * fa.four_fifths_alone:.1f}%" in readme

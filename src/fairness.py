@@ -55,8 +55,9 @@ def holm(pvalues: list[float]) -> list[float]:
     return adj
 
 
-def decisions(apps: pd.DataFrame) -> pd.DataFrame:
-    """One row per candidate and stage the employer decided on: passed (1) or rejected (0). Withdrawals dropped."""
+def decisions(apps: pd.DataFrame, extra: tuple[str, ...] = ()) -> pd.DataFrame:
+    """One row per candidate and stage the employer decided on: passed (1) or rejected (0). Withdrawals dropped.
+    ``extra`` columns (department, level, requisition) are carried along for stratified checks."""
     order = {s: i for i, s in enumerate(C.STAGES)}
     f = apps["furthest_stage"].map(order)
     withdrew = apps["outcome"].isin(["Withdrew", "Declined offer"])
@@ -68,7 +69,7 @@ def decisions(apps: pd.DataFrame) -> pd.DataFrame:
         passed = f.loc[at.index] > i
         stopped_by_employer = (f.loc[at.index] == i) & ~withdrew.loc[at.index]
         keep = passed | stopped_by_employer
-        d = at.loc[keep, list(DIMENSIONS)].copy()
+        d = at.loc[keep, [*DIMENSIONS, *extra]].copy()
         d["stage"], d["passed"] = s, passed[keep].astype(int)
         rows.append(d)
     return pd.concat(rows, ignore_index=True)
