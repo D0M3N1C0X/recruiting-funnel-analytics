@@ -42,17 +42,25 @@ def age_band(age: int) -> str:
     return "Under 30" if age < 30 else "30-49" if age < 50 else "50+"
 
 
-def _candidate(rng: np.random.Generator, dept: str, level: str) -> dict:
+def age_mix(hires: list[dict]) -> np.ndarray:
+    """Applicants' age bands: the FY2026 hires' own mix, with 50+ scaled up by 1 / PLANTED_AGE_CV so that, once
+    the CV screen has applied the planted penalty, the candidates left look like the people who were hired."""
+    counts = np.array([sum(age_band(int(h["age"])) == b for h in hires) for b in C.AGE_BANDS], dtype=float)
+    counts[C.AGE_BANDS.index("50+")] /= C.PLANTED_AGE_CV
+    return counts / counts.sum()
+
+
+def _candidate(rng: np.random.Generator, dept: str, ages: np.ndarray) -> dict:
     u = rng.random()
     gender = "X" if u < C.GENDER_NOT_STATED else "F" if rng.random() < C.WOMEN[dept] else "M"
-    band = C.AGE_BANDS[rng.choice(3, p=C.AGE_MIX[level])]
+    band = C.AGE_BANDS[rng.choice(3, p=ages)]
     return {"gender": gender, "age_band": band, "career_break": int(rng.random() < C.CAREER_BREAK[gender]),
             "source": C.SOURCES[rng.choice(len(C.SOURCES), p=C.SOURCE_MIX)]}
 
 
 def _journey(rng: np.random.Generator, cand: dict) -> tuple[str, str]:
     """(furthest stage, how it ended) for a candidate who is not the hire, up to the final pool after interview."""
-    for stage, nxt in (("CV screen", "Phone screen"), ("Phone screen", "Interview"), ("Interview", "Offer")):
+    for stage in ("CV screen", "Phone screen", "Interview"):
         if rng.random() < C.WITHDRAW[stage]:
             return stage, "Withdrew"
         p = C.PASS[stage]
@@ -76,7 +84,9 @@ def generate() -> tuple[list[dict], list[dict]]:
     rng = np.random.default_rng(C.SEED)
     months = hire_months()
     reqs, apps = [], []
-    for k, h in enumerate(load_hires(), start=1):
+    hires = load_hires()
+    ages = age_mix(hires)
+    for k, h in enumerate(hires, start=1):
         dept, level, country = h["department"], h["job_level"], h["country"]
         start = date.fromisoformat(h["hire_date"])
         fill_days = int(round(months[(country, dept)] * 30.4 * math.exp(rng.normal(-0.045, 0.3))))
@@ -89,7 +99,7 @@ def generate() -> tuple[list[dict], list[dict]]:
         n = max(4, int(rng.poisson(C.APPLICANTS[level] * C.DEPT_VOLUME[dept])))
         pool, people = [], []
         for _ in range(n - 1):
-            cand = _candidate(rng, dept, level)
+            cand = _candidate(rng, dept, ages)
             stage, outcome = _journey(rng, cand)
             people.append([cand, stage, outcome])
             if outcome == "Pool":
@@ -128,4 +138,4 @@ def write() -> tuple[int, int]:
 
 
 if __name__ == "__main__":
-    print("requisitions %d, applications %d" % write())
+    print("requisitions {}, applications {}".format(*write()))

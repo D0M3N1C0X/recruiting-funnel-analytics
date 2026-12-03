@@ -15,7 +15,6 @@ import pandas as pd
 import config as C
 
 
-
 def plan_hires() -> pd.Series:
     """strategic-workforce-plan's FY2027 hires by department (base case, average of 2,000 simulations), from the
     copy in data/source, checked against its pinned checksum."""

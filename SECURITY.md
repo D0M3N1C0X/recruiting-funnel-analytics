@@ -1,0 +1,21 @@
+# Security
+
+**recruiting-funnel-analytics** is a portfolio project: a recruiting funnel analysis on a **synthetic** applicant tracking system, with a report.
+It holds no real personal data and runs no service.
+
+## Reporting a problem
+
+Please report it privately, not as a public issue:
+**[Report a vulnerability](https://github.com/D0M3N1C0X/recruiting-funnel-analytics/security/advisories/new)** (the *Security* tab).
+Say what you ran and what happened. It is maintained by one person: expect an answer within a week.
+
+## What it is built to withstand
+
+- **The pipeline reads only its own files**: the synthetic ATS and the copies of other portfolio files in `data/source`, each pinned by checksum.
+- **Dependencies are pinned** and the outputs are rebuilt and compared in CI, so a changed package shows up as a
+  changed file. CodeQL scans the code and the workflows on every change; Dependabot raises security fixes.
+
+## What it does not try to do
+
+- It is not a product to deploy for real employee data without a review of your own: the method is the point.
+- It gives no legal advice.

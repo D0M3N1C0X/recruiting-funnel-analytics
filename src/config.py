@@ -21,7 +21,7 @@ SOURCE_SHA256 = "372723241e92aa3d233c9298f8a0d2e713e72ff8f0c989e24a7bf743fc7da79
 HIRE_MONTHS = DATA / "source" / "swp_hire_months.csv"                                   # strategic-workforce-plan
 HIRE_MONTHS_SHA256 = "2dc071adf150aed455a48ac22861b3e57ff428fcd21210ff6aa6cd966ac55046"   # at commit e8e531a
 SWP_HIRES = DATA / "source" / "swp_hires_fy2027.csv"                                   # strategic-workforce-plan
-SWP_HIRES_SHA256 = "83a866f9c04c50c61e8e7fe28a7ef719833afe3001f08aeae9305f987172edec"   # FY2027 hires by department, at commit e8e531a
+SWP_HIRES_SHA256 = "83a866f9c04c50c61e8e7fe28a7ef719833afe3001f08aeae9305f987172edec"   # FY2027 hires, at e8e531a
 WCM_CONFIG = DATA / "source" / "wcm_config.py.txt"                                     # workforce-cost-model
 WCM_SHA256 = "7a70c7db813539b8cb5600ad6ea172945dde4c80407c73f995dc6fac84ff2fc9"         # at commit bdcfa57
 
@@ -51,8 +51,9 @@ DEPT_VOLUME = {"Customer Service": 1.35, "Operations": 1.10, "Tech": 0.85, "Sale
 WOMEN = {"Customer Service": 0.62, "Operations": 0.42, "Tech": 0.28, "Sales": 0.45, "Finance": 0.52, "HR": 0.72}
 GENDER_NOT_STATED = 0.03
 AGE_BANDS = ["Under 30", "30-49", "50+"]
-AGE_MIX = {"L1": (0.62, 0.32, 0.06), "L2": (0.48, 0.44, 0.08), "L3": (0.30, 0.58, 0.12),
-           "L4": (0.16, 0.66, 0.18), "L5": (0.08, 0.68, 0.24), "L6": (0.04, 0.64, 0.32)}
+# Applicants' ages are not set here: they follow the ages of the people the organisation actually hired in FY2026
+# (generate.age_mix), with the 50+ share raised by exactly what the planted CV screen takes away. Otherwise the
+# real hires, who are young, would make a gap appear at the last stage that nobody planted.
 CAREER_BREAK = {"F": 0.18, "M": 0.06, "X": 0.10}     # a gap of a year or more in the CV
 
 # ---- Channels ----------------------------------------------------------------------------------------------------
