@@ -1,0 +1,2197 @@
+{
+ "source": "data/applications.csv",
+ "cases": [
+  {
+   "name": "all",
+   "filter": null,
+   "expected": {
+    "n": 34819,
+    "hires": 859,
+    "stages": [
+     {
+      "stage": "Applied",
+      "reached": 34819,
+      "went_on": 34819,
+      "rejected": 0,
+      "withdrew": 0,
+      "pass_rate": 1.0
+     },
+     {
+      "stage": "CV screen",
+      "reached": 34819,
+      "went_on": 12288,
+      "rejected": 20797,
+      "withdrew": 1734,
+      "pass_rate": 0.35291076710991126
+     },
+     {
+      "stage": "Phone screen",
+      "reached": 12288,
+      "went_on": 6581,
+      "rejected": 4655,
+      "withdrew": 1052,
+      "pass_rate": 0.5355631510416666
+     },
+     {
+      "stage": "Interview",
+      "reached": 6581,
+      "went_on": 1046,
+      "rejected": 5110,
+      "withdrew": 425,
+      "pass_rate": 0.15894240996808995
+     },
+     {
+      "stage": "Offer",
+      "reached": 1046,
+      "went_on": 859,
+      "rejected": 0,
+      "withdrew": 187,
+      "pass_rate": 0.8212237093690249
+     }
+    ],
+    "screen": [
+     {
+      "stage": "CV screen",
+      "dimension": "gender",
+      "group": "Women",
+      "decided": 16504,
+      "passed": 6100,
+      "rate": 0.3696073679108095,
+      "reference": "Men",
+      "impact_ratio": 0.987852797613877,
+      "p": 0.3994663579774505,
+      "p_adjusted": 1.0,
+      "verdict": "No gap"
+     },
+     {
+      "stage": "CV screen",
+      "dimension": "gender",
+      "group": "Men",
+      "decided": 15630,
+      "passed": 5848,
+      "rate": 0.37415227127319256,
+      "reference": "Men",
+      "impact_ratio": 1.0,
+      "p": null,
+      "p_adjusted": null,
+      "verdict": "No gap"
+     },
+     {
+      "stage": "CV screen",
+      "dimension": "age_band",
+      "group": "Under 30",
+      "decided": 15371,
+      "passed": 5752,
+      "rate": 0.37421117689154904,
+      "reference": "Under 30",
+      "impact_ratio": 1.0,
+      "p": null,
+      "p_adjusted": null,
+      "verdict": "No gap"
+     },
+     {
+      "stage": "CV screen",
+      "dimension": "age_band",
+      "group": "30-49",
+      "decided": 17420,
+      "passed": 6479,
+      "rate": 0.3719288174512055,
+      "reference": "Under 30",
+      "impact_ratio": 0.9939008784844366,
+      "p": 0.6697614806314148,
+      "p_adjusted": 1.0,
+      "verdict": "No gap"
+     },
+     {
+      "stage": "CV screen",
+      "dimension": "age_band",
+      "group": "50+",
+      "decided": 294,
+      "passed": 57,
+      "rate": 0.19387755102040816,
+      "reference": "Under 30",
+      "impact_ratio": 0.5180966336465045,
+      "p": 2.2810870422850226e-10,
+      "p_adjusted": 2.737304450742027e-09,
+      "verdict": "Gap: below four-fifths and beyond chance"
+     },
+     {
+      "stage": "CV screen",
+      "dimension": "career_break",
+      "group": "No career break",
+      "decided": 29044,
+      "passed": 10766,
+      "rate": 0.37067896983886517,
+      "reference": "Career break",
+      "impact_ratio": 0.9841745841779593,
+      "p": 0.46250351239829507,
+      "p_adjusted": 1.0,
+      "verdict": "No gap"
+     },
+     {
+      "stage": "CV screen",
+      "dimension": "career_break",
+      "group": "Career break",
+      "decided": 4041,
+      "passed": 1522,
+      "rate": 0.37663944568176194,
+      "reference": "Career break",
+      "impact_ratio": 1.0,
+      "p": null,
+      "p_adjusted": null,
+      "verdict": "No gap"
+     },
+     {
+      "stage": "Phone screen",
+      "dimension": "gender",
+      "group": "Women",
+      "decided": 5564,
+      "passed": 3257,
+      "rate": 0.5853702372393961,
+      "reference": "Men",
+      "impact_ratio": 0.9928900799207586,
+      "p": 0.6563233241984509,
+      "p_adjusted": 1.0,
+      "verdict": "No gap"
+     },
+     {
+      "stage": "Phone screen",
+      "dimension": "gender",
+      "group": "Men",
+      "decided": 5365,
+      "passed": 3163,
+      "rate": 0.5895619757688724,
+      "reference": "Men",
+      "impact_ratio": 1.0,
+      "p": null,
+      "p_adjusted": null,
+      "verdict": "No gap"
+     },
+     {
+      "stage": "Phone screen",
+      "dimension": "age_band",
+      "group": "Under 30",
+      "decided": 5250,
+      "passed": 3041,
+      "rate": 0.5792380952380952,
+      "reference": "30-49",
+      "impact_ratio": 0.9773098826109914,
+      "p": 0.149527441280721,
+      "p_adjusted": 1.0,
+      "verdict": "No gap"
+     },
+     {
+      "stage": "Phone screen",
+      "dimension": "age_band",
+      "group": "30-49",
+      "decided": 5934,
+      "passed": 3517,
+      "rate": 0.5926862150320189,
+      "reference": "30-49",
+      "impact_ratio": 1.0,
+      "p": null,
+      "p_adjusted": null,
+      "verdict": "No gap"
+     },
+     {
+      "stage": "Phone screen",
+      "dimension": "age_band",
+      "group": "50+",
+      "decided": 52,
+      "passed": 23,
+      "rate": 0.4423076923076923,
+      "reference": "30-49",
+      "impact_ratio": 0.7462763281643008,
+      "p": 0.02806754989530233,
+      "p_adjusted": 0.3087430488483256,
+      "verdict": "Below four-fifths, within chance"
+     },
+     {
+      "stage": "Phone screen",
+      "dimension": "career_break",
+      "group": "No career break",
+      "decided": 9845,
+      "passed": 5774,
+      "rate": 0.5864906043676993,
+      "reference": "No career break",
+      "impact_ratio": 1.0,
+      "p": null,
+      "p_adjusted": null,
+      "verdict": "No gap"
+     },
+     {
+      "stage": "Phone screen",
+      "dimension": "career_break",
+      "group": "Career break",
+      "decided": 1391,
+      "passed": 807,
+      "rate": 0.5801581595974119,
+      "reference": "No career break",
+      "impact_ratio": 0.9892028197500036,
+      "p": 0.6535833456938808,
+      "p_adjusted": 1.0,
+      "verdict": "No gap"
+     },
+     {
+      "stage": "Interview",
+      "dimension": "gender",
+      "group": "Women",
+      "decided": 3042,
+      "passed": 528,
+      "rate": 0.17357001972386588,
+      "reference": "Women",
+      "impact_ratio": 1.0,
+      "p": null,
+      "p_adjusted": null,
+      "verdict": "No gap"
+     },
+     {
+      "stage": "Interview",
+      "dimension": "gender",
+      "group": "Men",
+      "decided": 2966,
+      "passed": 513,
+      "rate": 0.1729602157788267,
+      "reference": "Women",
+      "impact_ratio": 0.9964866977257402,
+      "p": 0.9502141555168695,
+      "p_adjusted": 1.0,
+      "verdict": "No gap"
+     },
+     {
+      "stage": "Interview",
+      "dimension": "age_band",
+      "group": "Under 30",
+      "decided": 2832,
+      "passed": 482,
+      "rate": 0.17019774011299435,
+      "reference": "50+",
+      "impact_ratio": 0.9360875706214689,
+      "p": 0.8851501116661455,
+      "p_adjusted": 1.0,
+      "verdict": "No gap"
+     },
+     {
+      "stage": "Interview",
+      "dimension": "age_band",
+      "group": "30-49",
+      "decided": 3302,
+      "passed": 560,
+      "rate": 0.16959418534221685,
+      "reference": "50+",
+      "impact_ratio": 0.9327680193821927,
+      "p": 0.8789919147534941,
+      "p_adjusted": 1.0,
+      "verdict": "No gap"
+     },
+     {
+      "stage": "Interview",
+      "dimension": "age_band",
+      "group": "50+",
+      "decided": 22,
+      "passed": 4,
+      "rate": 0.18181818181818182,
+      "reference": "50+",
+      "impact_ratio": 1.0,
+      "p": null,
+      "p_adjusted": null,
+      "verdict": "No gap"
+     },
+     {
+      "stage": "Interview",
+      "dimension": "career_break",
+      "group": "No career break",
+      "decided": 5395,
+      "passed": 902,
+      "rate": 0.16719184430027803,
+      "reference": "Career break",
+      "impact_ratio": 0.883562454947997,
+      "p": 0.12975534675869976,
+      "p_adjusted": 1.0,
+      "verdict": "No gap"
+     },
+     {
+      "stage": "Interview",
+      "dimension": "career_break",
+      "group": "Career break",
+      "decided": 761,
+      "passed": 144,
+      "rate": 0.18922470433639949,
+      "reference": "Career break",
+      "impact_ratio": 1.0,
+      "p": null,
+      "p_adjusted": null,
+      "verdict": "No gap"
+     }
+    ],
+    "sources": [
+     {
+      "key": "Agency",
+      "applicants": 2481,
+      "hires": 80,
+      "per_hire": 31.0125,
+      "cv_pass_rate": 0.4976842105263158
+     },
+     {
+      "key": "Careers site",
+      "applicants": 9804,
+      "hires": 216,
+      "per_hire": 45.388888888888886,
+      "cv_pass_rate": 0.35520240523998714
+     },
+     {
+      "key": "Job board",
+      "applicants": 12481,
+      "hires": 256,
+      "per_hire": 48.75390625,
+      "cv_pass_rate": 0.31414098775854793
+     },
+     {
+      "key": "LinkedIn",
+      "applicants": 7257,
+      "hires": 184,
+      "per_hire": 39.44021739130435,
+      "cv_pass_rate": 0.3778841967784066
+     },
+     {
+      "key": "Referral",
+      "applicants": 2796,
+      "hires": 123,
+      "per_hire": 22.73170731707317,
+      "cv_pass_rate": 0.5535512965050733
+     }
+    ],
+    "levels": [
+     {
+      "key": "L1",
+      "applicants": 12257,
+      "hires": 226,
+      "per_hire": 54.23451327433628,
+      "cv_pass_rate": 0.3715635738831615
+     },
+     {
+      "key": "L2",
+      "applicants": 11764,
+      "hires": 243,
+      "per_hire": 48.41152263374486,
+      "cv_pass_rate": 0.3675786838340486
+     },
+     {
+      "key": "L3",
+      "applicants": 6869,
+      "hires": 198,
+      "per_hire": 34.69191919191919,
+      "cv_pass_rate": 0.37626494940202393
+     },
+     {
+      "key": "L4",
+      "applicants": 2653,
+      "hires": 115,
+      "per_hire": 23.069565217391304,
+      "cv_pass_rate": 0.3779184804115552
+     },
+     {
+      "key": "L5",
+      "applicants": 1060,
+      "hires": 60,
+      "per_hire": 17.666666666666668,
+      "cv_pass_rate": 0.36019900497512436
+     },
+     {
+      "key": "L6",
+      "applicants": 216,
+      "hires": 17,
+      "per_hire": 12.705882352941176,
+      "cv_pass_rate": 0.391304347826087
+     }
+    ],
+    "departments": [
+     {
+      "key": "Customer Service",
+      "applicants": 13008,
+      "hires": 264,
+      "per_hire": 49.27272727272727,
+      "cv_pass_rate": 0.36393176279447603
+     },
+     {
+      "key": "Finance",
+      "applicants": 2824,
+      "hires": 92,
+      "per_hire": 30.695652173913043,
+      "cv_pass_rate": 0.3818589025755879
+     },
+     {
+      "key": "HR",
+      "applicants": 2485,
+      "hires": 70,
+      "per_hire": 35.5,
+      "cv_pass_rate": 0.3827004219409283
+     },
+     {
+      "key": "Operations",
+      "applicants": 8622,
+      "hires": 201,
+      "per_hire": 42.8955223880597,
+      "cv_pass_rate": 0.3730979914790018
+     },
+     {
+      "key": "Sales",
+      "applicants": 3580,
+      "hires": 98,
+      "per_hire": 36.53061224489796,
+      "cv_pass_rate": 0.38025271818983253
+     },
+     {
+      "key": "Tech",
+      "applicants": 4300,
+      "hires": 134,
+      "per_hire": 32.08955223880597,
+      "cv_pass_rate": 0.36976630963972734
+     }
+    ]
+   }
+  },
+  {
+   "name": "Italy",
+   "filter": {
+    "column": "country",
+    "value": "IT"
+   },
+   "expected": {
+    "n": 10647,
+    "hires": 264,
+    "stages": [
+     {
+      "stage": "Applied",
+      "reached": 10647,
+      "went_on": 10647,
+      "rejected": 0,
+      "withdrew": 0,
+      "pass_rate": 1.0
+     },
+     {
+      "stage": "CV screen",
+      "reached": 10647,
+      "went_on": 3714,
+      "rejected": 6394,
+      "withdrew": 539,
+      "pass_rate": 0.3488306565229642
+     },
+     {
+      "stage": "Phone screen",
+      "reached": 3714,
+      "went_on": 1964,
+      "rejected": 1430,
+      "withdrew": 320,
+      "pass_rate": 0.5288099084544965
+     },
+     {
+      "stage": "Interview",
+      "reached": 1964,
+      "went_on": 315,
+      "rejected": 1516,
+      "withdrew": 133,
+      "pass_rate": 0.16038696537678207
+     },
+     {
+      "stage": "Offer",
+      "reached": 315,
+      "went_on": 264,
+      "rejected": 0,
+      "withdrew": 51,
+      "pass_rate": 0.8380952380952381
+     }
+    ],
+    "screen": [
+     {
+      "stage": "CV screen",
+      "dimension": "gender",
+      "group": "Women",
+      "decided": 5009,
+      "passed": 1821,
+      "rate": 0.36354561788780193,
+      "reference": "Men",
+      "impact_ratio": 0.9805950186525241,
+      "p": 0.4596527135389299,
+      "p_adjusted": 1.0,
+      "verdict": "No gap"
+     },
+     {
+      "stage": "CV screen",
+      "dimension": "gender",
+      "group": "Men",
+      "decided": 4812,
+      "passed": 1784,
+      "rate": 0.370739817123857,
+      "reference": "Men",
+      "impact_ratio": 1.0,
+      "p": null,
+      "p_adjusted": null,
+      "verdict": "No gap"
+     },
+     {
+      "stage": "CV screen",
+      "dimension": "age_band",
+      "group": "Under 30",
+      "decided": 4711,
+      "passed": 1736,
+      "rate": 0.3684992570579495,
+      "reference": "30-49",
+      "impact_ratio": 0.9970494154816414,
+      "p": 0.9100866589403669,
+      "p_adjusted": 1.0,
+      "verdict": "No gap"
+     },
+     {
+      "stage": "CV screen",
+      "dimension": "age_band",
+      "group": "30-49",
+      "decided": 5314,
+      "passed": 1964,
+      "rate": 0.36958976289047796,
+      "reference": "30-49",
+      "impact_ratio": 1.0,
+      "p": null,
+      "p_adjusted": null,
+      "verdict": "No gap"
+     },
+     {
+      "stage": "CV screen",
+      "dimension": "age_band",
+      "group": "50+",
+      "decided": 83,
+      "passed": 14,
+      "rate": 0.1686746987951807,
+      "reference": "30-49",
+      "impact_ratio": 0.45638357912300936,
+      "p": 0.00016361991356070814,
+      "p_adjusted": 0.0019634389627284977,
+      "verdict": "Gap: below four-fifths and beyond chance"
+     },
+     {
+      "stage": "CV screen",
+      "dimension": "career_break",
+      "group": "No career break",
+      "decided": 8885,
+      "passed": 3255,
+      "rate": 0.3663477771525042,
+      "reference": "Career break",
+      "impact_ratio": 0.9761292624346681,
+      "p": 0.5423365929778159,
+      "p_adjusted": 1.0,
+      "verdict": "No gap"
+     },
+     {
+      "stage": "CV screen",
+      "dimension": "career_break",
+      "group": "Career break",
+      "decided": 1223,
+      "passed": 459,
+      "rate": 0.37530662305805396,
+      "reference": "Career break",
+      "impact_ratio": 1.0,
+      "p": null,
+      "p_adjusted": null,
+      "verdict": "No gap"
+     },
+     {
+      "stage": "Phone screen",
+      "dimension": "gender",
+      "group": "Women",
+      "decided": 1653,
+      "passed": 965,
+      "rate": 0.5837870538415003,
+      "reference": "Women",
+      "impact_ratio": 1.0,
+      "p": null,
+      "p_adjusted": null,
+      "verdict": "No gap"
+     },
+     {
+      "stage": "Phone screen",
+      "dimension": "gender",
+      "group": "Men",
+      "decided": 1646,
+      "passed": 950,
+      "rate": 0.5771567436208992,
+      "reference": "Women",
+      "impact_ratio": 0.988642587777561,
+      "p": 0.6996042026756617,
+      "p_adjusted": 1.0,
+      "verdict": "No gap"
+     },
+     {
+      "stage": "Phone screen",
+      "dimension": "age_band",
+      "group": "Under 30",
+      "decided": 1593,
+      "passed": 914,
+      "rate": 0.5737602008788449,
+      "reference": "30-49",
+      "impact_ratio": 0.9820972020790192,
+      "p": 0.5386537381388502,
+      "p_adjusted": 1.0,
+      "verdict": "No gap"
+     },
+     {
+      "stage": "Phone screen",
+      "dimension": "age_band",
+      "group": "30-49",
+      "decided": 1787,
+      "passed": 1044,
+      "rate": 0.5842193620593172,
+      "reference": "30-49",
+      "impact_ratio": 1.0,
+      "p": null,
+      "p_adjusted": null,
+      "verdict": "No gap"
+     },
+     {
+      "stage": "Phone screen",
+      "dimension": "age_band",
+      "group": "50+",
+      "decided": 14,
+      "passed": 6,
+      "rate": 0.42857142857142855,
+      "reference": "30-49",
+      "impact_ratio": 0.7335796387520526,
+      "p": 0.23937353815366652,
+      "p_adjusted": 1.0,
+      "verdict": "Below four-fifths, within chance"
+     },
+     {
+      "stage": "Phone screen",
+      "dimension": "career_break",
+      "group": "No career break",
+      "decided": 2984,
+      "passed": 1737,
+      "rate": 0.5821045576407506,
+      "reference": "No career break",
+      "impact_ratio": 1.0,
+      "p": null,
+      "p_adjusted": null,
+      "verdict": "No gap"
+     },
+     {
+      "stage": "Phone screen",
+      "dimension": "career_break",
+      "group": "Career break",
+      "decided": 410,
+      "passed": 227,
+      "rate": 0.5536585365853659,
+      "reference": "No career break",
+      "impact_ratio": 0.9511324543297248,
+      "p": 0.27405142749625866,
+      "p_adjusted": 1.0,
+      "verdict": "No gap"
+     },
+     {
+      "stage": "Interview",
+      "dimension": "gender",
+      "group": "Women",
+      "decided": 902,
+      "passed": 173,
+      "rate": 0.1917960088691796,
+      "reference": "Women",
+      "impact_ratio": 1.0,
+      "p": null,
+      "p_adjusted": null,
+      "verdict": "No gap"
+     },
+     {
+      "stage": "Interview",
+      "dimension": "gender",
+      "group": "Men",
+      "decided": 883,
+      "passed": 141,
+      "rate": 0.159682899207248,
+      "reference": "Women",
+      "impact_ratio": 0.8325663299707382,
+      "p": 0.07481198827192066,
+      "p_adjusted": 0.8229318709911273,
+      "verdict": "No gap"
+     },
+     {
+      "stage": "Interview",
+      "dimension": "age_band",
+      "group": "Under 30",
+      "decided": 847,
+      "passed": 146,
+      "rate": 0.17237308146399055,
+      "reference": "30-49",
+      "impact_ratio": 0.9975199625549275,
+      "p": 0.9807246303278304,
+      "p_adjusted": 1.0,
+      "verdict": "No gap"
+     },
+     {
+      "stage": "Interview",
+      "dimension": "age_band",
+      "group": "30-49",
+      "decided": 978,
+      "passed": 169,
+      "rate": 0.17280163599182005,
+      "reference": "30-49",
+      "impact_ratio": 1.0,
+      "p": null,
+      "p_adjusted": null,
+      "verdict": "No gap"
+     },
+     {
+      "stage": "Interview",
+      "dimension": "age_band",
+      "group": "50+",
+      "decided": 6,
+      "passed": 0,
+      "rate": 0.0,
+      "reference": "30-49",
+      "impact_ratio": 0.0,
+      "p": 0.263208062463457,
+      "p_adjusted": 1.0,
+      "verdict": "Below four-fifths, within chance"
+     },
+     {
+      "stage": "Interview",
+      "dimension": "career_break",
+      "group": "No career break",
+      "decided": 1615,
+      "passed": 277,
+      "rate": 0.1715170278637771,
+      "reference": "Career break",
+      "impact_ratio": 0.9749388952256803,
+      "p": 0.8719015409818895,
+      "p_adjusted": 1.0,
+      "verdict": "No gap"
+     },
+     {
+      "stage": "Interview",
+      "dimension": "career_break",
+      "group": "Career break",
+      "decided": 216,
+      "passed": 38,
+      "rate": 0.17592592592592593,
+      "reference": "Career break",
+      "impact_ratio": 1.0,
+      "p": null,
+      "p_adjusted": null,
+      "verdict": "No gap"
+     }
+    ],
+    "sources": [
+     {
+      "key": "Agency",
+      "applicants": 798,
+      "hires": 32,
+      "per_hire": 24.9375,
+      "cv_pass_rate": 0.4960835509138381
+     },
+     {
+      "key": "Careers site",
+      "applicants": 2982,
+      "hires": 69,
+      "per_hire": 43.21739130434783,
+      "cv_pass_rate": 0.35179268725594603
+     },
+     {
+      "key": "Job board",
+      "applicants": 3813,
+      "hires": 74,
+      "per_hire": 51.527027027027025,
+      "cv_pass_rate": 0.31255195344970904
+     },
+     {
+      "key": "LinkedIn",
+      "applicants": 2174,
+      "hires": 47,
+      "per_hire": 46.255319148936174,
+      "cv_pass_rate": 0.3565593464680442
+     },
+     {
+      "key": "Referral",
+      "applicants": 880,
+      "hires": 42,
+      "per_hire": 20.952380952380953,
+      "cv_pass_rate": 0.5664670658682635
+     }
+    ],
+    "levels": [
+     {
+      "key": "L1",
+      "applicants": 3796,
+      "hires": 71,
+      "per_hire": 53.46478873239437,
+      "cv_pass_rate": 0.36484983314794217
+     },
+     {
+      "key": "L2",
+      "applicants": 3534,
+      "hires": 72,
+      "per_hire": 49.083333333333336,
+      "cv_pass_rate": 0.36763386180077773
+     },
+     {
+      "key": "L3",
+      "applicants": 2134,
+      "hires": 61,
+      "per_hire": 34.98360655737705,
+      "cv_pass_rate": 0.36452719255267024
+     },
+     {
+      "key": "L4",
+      "applicants": 758,
+      "hires": 34,
+      "per_hire": 22.294117647058822,
+      "cv_pass_rate": 0.3828016643550624
+     },
+     {
+      "key": "L5",
+      "applicants": 374,
+      "hires": 21,
+      "per_hire": 17.80952380952381,
+      "cv_pass_rate": 0.36768802228412256
+     },
+     {
+      "key": "L6",
+      "applicants": 51,
+      "hires": 5,
+      "per_hire": 10.2,
+      "cv_pass_rate": 0.4375
+     }
+    ],
+    "departments": [
+     {
+      "key": "Customer Service",
+      "applicants": 3783,
+      "hires": 77,
+      "per_hire": 49.12987012987013,
+      "cv_pass_rate": 0.3600337268128162
+     },
+     {
+      "key": "Finance",
+      "applicants": 900,
+      "hires": 29,
+      "per_hire": 31.03448275862069,
+      "cv_pass_rate": 0.3916083916083916
+     },
+     {
+      "key": "HR",
+      "applicants": 792,
+      "hires": 22,
+      "per_hire": 36.0,
+      "cv_pass_rate": 0.39947437582128775
+     },
+     {
+      "key": "Operations",
+      "applicants": 2769,
+      "hires": 64,
+      "per_hire": 43.265625,
+      "cv_pass_rate": 0.3607738998482549
+     },
+     {
+      "key": "Sales",
+      "applicants": 1195,
+      "hires": 34,
+      "per_hire": 35.14705882352941,
+      "cv_pass_rate": 0.37785588752196836
+     },
+     {
+      "key": "Tech",
+      "applicants": 1208,
+      "hires": 38,
+      "per_hire": 31.789473684210527,
+      "cv_pass_rate": 0.3560933448573898
+     }
+    ]
+   }
+  },
+  {
+   "name": "Poland",
+   "filter": {
+    "column": "country",
+    "value": "PL"
+   },
+   "expected": {
+    "n": 12919,
+    "hires": 311,
+    "stages": [
+     {
+      "stage": "Applied",
+      "reached": 12919,
+      "went_on": 12919,
+      "rejected": 0,
+      "withdrew": 0,
+      "pass_rate": 1.0
+     },
+     {
+      "stage": "CV screen",
+      "reached": 12919,
+      "went_on": 4657,
+      "rejected": 7612,
+      "withdrew": 650,
+      "pass_rate": 0.3604768170911061
+     },
+     {
+      "stage": "Phone screen",
+      "reached": 4657,
+      "went_on": 2519,
+      "rejected": 1749,
+      "withdrew": 389,
+      "pass_rate": 0.540906162765729
+     },
+     {
+      "stage": "Interview",
+      "reached": 2519,
+      "went_on": 382,
+      "rejected": 1973,
+      "withdrew": 164,
+      "pass_rate": 0.1516474791583962
+     },
+     {
+      "stage": "Offer",
+      "reached": 382,
+      "went_on": 311,
+      "rejected": 0,
+      "withdrew": 71,
+      "pass_rate": 0.8141361256544503
+     }
+    ],
+    "screen": [
+     {
+      "stage": "CV screen",
+      "dimension": "gender",
+      "group": "Women",
+      "decided": 6070,
+      "passed": 2338,
+      "rate": 0.38517298187808896,
+      "reference": "Women",
+      "impact_ratio": 1.0,
+      "p": null,
+      "p_adjusted": null,
+      "verdict": "No gap"
+     },
+     {
+      "stage": "CV screen",
+      "dimension": "gender",
+      "group": "Men",
+      "decided": 5826,
+      "passed": 2185,
+      "rate": 0.3750429110882252,
+      "reference": "Women",
+      "impact_ratio": 0.9736999445275992,
+      "p": 0.2552136303911503,
+      "p_adjusted": 1.0,
+      "verdict": "No gap"
+     },
+     {
+      "stage": "CV screen",
+      "dimension": "age_band",
+      "group": "Under 30",
+      "decided": 5685,
+      "passed": 2192,
+      "rate": 0.3855760773966579,
+      "reference": "Under 30",
+      "impact_ratio": 1.0,
+      "p": null,
+      "p_adjusted": null,
+      "verdict": "No gap"
+     },
+     {
+      "stage": "CV screen",
+      "dimension": "age_band",
+      "group": "30-49",
+      "decided": 6476,
+      "passed": 2442,
+      "rate": 0.37708462013588634,
+      "reference": "Under 30",
+      "impact_ratio": 0.9779772196498694,
+      "p": 0.3360257010699417,
+      "p_adjusted": 1.0,
+      "verdict": "No gap"
+     },
+     {
+      "stage": "CV screen",
+      "dimension": "age_band",
+      "group": "50+",
+      "decided": 108,
+      "passed": 23,
+      "rate": 0.21296296296296297,
+      "reference": "Under 30",
+      "impact_ratio": 0.552324107866991,
+      "p": 0.00025543024954966155,
+      "p_adjusted": 0.0030651629945959383,
+      "verdict": "Gap: below four-fifths and beyond chance"
+     },
+     {
+      "stage": "CV screen",
+      "dimension": "career_break",
+      "group": "No career break",
+      "decided": 10771,
+      "passed": 4092,
+      "rate": 0.3799090149475443,
+      "reference": "No career break",
+      "impact_ratio": 1.0,
+      "p": null,
+      "p_adjusted": null,
+      "verdict": "No gap"
+     },
+     {
+      "stage": "CV screen",
+      "dimension": "career_break",
+      "group": "Career break",
+      "decided": 1498,
+      "passed": 565,
+      "rate": 0.3771695594125501,
+      "reference": "No career break",
+      "impact_ratio": 0.9927891799688605,
+      "p": 0.8377945851993447,
+      "p_adjusted": 1.0,
+      "verdict": "No gap"
+     },
+     {
+      "stage": "Phone screen",
+      "dimension": "gender",
+      "group": "Women",
+      "decided": 2150,
+      "passed": 1261,
+      "rate": 0.5865116279069768,
+      "reference": "Men",
+      "impact_ratio": 0.9819514576377091,
+      "p": 0.48053653222740744,
+      "p_adjusted": 1.0,
+      "verdict": "No gap"
+     },
+     {
+      "stage": "Phone screen",
+      "dimension": "gender",
+      "group": "Men",
+      "decided": 1994,
+      "passed": 1191,
+      "rate": 0.5972918756268807,
+      "reference": "Men",
+      "impact_ratio": 1.0,
+      "p": null,
+      "p_adjusted": null,
+      "verdict": "No gap"
+     },
+     {
+      "stage": "Phone screen",
+      "dimension": "age_band",
+      "group": "Under 30",
+      "decided": 1995,
+      "passed": 1156,
+      "rate": 0.5794486215538847,
+      "reference": "30-49",
+      "impact_ratio": 0.9640346246251251,
+      "p": 0.15274554678859037,
+      "p_adjusted": 1.0,
+      "verdict": "No gap"
+     },
+     {
+      "stage": "Phone screen",
+      "dimension": "age_band",
+      "group": "30-49",
+      "decided": 2251,
+      "passed": 1353,
+      "rate": 0.6010661928031986,
+      "reference": "30-49",
+      "impact_ratio": 1.0,
+      "p": null,
+      "p_adjusted": null,
+      "verdict": "No gap"
+     },
+     {
+      "stage": "Phone screen",
+      "dimension": "age_band",
+      "group": "50+",
+      "decided": 22,
+      "passed": 10,
+      "rate": 0.45454545454545453,
+      "reference": "30-49",
+      "impact_ratio": 0.756231942484714,
+      "p": 0.16276883863820812,
+      "p_adjusted": 1.0,
+      "verdict": "Below four-fifths, within chance"
+     },
+     {
+      "stage": "Phone screen",
+      "dimension": "career_break",
+      "group": "No career break",
+      "decided": 3742,
+      "passed": 2220,
+      "rate": 0.5932656333511491,
+      "reference": "No career break",
+      "impact_ratio": 1.0,
+      "p": null,
+      "p_adjusted": null,
+      "verdict": "No gap"
+     },
+     {
+      "stage": "Phone screen",
+      "dimension": "career_break",
+      "group": "Career break",
+      "decided": 526,
+      "passed": 299,
+      "rate": 0.5684410646387833,
+      "reference": "No career break",
+      "impact_ratio": 0.9581560648100572,
+      "p": 0.2783643446588542,
+      "p_adjusted": 1.0,
+      "verdict": "No gap"
+     },
+     {
+      "stage": "Interview",
+      "dimension": "gender",
+      "group": "Women",
+      "decided": 1174,
+      "passed": 198,
+      "rate": 0.1686541737649063,
+      "reference": "Women",
+      "impact_ratio": 1.0,
+      "p": null,
+      "p_adjusted": null,
+      "verdict": "No gap"
+     },
+     {
+      "stage": "Interview",
+      "dimension": "gender",
+      "group": "Men",
+      "decided": 1120,
+      "passed": 182,
+      "rate": 0.1625,
+      "reference": "Women",
+      "impact_ratio": 0.963510101010101,
+      "p": 0.6918684586067243,
+      "p_adjusted": 1.0,
+      "verdict": "No gap"
+     },
+     {
+      "stage": "Interview",
+      "dimension": "age_band",
+      "group": "Under 30",
+      "decided": 1086,
+      "passed": 175,
+      "rate": 0.16114180478821363,
+      "reference": "50+",
+      "impact_ratio": 0.7251381215469613,
+      "p": 0.6200913231236158,
+      "p_adjusted": 1.0,
+      "verdict": "Below four-fifths, within chance"
+     },
+     {
+      "stage": "Interview",
+      "dimension": "age_band",
+      "group": "30-49",
+      "decided": 1260,
+      "passed": 205,
+      "rate": 0.1626984126984127,
+      "reference": "50+",
+      "impact_ratio": 0.7321428571428572,
+      "p": 0.6300947376185764,
+      "p_adjusted": 1.0,
+      "verdict": "Below four-fifths, within chance"
+     },
+     {
+      "stage": "Interview",
+      "dimension": "age_band",
+      "group": "50+",
+      "decided": 9,
+      "passed": 2,
+      "rate": 0.2222222222222222,
+      "reference": "50+",
+      "impact_ratio": 1.0,
+      "p": null,
+      "p_adjusted": null,
+      "verdict": "No gap"
+     },
+     {
+      "stage": "Interview",
+      "dimension": "career_break",
+      "group": "No career break",
+      "decided": 2071,
+      "passed": 322,
+      "rate": 0.15548044422984067,
+      "reference": "Career break",
+      "impact_ratio": 0.7359407693545792,
+      "p": 0.01677632893654794,
+      "p_adjusted": 0.18453961830202734,
+      "verdict": "Below four-fifths, within chance"
+     },
+     {
+      "stage": "Interview",
+      "dimension": "career_break",
+      "group": "Career break",
+      "decided": 284,
+      "passed": 60,
+      "rate": 0.2112676056338028,
+      "reference": "Career break",
+      "impact_ratio": 1.0,
+      "p": null,
+      "p_adjusted": null,
+      "verdict": "No gap"
+     }
+    ],
+    "sources": [
+     {
+      "key": "Agency",
+      "applicants": 912,
+      "hires": 20,
+      "per_hire": 45.6,
+      "cv_pass_rate": 0.4844649021864212
+     },
+     {
+      "key": "Careers site",
+      "applicants": 3646,
+      "hires": 79,
+      "per_hire": 46.151898734177216,
+      "cv_pass_rate": 0.3695023148148148
+     },
+     {
+      "key": "Job board",
+      "applicants": 4647,
+      "hires": 95,
+      "per_hire": 48.915789473684214,
+      "cv_pass_rate": 0.3221643649535884
+     },
+     {
+      "key": "LinkedIn",
+      "applicants": 2649,
+      "hires": 76,
+      "per_hire": 34.85526315789474,
+      "cv_pass_rate": 0.38979673176564367
+     },
+     {
+      "key": "Referral",
+      "applicants": 1065,
+      "hires": 41,
+      "per_hire": 25.975609756097562,
+      "cv_pass_rate": 0.5481335952848723
+     }
+    ],
+    "levels": [
+     {
+      "key": "L1",
+      "applicants": 5018,
+      "hires": 93,
+      "per_hire": 53.956989247311824,
+      "cv_pass_rate": 0.3825193879689793
+     },
+     {
+      "key": "L2",
+      "applicants": 4233,
+      "hires": 88,
+      "per_hire": 48.10227272727273,
+      "cv_pass_rate": 0.3680676448644616
+     },
+     {
+      "key": "L3",
+      "applicants": 2520,
+      "hires": 73,
+      "per_hire": 34.52054794520548,
+      "cv_pass_rate": 0.39571968107427613
+     },
+     {
+      "key": "L4",
+      "applicants": 742,
+      "hires": 32,
+      "per_hire": 23.1875,
+      "cv_pass_rate": 0.36671368124118475
+     },
+     {
+      "key": "L5",
+      "applicants": 304,
+      "hires": 18,
+      "per_hire": 16.88888888888889,
+      "cv_pass_rate": 0.3894736842105263
+     },
+     {
+      "key": "L6",
+      "applicants": 102,
+      "hires": 7,
+      "per_hire": 14.571428571428571,
+      "cv_pass_rate": 0.38
+     }
+    ],
+    "departments": [
+     {
+      "key": "Customer Service",
+      "applicants": 4564,
+      "hires": 90,
+      "per_hire": 50.71111111111111,
+      "cv_pass_rate": 0.3710386305806153
+     },
+     {
+      "key": "Finance",
+      "applicants": 993,
+      "hires": 33,
+      "per_hire": 30.09090909090909,
+      "cv_pass_rate": 0.3874734607218684
+     },
+     {
+      "key": "HR",
+      "applicants": 972,
+      "hires": 25,
+      "per_hire": 38.88,
+      "cv_pass_rate": 0.38244853737811485
+     },
+     {
+      "key": "Operations",
+      "applicants": 3015,
+      "hires": 67,
+      "per_hire": 45.0,
+      "cv_pass_rate": 0.3987452073893343
+     },
+     {
+      "key": "Sales",
+      "applicants": 1361,
+      "hires": 34,
+      "per_hire": 40.029411764705884,
+      "cv_pass_rate": 0.3851508120649652
+     },
+     {
+      "key": "Tech",
+      "applicants": 2014,
+      "hires": 62,
+      "per_hire": 32.483870967741936,
+      "cv_pass_rate": 0.3611255862428348
+     }
+    ]
+   }
+  },
+  {
+   "name": "Customer Service",
+   "filter": {
+    "column": "department",
+    "value": "Customer Service"
+   },
+   "expected": {
+    "n": 13008,
+    "hires": 264,
+    "stages": [
+     {
+      "stage": "Applied",
+      "reached": 13008,
+      "went_on": 13008,
+      "rejected": 0,
+      "withdrew": 0,
+      "pass_rate": 1.0
+     },
+     {
+      "stage": "CV screen",
+      "reached": 13008,
+      "went_on": 4480,
+      "rejected": 7830,
+      "withdrew": 698,
+      "pass_rate": 0.34440344403444034
+     },
+     {
+      "stage": "Phone screen",
+      "reached": 4480,
+      "went_on": 2374,
+      "rejected": 1707,
+      "withdrew": 399,
+      "pass_rate": 0.5299107142857142
+     },
+     {
+      "stage": "Interview",
+      "reached": 2374,
+      "went_on": 329,
+      "rejected": 1882,
+      "withdrew": 163,
+      "pass_rate": 0.13858466722830665
+     },
+     {
+      "stage": "Offer",
+      "reached": 329,
+      "went_on": 264,
+      "rejected": 0,
+      "withdrew": 65,
+      "pass_rate": 0.8024316109422492
+     }
+    ],
+    "screen": [
+     {
+      "stage": "CV screen",
+      "dimension": "gender",
+      "group": "Women",
+      "decided": 7462,
+      "passed": 2685,
+      "rate": 0.35982310372554277,
+      "reference": "Men",
+      "impact_ratio": 0.965784193872455,
+      "p": 0.16121215729899882,
+      "p_adjusted": 1.0,
+      "verdict": "No gap"
+     },
+     {
+      "stage": "CV screen",
+      "dimension": "gender",
+      "group": "Men",
+      "decided": 4477,
+      "passed": 1668,
+      "rate": 0.3725709180254635,
+      "reference": "Men",
+      "impact_ratio": 1.0,
+      "p": null,
+      "p_adjusted": null,
+      "verdict": "No gap"
+     },
+     {
+      "stage": "CV screen",
+      "dimension": "age_band",
+      "group": "Under 30",
+      "decided": 5703,
+      "passed": 2089,
+      "rate": 0.36629843941785023,
+      "reference": "Under 30",
+      "impact_ratio": 1.0,
+      "p": null,
+      "p_adjusted": null,
+      "verdict": "No gap"
+     },
+     {
+      "stage": "CV screen",
+      "dimension": "age_band",
+      "group": "30-49",
+      "decided": 6492,
+      "passed": 2368,
+      "rate": 0.3647566235366605,
+      "reference": "Under 30",
+      "impact_ratio": 0.9957908205024294,
+      "p": 0.8599701007557257,
+      "p_adjusted": 1.0,
+      "verdict": "No gap"
+     },
+     {
+      "stage": "CV screen",
+      "dimension": "age_band",
+      "group": "50+",
+      "decided": 115,
+      "passed": 23,
+      "rate": 0.2,
+      "reference": "Under 30",
+      "impact_ratio": 0.5460028721876496,
+      "p": 0.00024087239534470296,
+      "p_adjusted": 0.0028904687441364354,
+      "verdict": "Gap: below four-fifths and beyond chance"
+     },
+     {
+      "stage": "CV screen",
+      "dimension": "career_break",
+      "group": "No career break",
+      "decided": 10688,
+      "passed": 3876,
+      "rate": 0.3626497005988024,
+      "reference": "Career break",
+      "impact_ratio": 0.9738705535947972,
+      "p": 0.44789718884099505,
+      "p_adjusted": 1.0,
+      "verdict": "No gap"
+     },
+     {
+      "stage": "CV screen",
+      "dimension": "career_break",
+      "group": "Career break",
+      "decided": 1622,
+      "passed": 604,
+      "rate": 0.3723797780517879,
+      "reference": "Career break",
+      "impact_ratio": 1.0,
+      "p": null,
+      "p_adjusted": null,
+      "verdict": "No gap"
+     },
+     {
+      "stage": "Phone screen",
+      "dimension": "gender",
+      "group": "Women",
+      "decided": 2438,
+      "passed": 1412,
+      "rate": 0.579163248564397,
+      "reference": "Men",
+      "impact_ratio": 0.9836785995572686,
+      "p": 0.5499927492375482,
+      "p_adjusted": 1.0,
+      "verdict": "No gap"
+     },
+     {
+      "stage": "Phone screen",
+      "dimension": "gender",
+      "group": "Men",
+      "decided": 1532,
+      "passed": 902,
+      "rate": 0.5887728459530026,
+      "reference": "Men",
+      "impact_ratio": 1.0,
+      "p": null,
+      "p_adjusted": null,
+      "verdict": "No gap"
+     },
+     {
+      "stage": "Phone screen",
+      "dimension": "age_band",
+      "group": "Under 30",
+      "decided": 1893,
+      "passed": 1083,
+      "rate": 0.572107765451664,
+      "reference": "30-49",
+      "impact_ratio": 0.9673578610213147,
+      "p": 0.2134422382561224,
+      "p_adjusted": 1.0,
+      "verdict": "No gap"
+     },
+     {
+      "stage": "Phone screen",
+      "dimension": "age_band",
+      "group": "30-49",
+      "decided": 2166,
+      "passed": 1281,
+      "rate": 0.5914127423822715,
+      "reference": "30-49",
+      "impact_ratio": 1.0,
+      "p": null,
+      "p_adjusted": null,
+      "verdict": "No gap"
+     },
+     {
+      "stage": "Phone screen",
+      "dimension": "age_band",
+      "group": "50+",
+      "decided": 22,
+      "passed": 10,
+      "rate": 0.45454545454545453,
+      "reference": "30-49",
+      "impact_ratio": 0.7685756866084734,
+      "p": 0.19405131502109974,
+      "p_adjusted": 1.0,
+      "verdict": "Below four-fifths, within chance"
+     },
+     {
+      "stage": "Phone screen",
+      "dimension": "career_break",
+      "group": "No career break",
+      "decided": 3532,
+      "passed": 2054,
+      "rate": 0.5815402038505096,
+      "reference": "Career break",
+      "impact_ratio": 0.9977049122310305,
+      "p": 0.9528603011881507,
+      "p_adjusted": 1.0,
+      "verdict": "No gap"
+     },
+     {
+      "stage": "Phone screen",
+      "dimension": "career_break",
+      "group": "Career break",
+      "decided": 549,
+      "passed": 320,
+      "rate": 0.5828779599271403,
+      "reference": "Career break",
+      "impact_ratio": 1.0,
+      "p": null,
+      "p_adjusted": null,
+      "verdict": "No gap"
+     },
+     {
+      "stage": "Interview",
+      "dimension": "gender",
+      "group": "Women",
+      "decided": 1310,
+      "passed": 186,
+      "rate": 0.14198473282442747,
+      "reference": "Men",
+      "impact_ratio": 0.8469089345231695,
+      "p": 0.10499329266079672,
+      "p_adjusted": 1.0,
+      "verdict": "No gap"
+     },
+     {
+      "stage": "Interview",
+      "dimension": "gender",
+      "group": "Men",
+      "decided": 847,
+      "passed": 142,
+      "rate": 0.16765053128689492,
+      "reference": "Men",
+      "impact_ratio": 1.0,
+      "p": null,
+      "p_adjusted": null,
+      "verdict": "No gap"
+     },
+     {
+      "stage": "Interview",
+      "dimension": "age_band",
+      "group": "Under 30",
+      "decided": 1001,
+      "passed": 151,
+      "rate": 0.15084915084915085,
+      "reference": "Under 30",
+      "impact_ratio": 1.0,
+      "p": null,
+      "p_adjusted": null,
+      "verdict": "No gap"
+     },
+     {
+      "stage": "Interview",
+      "dimension": "age_band",
+      "group": "30-49",
+      "decided": 1201,
+      "passed": 177,
+      "rate": 0.14737718567860117,
+      "reference": "Under 30",
+      "impact_ratio": 0.9769838600283428,
+      "p": 0.8197621155899442,
+      "p_adjusted": 1.0,
+      "verdict": "No gap"
+     },
+     {
+      "stage": "Interview",
+      "dimension": "age_band",
+      "group": "50+",
+      "decided": 9,
+      "passed": 1,
+      "rate": 0.1111111111111111,
+      "reference": "Under 30",
+      "impact_ratio": 0.7365710080941869,
+      "p": 0.7399458817765985,
+      "p_adjusted": 1.0,
+      "verdict": "Below four-fifths, within chance"
+     },
+     {
+      "stage": "Interview",
+      "dimension": "career_break",
+      "group": "No career break",
+      "decided": 1913,
+      "passed": 280,
+      "rate": 0.14636696288552012,
+      "reference": "Career break",
+      "impact_ratio": 0.8901501008139794,
+      "p": 0.4151001314752994,
+      "p_adjusted": 1.0,
+      "verdict": "No gap"
+     },
+     {
+      "stage": "Interview",
+      "dimension": "career_break",
+      "group": "Career break",
+      "decided": 298,
+      "passed": 49,
+      "rate": 0.1644295302013423,
+      "reference": "Career break",
+      "impact_ratio": 1.0,
+      "p": null,
+      "p_adjusted": null,
+      "verdict": "No gap"
+     }
+    ],
+    "sources": [
+     {
+      "key": "Agency",
+      "applicants": 920,
+      "hires": 23,
+      "per_hire": 40.0,
+      "cv_pass_rate": 0.4869762174405436
+     },
+     {
+      "key": "Careers site",
+      "applicants": 3729,
+      "hires": 62,
+      "per_hire": 60.145161290322584,
+      "cv_pass_rate": 0.34560906515580736
+     },
+     {
+      "key": "Job board",
+      "applicants": 4647,
+      "hires": 87,
+      "per_hire": 53.41379310344828,
+      "cv_pass_rate": 0.3125142466377935
+     },
+     {
+      "key": "LinkedIn",
+      "applicants": 2705,
+      "hires": 58,
+      "per_hire": 46.63793103448276,
+      "cv_pass_rate": 0.37079091620986687
+     },
+     {
+      "key": "Referral",
+      "applicants": 1007,
+      "hires": 34,
+      "per_hire": 29.61764705882353,
+      "cv_pass_rate": 0.5355648535564853
+     }
+    ],
+    "levels": [
+     {
+      "key": "L1",
+      "applicants": 4147,
+      "hires": 61,
+      "per_hire": 67.98360655737704,
+      "cv_pass_rate": 0.36335799948966574
+     },
+     {
+      "key": "L2",
+      "applicants": 4810,
+      "hires": 81,
+      "per_hire": 59.382716049382715,
+      "cv_pass_rate": 0.3652878091486102
+     },
+     {
+      "key": "L3",
+      "applicants": 2490,
+      "hires": 58,
+      "per_hire": 42.93103448275862,
+      "cv_pass_rate": 0.3622013651877133
+     },
+     {
+      "key": "L4",
+      "applicants": 982,
+      "hires": 35,
+      "per_hire": 28.057142857142857,
+      "cv_pass_rate": 0.3701716738197425
+     },
+     {
+      "key": "L5",
+      "applicants": 476,
+      "hires": 22,
+      "per_hire": 21.636363636363637,
+      "cv_pass_rate": 0.34966592427616927
+     },
+     {
+      "key": "L6",
+      "applicants": 103,
+      "hires": 7,
+      "per_hire": 14.714285714285714,
+      "cv_pass_rate": 0.3711340206185567
+     }
+    ],
+    "departments": [
+     {
+      "key": "Customer Service",
+      "applicants": 13008,
+      "hires": 264,
+      "per_hire": 49.27272727272727,
+      "cv_pass_rate": 0.36393176279447603
+     }
+    ]
+   }
+  },
+  {
+   "name": "Finance",
+   "filter": {
+    "column": "department",
+    "value": "Finance"
+   },
+   "expected": {
+    "n": 2824,
+    "hires": 92,
+    "stages": [
+     {
+      "stage": "Applied",
+      "reached": 2824,
+      "went_on": 2824,
+      "rejected": 0,
+      "withdrew": 0,
+      "pass_rate": 1.0
+     },
+     {
+      "stage": "CV screen",
+      "reached": 2824,
+      "went_on": 1023,
+      "rejected": 1656,
+      "withdrew": 145,
+      "pass_rate": 0.36225212464589235
+     },
+     {
+      "stage": "Phone screen",
+      "reached": 1023,
+      "went_on": 580,
+      "rejected": 359,
+      "withdrew": 84,
+      "pass_rate": 0.5669599217986315
+     },
+     {
+      "stage": "Interview",
+      "reached": 580,
+      "went_on": 113,
+      "rejected": 432,
+      "withdrew": 35,
+      "pass_rate": 0.19482758620689655
+     },
+     {
+      "stage": "Offer",
+      "reached": 113,
+      "went_on": 92,
+      "rejected": 0,
+      "withdrew": 21,
+      "pass_rate": 0.8141592920353983
+     }
+    ],
+    "screen": [
+     {
+      "stage": "CV screen",
+      "dimension": "gender",
+      "group": "Women",
+      "decided": 1356,
+      "passed": 500,
+      "rate": 0.3687315634218289,
+      "reference": "Men",
+      "impact_ratio": 0.9292931102432732,
+      "p": 0.1413000711344189,
+      "p_adjusted": 1.0,
+      "verdict": "No gap"
+     },
+     {
+      "stage": "CV screen",
+      "dimension": "gender",
+      "group": "Men",
+      "decided": 1245,
+      "passed": 494,
+      "rate": 0.3967871485943775,
+      "reference": "Men",
+      "impact_ratio": 1.0,
+      "p": null,
+      "p_adjusted": null,
+      "verdict": "No gap"
+     },
+     {
+      "stage": "CV screen",
+      "dimension": "age_band",
+      "group": "Under 30",
+      "decided": 1275,
+      "passed": 507,
+      "rate": 0.3976470588235294,
+      "reference": "Under 30",
+      "impact_ratio": 1.0,
+      "p": null,
+      "p_adjusted": null,
+      "verdict": "No gap"
+     },
+     {
+      "stage": "CV screen",
+      "dimension": "age_band",
+      "group": "30-49",
+      "decided": 1378,
+      "passed": 512,
+      "rate": 0.37155297532656023,
+      "reference": "Under 30",
+      "impact_ratio": 0.934378784105255,
+      "p": 0.16739280343564275,
+      "p_adjusted": 1.0,
+      "verdict": "No gap"
+     },
+     {
+      "stage": "CV screen",
+      "dimension": "age_band",
+      "group": "50+",
+      "decided": 26,
+      "passed": 4,
+      "rate": 0.15384615384615385,
+      "reference": "Under 30",
+      "impact_ratio": 0.38689121529358217,
+      "p": 0.011737187584694098,
+      "p_adjusted": 0.1408462510163292,
+      "verdict": "Below four-fifths, within chance"
+     },
+     {
+      "stage": "CV screen",
+      "dimension": "career_break",
+      "group": "No career break",
+      "decided": 2349,
+      "passed": 899,
+      "rate": 0.38271604938271603,
+      "reference": "No career break",
+      "impact_ratio": 1.0,
+      "p": null,
+      "p_adjusted": null,
+      "verdict": "No gap"
+     },
+     {
+      "stage": "CV screen",
+      "dimension": "career_break",
+      "group": "Career break",
+      "decided": 330,
+      "passed": 124,
+      "rate": 0.37575757575757573,
+      "reference": "No career break",
+      "impact_ratio": 0.9818181818181818,
+      "p": 0.8075173602031454,
+      "p_adjusted": 1.0,
+      "verdict": "No gap"
+     },
+     {
+      "stage": "Phone screen",
+      "dimension": "gender",
+      "group": "Women",
+      "decided": 456,
+      "passed": 278,
+      "rate": 0.6096491228070176,
+      "reference": "Men",
+      "impact_ratio": 0.952054794520548,
+      "p": 0.33827469150355055,
+      "p_adjusted": 1.0,
+      "verdict": "No gap"
+     },
+     {
+      "stage": "Phone screen",
+      "dimension": "gender",
+      "group": "Men",
+      "decided": 456,
+      "passed": 292,
+      "rate": 0.6403508771929824,
+      "reference": "Men",
+      "impact_ratio": 1.0,
+      "p": null,
+      "p_adjusted": null,
+      "verdict": "No gap"
+     },
+     {
+      "stage": "Phone screen",
+      "dimension": "age_band",
+      "group": "Under 30",
+      "decided": 464,
+      "passed": 292,
+      "rate": 0.6293103448275862,
+      "reference": "Under 30",
+      "impact_ratio": 1.0,
+      "p": null,
+      "p_adjusted": null,
+      "verdict": "No gap"
+     },
+     {
+      "stage": "Phone screen",
+      "dimension": "age_band",
+      "group": "30-49",
+      "decided": 471,
+      "passed": 286,
+      "rate": 0.6072186836518046,
+      "reference": "Under 30",
+      "impact_ratio": 0.9648954425151964,
+      "p": 0.4869341526834011,
+      "p_adjusted": 1.0,
+      "verdict": "No gap"
+     },
+     {
+      "stage": "Phone screen",
+      "dimension": "age_band",
+      "group": "50+",
+      "decided": 4,
+      "passed": 2,
+      "rate": 0.5,
+      "reference": "Under 30",
+      "impact_ratio": 0.7945205479452055,
+      "p": 0.5941442796720183,
+      "p_adjusted": 1.0,
+      "verdict": "Below four-fifths, within chance"
+     },
+     {
+      "stage": "Phone screen",
+      "dimension": "career_break",
+      "group": "No career break",
+      "decided": 825,
+      "passed": 515,
+      "rate": 0.6242424242424243,
+      "reference": "No career break",
+      "impact_ratio": 1.0,
+      "p": null,
+      "p_adjusted": null,
+      "verdict": "No gap"
+     },
+     {
+      "stage": "Phone screen",
+      "dimension": "career_break",
+      "group": "Career break",
+      "decided": 114,
+      "passed": 65,
+      "rate": 0.5701754385964912,
+      "reference": "No career break",
+      "impact_ratio": 0.9133878385283597,
+      "p": 0.26550155011630727,
+      "p_adjusted": 1.0,
+      "verdict": "No gap"
+     },
+     {
+      "stage": "Interview",
+      "dimension": "gender",
+      "group": "Women",
+      "decided": 263,
+      "passed": 55,
+      "rate": 0.20912547528517111,
+      "reference": "Men",
+      "impact_ratio": 0.9843319784974434,
+      "p": 0.9247500180876875,
+      "p_adjusted": 1.0,
+      "verdict": "No gap"
+     },
+     {
+      "stage": "Interview",
+      "dimension": "gender",
+      "group": "Men",
+      "decided": 273,
+      "passed": 58,
+      "rate": 0.21245421245421245,
+      "reference": "Men",
+      "impact_ratio": 1.0,
+      "p": null,
+      "p_adjusted": null,
+      "verdict": "No gap"
+     },
+     {
+      "stage": "Interview",
+      "dimension": "age_band",
+      "group": "Under 30",
+      "decided": 278,
+      "passed": 54,
+      "rate": 0.19424460431654678,
+      "reference": "30-49",
+      "impact_ratio": 0.8724545787099135,
+      "p": 0.415195619023386,
+      "p_adjusted": 1.0,
+      "verdict": "No gap"
+     },
+     {
+      "stage": "Interview",
+      "dimension": "age_band",
+      "group": "30-49",
+      "decided": 265,
+      "passed": 59,
+      "rate": 0.22264150943396227,
+      "reference": "30-49",
+      "impact_ratio": 1.0,
+      "p": null,
+      "p_adjusted": null,
+      "verdict": "No gap"
+     },
+     {
+      "stage": "Interview",
+      "dimension": "age_band",
+      "group": "50+",
+      "decided": 2,
+      "passed": 0,
+      "rate": 0.0,
+      "reference": "30-49",
+      "impact_ratio": 0.0,
+      "p": 0.4496280771396562,
+      "p_adjusted": 1.0,
+      "verdict": "Below four-fifths, within chance"
+     },
+     {
+      "stage": "Interview",
+      "dimension": "career_break",
+      "group": "No career break",
+      "decided": 483,
+      "passed": 95,
+      "rate": 0.19668737060041408,
+      "reference": "Career break",
+      "impact_ratio": 0.6774787209569818,
+      "p": 0.08688069083497128,
+      "p_adjusted": 0.9556875991846842,
+      "verdict": "Below four-fifths, within chance"
+     },
+     {
+      "stage": "Interview",
+      "dimension": "career_break",
+      "group": "Career break",
+      "decided": 62,
+      "passed": 18,
+      "rate": 0.2903225806451613,
+      "reference": "Career break",
+      "impact_ratio": 1.0,
+      "p": null,
+      "p_adjusted": null,
+      "verdict": "No gap"
+     }
+    ],
+    "sources": [
+     {
+      "key": "Agency",
+      "applicants": 204,
+      "hires": 10,
+      "per_hire": 20.4,
+      "cv_pass_rate": 0.5026178010471204
+     },
+     {
+      "key": "Careers site",
+      "applicants": 807,
+      "hires": 18,
+      "per_hire": 44.833333333333336,
+      "cv_pass_rate": 0.3346508563899868
+     },
+     {
+      "key": "Job board",
+      "applicants": 989,
+      "hires": 32,
+      "per_hire": 30.90625,
+      "cv_pass_rate": 0.3641188959660297
+     },
+     {
+      "key": "LinkedIn",
+      "applicants": 596,
+      "hires": 21,
+      "per_hire": 28.38095238095238,
+      "cv_pass_rate": 0.3591549295774648
+     },
+     {
+      "key": "Referral",
+      "applicants": 228,
+      "hires": 11,
+      "per_hire": 20.727272727272727,
+      "cv_pass_rate": 0.5753424657534246
+     }
+    ],
+    "levels": [
+     {
+      "key": "L1",
+      "applicants": 1212,
+      "hires": 30,
+      "per_hire": 40.4,
+      "cv_pass_rate": 0.36387434554973824
+     },
+     {
+      "key": "L2",
+      "applicants": 740,
+      "hires": 22,
+      "per_hire": 33.63636363636363,
+      "cv_pass_rate": 0.3835227272727273
+     },
+     {
+      "key": "L3",
+      "applicants": 563,
+      "hires": 20,
+      "per_hire": 28.15,
+      "cv_pass_rate": 0.3902439024390244
+     },
+     {
+      "key": "L4",
+      "applicants": 240,
+      "hires": 14,
+      "per_hire": 17.142857142857142,
+      "cv_pass_rate": 0.4224137931034483
+     },
+     {
+      "key": "L5",
+      "applicants": 45,
+      "hires": 4,
+      "per_hire": 11.25,
+      "cv_pass_rate": 0.43902439024390244
+     },
+     {
+      "key": "L6",
+      "applicants": 24,
+      "hires": 2,
+      "per_hire": 12.0,
+      "cv_pass_rate": 0.5217391304347826
+     }
+    ],
+    "departments": [
+     {
+      "key": "Finance",
+      "applicants": 2824,
+      "hires": 92,
+      "per_hire": 30.695652173913043,
+      "cv_pass_rate": 0.3818589025755879
+     }
+    ]
+   }
+  }
+ ]
+}

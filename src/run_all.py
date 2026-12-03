@@ -3,18 +3,22 @@ Everything in one command, deterministic:
 
     python src/run_all.py
 
-synthetic ATS (generate) -> funnel -> fairness -> channels and cost -> reports/.
+synthetic ATS (generate) -> funnel -> fairness -> channels and cost -> reports/, the workbook and the browser
+tool's test vectors.
 """
 import time
 
 import pandas as pd
 
 import build_report
+import build_workbook
 import config as C
 import fairness
 import funnel
 import generate
+import report_html
 import sources
+import tool_reference
 
 
 def main() -> None:
@@ -41,7 +45,11 @@ def main() -> None:
     q.round(6).to_csv(C.REPORTS / "channel_quality.csv", index=False)
     cost.round(2).to_csv(C.REPORTS / "channel_cost.csv")
     build_report.write(st, lv, plan, ttf, reqs, fs, opens, q, cost)
-    print(f"{n_reqs} requisitions, {n_apps} applications -> reports/ ({time.perf_counter() - start:.1f}s)")
+    report_html.build()
+    n_cases = tool_reference.write(apps)
+    wb = build_workbook.build(apps, reqs)
+    print(f"{n_reqs} requisitions, {n_apps} applications -> reports/; workbook ({len(wb.checks)} checks); "
+          f"{n_cases} browser tool cases ({time.perf_counter() - start:.1f}s)")
 
 
 def _raw(row: pd.Series) -> tuple:

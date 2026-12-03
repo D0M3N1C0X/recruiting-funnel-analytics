@@ -1,6 +1,6 @@
 name: CodeQL
 
-# Static analysis for the Python and the workflows themselves.
+# Static analysis for the Python, the browser tool's JavaScript and the workflows themselves.
 on:
   push:
     branches: [main]
@@ -20,7 +20,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        language: [python, actions]
+        language: [python, actions, javascript-typescript]
     steps:
       - uses: actions/checkout@v4
       - uses: github/codeql-action/init@v4

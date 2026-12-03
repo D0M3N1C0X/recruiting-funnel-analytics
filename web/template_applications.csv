@@ -1,0 +1,4 @@
+application,requisition,country,department,level,source,gender,age_band,career_break,furthest_stage,outcome,employee_id
+R0001-001,R0001,IT,Customer Service,L3,Job board,F,30-49,0,CV screen,Rejected,
+R0001-002,R0001,IT,Customer Service,L3,Job board,F,30-49,0,CV screen,Rejected,
+R0001-003,R0001,IT,Customer Service,L3,Agency,F,Under 30,0,Phone screen,Rejected,

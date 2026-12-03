@@ -1,28 +1,76 @@
 # recruiting-funnel-analytics
 
-One year of recruiting at the portfolio's organisation - the 4,000-person employer in Milan, Kraków, Munich and
-Barcelona that [hr-people-analytics](https://github.com/D0M3N1C0X/hr-people-analytics) describes - analysed from
-its applicant tracking system: where candidates are lost, whether selection is fair at each stage, and which channels
-bring people who stay, at what cost.
+**One year of recruiting at a 4,000-person employer, read from its applicant tracking system: where candidates are
+lost, whether selection is fair at every stage, and which channels bring people who stay, at what cost.**
 
-The 859 hires are the organisation's real FY2026 hires; the other 33,960 candidates are synthetic, with three effects
-planted and stated in [data/README.md](data/README.md), so the analysis can be checked against the truth.
-
-**Read the [report](reports/report.md).**
+[Report](https://d0m3n1c0x.github.io/recruiting-funnel-analytics/) ·
+[Funnel check for your own ATS export](https://d0m3n1c0x.github.io/recruiting-funnel-analytics/tool/) ·
+[Excel model](https://d0m3n1c0x.github.io/recruiting-funnel-analytics/recruiting_funnel.xlsx)
 
 | Question | Answer |
 |---|---|
-| Where are candidates lost? | The interview is the narrowest step (15.9% go on); 9.8% of applicants withdraw along the way |
-| Is selection fair? | One gap, where it was planted: candidates aged 50+ pass the CV screen at 0.52 times the rate of those under 30. Gender and career breaks: no gap |
-| Which channels? | Referrals need 22.7 applicants per hire, the job board 48.8. Agency hires cost the most per hire who stayed (€13,917) |
-| What does the plan need? | The workforce plan's 681 FY2027 hires mean attracting about 26,510 applicants |
+| Where are candidates lost? | The interview is the narrowest step: 15.9% go on. 9.8% of applicants withdraw along the way, the loss a recruiting team can act on |
+| Is selection fair? | One gap, at one stage: candidates aged 50+ pass the CV screen at 0.52 times the rate of those under 30, beyond chance. Women and men, and people with and without a career break: no gap anywhere |
+| Which channels? | Referrals need 22.7 applicants per hire, the job board 48.8. Job-board and agency hires leave faster, but one year of hires is too few to confirm it |
+| At what cost? | Per hire who stayed, the careers site costs €4,061 and an agency €13,917; recruiting cost €4,684,177 in the year |
+| What does next year need? | The workforce plan's 681 FY2027 hires mean attracting about 26,510 applicants |
+
+The organisation is the portfolio's own: the employer in Milan, Kraków, Munich and Barcelona that
+[hr-people-analytics](https://github.com/D0M3N1C0X/hr-people-analytics) describes. Its 859 hires of FY2026 are the
+real people of that employee file; the other 33,960 candidates are synthetic, with three effects planted and stated
+in [data/README.md](data/README.md), so every finding can be checked against the truth - including the ones the
+analysis should *not* make.
+
+## What it does
+
+1. **The funnel** ([src/funnel.py](src/funnel.py)). Reached, went on, rejected and withdrew at each of six stages;
+   applicants per hire by level and department; what the
+   [strategic workforce plan](https://github.com/D0M3N1C0X/strategic-workforce-plan)'s FY2027 hires need in
+   applicants.
+2. **Fairness by stage** ([src/fairness.py](src/fairness.py)). At the CV screen, phone screen and interview, the
+   selection rate of each group - women and men, three age bands, with and without a career break - against the
+   highest. Two tests together: the **four-fifths rule** that ATS dashboards show, and a **two-proportion test
+   adjusted for the number of comparisons** (Holm), because with twelve comparisons some would cross 5% by chance.
+   Withdrawals are left out of the denominator: a candidate who withdrew decided, the employer did not. The overall
+   gap is then traced to the stage that makes it, since overall chances are the product of the stage rates.
+3. **Channels and cost** ([src/sources.py](src/sources.py)). Yield and CV pass rate by channel; leavers per
+   person-year of the hires, joined to the employee file; cost per hire from
+   [workforce-cost-model](https://github.com/D0M3N1C0X/workforce-cost-model)'s cost per hire by country plus each
+   channel's own cost; and cost per hire who stayed.
+
+## What it gets right, and what it refuses to say
+
+- **It finds the gap where it was planted, and only there.** The 50+ CV-screen gap is the one flag; the 50+ ratio at
+  the phone screen (0.75 on 52 decisions) falls below four-fifths but is reported as *too few to tell*, which is
+  what it is.
+- **It does not mistake composition for treatment.** Women apply in different proportions by department and are
+  three times as likely to have a career break; neither shows a gap, because neither was treated differently.
+- **It says when a year is not enough.** The planted channel effects point the right way and do not clear the
+  adjustment; the report calls them a watch item rather than a reason to move budget.
+- **A flag is a reason to look, not a finding of discrimination.** The analysis does not see what candidates bring.
+  If a tool ranks or filters CVs, it is a high-risk AI system under the AI Act (Annex III, point 4(a)), and the
+  employer must monitor it in use; this screen, run each quarter, is that monitoring.
+
+## Three engines, one answer
+
+| | What | Checked by |
+|---|---|---|
+| Python | The pipeline: `python src/run_all.py` rebuilds the data, the report, the workbook and the tool's test cases, byte for byte | CI on Python 3.12, 3.13 and 3.14: rebuilding must change nothing |
+| Excel | [recruiting_funnel.xlsx](deliverables/recruiting_funnel.xlsx): the ATS export on one sheet, every result a live formula on it (`COUNTIFS`, `NORM.S.DIST`, Holm with `RANK` and `MAXIFS`) | LibreOffice recalculates it in CI and 138 results are reconciled with Python |
+| Browser | [The funnel check](web/): load your own ATS export (CSV or Excel); it is read in the page and sent nowhere | Node recomputes five slices of the data and compares 1,690 values with Python |
 
 ## Run it
 
 ```
 pip install -r requirements-dev.txt
-python src/run_all.py      # rebuilds data/ and reports/, byte for byte
+python src/run_all.py      # data/, reports/, deliverables/, tests/fixtures/
 pytest -q
+node tests/js/check_engine.mjs
 ```
 
-Python 3.12 or newer. Synthetic data; not legal advice.
+Python 3.12 or newer. The inputs from the rest of the portfolio are copied into `data/source/` and pinned by SHA-256:
+a changed copy stops the build.
+
+---
+
+Synthetic data; not legal advice. MIT licence. By [Domenico Perroni](https://d0m3n1c0x.github.io/).
