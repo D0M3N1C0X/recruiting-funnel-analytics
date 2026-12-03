@@ -1,0 +1,6 @@
+stage,reached,went_on,rejected,withdrew,pass_rate
+Applied,34819,34819,0,0,1.0
+CV screen,34819,12288,20797,1734,0.352911
+Phone screen,12288,6581,4655,1052,0.535563
+Interview,6581,1046,5110,425,0.158942
+Offer,1046,859,0,187,0.821224

@@ -1,0 +1,54 @@
+"""
+Everything in one command, deterministic:
+
+    python src/run_all.py
+
+synthetic ATS (generate) -> funnel -> fairness -> channels and cost -> reports/.
+"""
+import time
+
+import pandas as pd
+
+import build_report
+import config as C
+import fairness
+import funnel
+import generate
+import sources
+
+
+def main() -> None:
+    start = time.perf_counter()
+    n_reqs, n_apps = generate.write()
+    apps, reqs = funnel.load()
+    C.REPORTS.mkdir(exist_ok=True)
+    st = funnel.stages(apps)
+    lv = funnel.yields(apps, "level")
+    plan = funnel.plan_needs(apps)
+    ttf = funnel.time_to_fill(reqs)
+    fs = fairness.screen(apps)
+    gaps = fs[fs["verdict"].str.startswith("Gap")]
+    opens = (fairness.where_it_opens(apps, *_raw(gaps.iloc[0])) if len(gaps)
+             else pd.DataFrame(columns=["stage", "ratio", "cumulative"]))
+    q = sources.quality(apps)
+    cost = sources.costs(apps, reqs)
+    st.round(6).to_csv(C.REPORTS / "funnel_stages.csv", index=False)
+    lv.round(4).to_csv(C.REPORTS / "yield_by_level.csv")
+    plan.round(4).to_csv(C.REPORTS / "plan_fy2027.csv")
+    ttf.to_csv(C.REPORTS / "time_to_fill.csv")
+    fs.round(6).to_csv(C.REPORTS / "fairness_screen.csv", index=False)
+    opens.round(6).to_csv(C.REPORTS / "where_it_opens.csv", index=False)
+    q.round(6).to_csv(C.REPORTS / "channel_quality.csv", index=False)
+    cost.round(2).to_csv(C.REPORTS / "channel_cost.csv")
+    build_report.write(st, lv, plan, ttf, reqs, fs, opens, q, cost)
+    print(f"{n_reqs} requisitions, {n_apps} applications -> reports/ ({time.perf_counter() - start:.1f}s)")
+
+
+def _raw(row: pd.Series) -> tuple:
+    """(dimension, group, reference) as they are coded in the data, from a screen row's labels."""
+    back = {v: k for k, v in fairness.LABELS.items()}
+    return row["dimension"], back[row["group"]], back[row["reference"]]
+
+
+if __name__ == "__main__":
+    main()

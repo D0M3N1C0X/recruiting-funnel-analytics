@@ -2,3 +2,7 @@ __pycache__/
 *.pyc
 .venv/
 build/
+.pytest_cache/
+.claude/
+.DS_Store
+*.tmp

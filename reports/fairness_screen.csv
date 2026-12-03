@@ -1,0 +1,22 @@
+stage,dimension,group,decided,passed,rate,reference,impact_ratio,p,p_adjusted,four_fifths,significant,verdict
+CV screen,gender,Women,16504,6100,0.369607,Men,0.987853,0.399466,1.0,False,False,No gap
+CV screen,gender,Men,15630,5848,0.374152,Men,1.0,,,False,False,No gap
+CV screen,age_band,Under 30,15371,5752,0.374211,Under 30,1.0,,,False,False,No gap
+CV screen,age_band,30-49,17420,6479,0.371929,Under 30,0.993901,0.669761,1.0,False,False,No gap
+CV screen,age_band,50+,294,57,0.193878,Under 30,0.518097,0.0,0.0,True,True,Gap: below four-fifths and beyond chance
+CV screen,career_break,No career break,29044,10766,0.370679,Career break,0.984175,0.462504,1.0,False,False,No gap
+CV screen,career_break,Career break,4041,1522,0.376639,Career break,1.0,,,False,False,No gap
+Phone screen,gender,Women,5564,3257,0.58537,Men,0.99289,0.656323,1.0,False,False,No gap
+Phone screen,gender,Men,5365,3163,0.589562,Men,1.0,,,False,False,No gap
+Phone screen,age_band,Under 30,5250,3041,0.579238,30-49,0.97731,0.149527,1.0,False,False,No gap
+Phone screen,age_band,30-49,5934,3517,0.592686,30-49,1.0,,,False,False,No gap
+Phone screen,age_band,50+,52,23,0.442308,30-49,0.746276,0.028068,0.308743,True,False,"Below four-fifths, within chance"
+Phone screen,career_break,No career break,9845,5774,0.586491,No career break,1.0,,,False,False,No gap
+Phone screen,career_break,Career break,1391,807,0.580158,No career break,0.989203,0.653583,1.0,False,False,No gap
+Interview,gender,Women,3042,528,0.17357,Women,1.0,,,False,False,No gap
+Interview,gender,Men,2966,513,0.17296,Women,0.996487,0.950214,1.0,False,False,No gap
+Interview,age_band,Under 30,2832,482,0.170198,50+,0.936088,0.88515,1.0,False,False,No gap
+Interview,age_band,30-49,3302,560,0.169594,50+,0.932768,0.878992,1.0,False,False,No gap
+Interview,age_band,50+,22,4,0.181818,50+,1.0,,,False,False,No gap
+Interview,career_break,No career break,5395,902,0.167192,Career break,0.883562,0.129755,1.0,False,False,No gap
+Interview,career_break,Career break,761,144,0.189225,Career break,1.0,,,False,False,No gap
