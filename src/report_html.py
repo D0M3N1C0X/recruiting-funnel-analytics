@@ -121,7 +121,18 @@ COLOPHON = ('<footer class="colophon">Generated from <code>reports/report.md</co
             '<code>python3 src/run_all.py</code>. Synthetic data, fixed seed: no real candidate. '
             'Not legal advice. Source: <a href="https://github.com/D0M3N1C0X/recruiting-funnel-analytics">'
             'recruiting-funnel-analytics</a> · <a href="tool/">funnel check for your own ATS export</a> · '
-            '<a href="recruiting_funnel.xlsx">Excel model</a>.</footer>')
+            '<a href="recruiting_funnel.xlsx">Excel model</a> · <a href="brief.pdf">one-page brief (PDF)</a>.</footer>')
+
+SITE = "https://d0m3n1c0x.github.io/recruiting-funnel-analytics/"
+DESCRIPTION = ("One year of recruiting at a 4,000-person employer: where candidates are lost, whether selection "
+               "is fair at every stage, and which channels bring people who stay, at what cost.")
+META = (f'<meta name="description" content="{html.escape(DESCRIPTION)}">'
+        '<meta property="og:type" content="article">'
+        f'<meta property="og:title" content="{html.escape(TITLE)}">'
+        f'<meta property="og:description" content="{html.escape(DESCRIPTION)}">'
+        f'<meta property="og:url" content="{SITE}">'
+        f'<meta property="og:image" content="{SITE}og.png">'
+        '<meta name="twitter:card" content="summary_large_image">')
 
 PILLS = {"Justify or remedy": "flag", "Gap": "flag", "Not transposed": "flag",
          "Below 5%": "ok", "Ready": "ok", "Transposed": "ok",
@@ -314,7 +325,7 @@ def build() -> Path:
     target = REPORTS / "index.html"
     target.write_text('<!doctype html><html lang="en"><head><meta charset="utf-8">'
                       '<meta name="viewport" content="width=device-width,initial-scale=1">'
-                      f"<title>{TITLE}</title>{STYLE}</head><body>"
+                      f"<title>{TITLE}</title>{META}{STYLE}</head><body>"
                       f'<main class="page"><article class="doc">{body}</article>{COLOPHON}</main>'
                       "</body></html>\n", encoding="utf-8")
     return target
