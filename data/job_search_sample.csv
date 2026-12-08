@@ -1,0 +1,201 @@
+company,title,location,track,status,channel,created_at,submitted_at,last_update,url,notes,furthest_stage,outcome,first_reply_at,source,country
+Employer 009,HR Operations Specialist,Milan,hr_operations,withdrawn,Easy Apply,2026-06-03T09:00:00+00:00,,2026-06-03T09:00:00+00:00,,,drafted,withdrawn,,greenhouse,IT
+Employer 136,HR Operations Specialist,Munich,hr_operations,rejected,Recruiter,2026-06-03T09:00:00+00:00,2026-06-04T09:00:00+00:00,2026-06-05T09:00:00+00:00,,,interview,rejected,2026-06-05T09:00:00+00:00,greenhouse,DE
+Employer 041,HR Operations Specialist,Munich,hr_operations,ghosted,Company site,2026-06-05T09:00:00+00:00,2026-06-09T09:00:00+00:00,2026-06-09T09:00:00+00:00,,,submitted,ghosted,,personio,DE
+Employer 093,HR Advisor,Munich,hr_advisory,shortlisted,Job board,2026-06-05T09:00:00+00:00,,2026-06-05T09:00:00+00:00,,,shortlisted,open,,workable,DE
+Employer 096,People Analytics Specialist,Milan,people_analytics,ghosted,Job board,2026-06-06T09:00:00+00:00,2026-06-06T09:00:00+00:00,2026-06-06T09:00:00+00:00,,,submitted,ghosted,,recruitee,IT
+Employer 139,People Analytics Specialist,Munich,people_analytics,submitted,Easy Apply,2026-06-06T09:00:00+00:00,2026-06-06T09:00:00+00:00,2026-06-06T09:00:00+00:00,,,submitted,open,,smartrecruiters,DE
+Employer 171,HR Advisor,Kraków,hr_advisory,withdrawn,Job board,2026-06-06T09:00:00+00:00,,2026-06-06T09:00:00+00:00,,,drafted,withdrawn,,lever,PL
+Employer 192,HR Advisor,Munich,hr_advisory,submitted,Easy Apply,2026-06-06T09:00:00+00:00,2026-06-10T09:00:00+00:00,2026-06-10T09:00:00+00:00,,,submitted,open,,greenhouse,DE
+Employer 197,People Analytics Specialist,Kraków,people_analytics,rejected,Company site,2026-06-10T09:00:00+00:00,2026-06-10T09:00:00+00:00,2026-06-12T09:00:00+00:00,,,screening,rejected,2026-06-12T09:00:00+00:00,lever,PL
+Employer 181,HR Advisor,Kraków,hr_advisory,ghosted,Job board,2026-06-12T09:00:00+00:00,2026-06-14T09:00:00+00:00,2026-06-14T09:00:00+00:00,,,submitted,ghosted,,workable,PL
+Employer 194,People Analytics Specialist,Amsterdam,people_analytics,rejected,Company site,2026-06-14T09:00:00+00:00,2026-06-15T09:00:00+00:00,2026-06-18T09:00:00+00:00,,,interview,rejected,2026-06-18T09:00:00+00:00,recruitee,NL
+Employer 019,People Analytics Specialist,Kraków,people_analytics,ghosted,Company site,2026-06-18T09:00:00+00:00,2026-06-19T09:00:00+00:00,2026-06-19T09:00:00+00:00,,,submitted,ghosted,,personio,PL
+Employer 100,HR Advisor,Milan,hr_advisory,rejected,Company site,2026-06-18T09:00:00+00:00,2026-06-21T09:00:00+00:00,2026-07-05T09:00:00+00:00,,,submitted,rejected,2026-07-05T09:00:00+00:00,smartrecruiters,IT
+Employer 127,People Analytics Specialist,Kraków,people_analytics,ghosted,Easy Apply,2026-06-18T09:00:00+00:00,2026-06-21T09:00:00+00:00,2026-06-21T09:00:00+00:00,,,submitted,ghosted,,smartrecruiters,PL
+Employer 017,HR Advisor,Milan,hr_advisory,rejected,Company site,2026-06-19T09:00:00+00:00,2026-06-21T09:00:00+00:00,2026-07-16T09:00:00+00:00,,,interview,rejected,2026-07-16T09:00:00+00:00,greenhouse,IT
+Employer 129,HR Advisor,Milan,hr_advisory,ghosted,Company site,2026-06-20T09:00:00+00:00,2026-06-20T09:00:00+00:00,2026-06-20T09:00:00+00:00,,,submitted,ghosted,,workable,IT
+Employer 048,People Analytics Specialist,Kraków,people_analytics,interview,Referral,2026-06-22T09:00:00+00:00,2026-06-22T09:00:00+00:00,2026-07-07T09:00:00+00:00,,,interview,open,2026-07-07T09:00:00+00:00,greenhouse,PL
+Employer 091,HR Advisor,Milan,hr_advisory,drafted,Easy Apply,2026-06-23T09:00:00+00:00,,2026-06-23T09:00:00+00:00,,,drafted,open,,lever,IT
+Employer 143,HR Advisor,Kraków,hr_advisory,rejected,Easy Apply,2026-06-23T09:00:00+00:00,2026-06-25T09:00:00+00:00,2026-07-14T09:00:00+00:00,,,submitted,rejected,2026-07-14T09:00:00+00:00,smartrecruiters,PL
+Employer 191,People Analytics Specialist,Amsterdam,people_analytics,ready,Referral,2026-06-23T09:00:00+00:00,,2026-06-23T09:00:00+00:00,,,ready,open,,greenhouse,NL
+Employer 198,HR Advisor,Amsterdam,hr_advisory,rejected,Easy Apply,2026-06-23T09:00:00+00:00,2026-06-23T09:00:00+00:00,2026-06-25T09:00:00+00:00,,,submitted,rejected,2026-06-25T09:00:00+00:00,lever,NL
+Employer 013,HR Operations Specialist,Milan,hr_operations,ghosted,Recruiter,2026-06-24T09:00:00+00:00,2026-06-28T09:00:00+00:00,2026-06-28T09:00:00+00:00,,,submitted,ghosted,,greenhouse,IT
+Employer 080,HR Advisor,Milan,hr_advisory,ghosted,Job board,2026-06-24T09:00:00+00:00,2026-06-26T09:00:00+00:00,2026-06-26T09:00:00+00:00,,,submitted,ghosted,,lever,IT
+Employer 089,HR Advisor,Amsterdam,hr_advisory,ghosted,Easy Apply,2026-06-24T09:00:00+00:00,2026-06-26T09:00:00+00:00,2026-06-26T09:00:00+00:00,,,submitted,ghosted,,lever,NL
+Employer 146,HR Advisor,Barcelona,hr_advisory,drafted,Job board,2026-06-24T09:00:00+00:00,,2026-06-24T09:00:00+00:00,,,drafted,open,,recruitee,ES
+Employer 150,HR Advisor,Milan,hr_advisory,offer,Company site,2026-06-24T09:00:00+00:00,2026-06-28T09:00:00+00:00,2026-07-09T09:00:00+00:00,,,offer,offer,2026-07-09T09:00:00+00:00,personio,IT
+Employer 170,People Analytics Specialist,Milan,people_analytics,submitted,Easy Apply,2026-06-25T09:00:00+00:00,2026-06-28T09:00:00+00:00,2026-06-28T09:00:00+00:00,,,submitted,open,,recruitee,IT
+Employer 159,People Analytics Specialist,Amsterdam,people_analytics,ghosted,Recruiter,2026-06-26T09:00:00+00:00,2026-06-28T09:00:00+00:00,2026-06-28T09:00:00+00:00,,,submitted,ghosted,,personio,NL
+Employer 001,People Analytics Specialist,Kraków,people_analytics,rejected,Company site,2026-06-27T09:00:00+00:00,2026-07-01T09:00:00+00:00,2026-07-09T09:00:00+00:00,,,submitted,rejected,2026-07-09T09:00:00+00:00,lever,PL
+Employer 168,HR Advisor,Amsterdam,hr_advisory,ghosted,Company site,2026-06-27T09:00:00+00:00,2026-06-28T09:00:00+00:00,2026-06-28T09:00:00+00:00,,,submitted,ghosted,,lever,NL
+Employer 059,People Analytics Specialist,Munich,people_analytics,screening,Referral,2026-06-28T09:00:00+00:00,2026-07-01T09:00:00+00:00,2026-07-02T09:00:00+00:00,,,screening,open,2026-07-02T09:00:00+00:00,greenhouse,DE
+Employer 005,People Analytics Specialist,Barcelona,people_analytics,rejected,Company site,2026-06-30T09:00:00+00:00,2026-07-04T09:00:00+00:00,2026-07-23T09:00:00+00:00,,,submitted,rejected,2026-07-23T09:00:00+00:00,smartrecruiters,ES
+Employer 047,HR Advisor,Milan,hr_advisory,rejected,Company site,2026-07-01T09:00:00+00:00,2026-07-04T09:00:00+00:00,2026-07-06T09:00:00+00:00,,,submitted,rejected,2026-07-06T09:00:00+00:00,workable,IT
+Employer 051,HR Advisor,Milan,hr_advisory,submitted,Easy Apply,2026-07-01T09:00:00+00:00,2026-07-04T09:00:00+00:00,2026-07-04T09:00:00+00:00,,,submitted,open,,workable,IT
+Employer 085,HR Operations Specialist,Kraków,hr_operations,rejected,Easy Apply,2026-07-02T09:00:00+00:00,2026-07-03T09:00:00+00:00,2026-07-11T09:00:00+00:00,,,submitted,rejected,2026-07-11T09:00:00+00:00,personio,PL
+Employer 109,HR Advisor,Milan,hr_advisory,rejected,Company site,2026-07-02T09:00:00+00:00,2026-07-06T09:00:00+00:00,2026-08-21T09:00:00+00:00,,,screening,rejected,2026-08-21T09:00:00+00:00,smartrecruiters,IT
+Employer 033,HR Advisor,Kraków,hr_advisory,rejected,Company site,2026-07-03T09:00:00+00:00,2026-07-05T09:00:00+00:00,2026-07-06T09:00:00+00:00,,,screening,rejected,2026-07-06T09:00:00+00:00,personio,PL
+Employer 034,HR Advisor,Kraków,hr_advisory,screening,Company site,2026-07-03T09:00:00+00:00,2026-07-07T09:00:00+00:00,2026-07-18T09:00:00+00:00,,,screening,open,2026-07-18T09:00:00+00:00,lever,PL
+Employer 128,People Analytics Specialist,Milan,people_analytics,rejected,Referral,2026-07-03T09:00:00+00:00,2026-07-06T09:00:00+00:00,2026-07-13T09:00:00+00:00,,,interview,rejected,2026-07-13T09:00:00+00:00,smartrecruiters,IT
+Employer 188,HR Advisor,Kraków,hr_advisory,rejected,Company site,2026-07-03T09:00:00+00:00,2026-07-03T09:00:00+00:00,2026-07-09T09:00:00+00:00,,,submitted,rejected,2026-07-09T09:00:00+00:00,smartrecruiters,PL
+Employer 015,HR Advisor,Amsterdam,hr_advisory,screening,Referral,2026-07-05T09:00:00+00:00,2026-07-09T09:00:00+00:00,2026-07-11T09:00:00+00:00,,,screening,open,2026-07-11T09:00:00+00:00,personio,NL
+Employer 165,People Analytics Specialist,Milan,people_analytics,submitted,Referral,2026-07-05T09:00:00+00:00,2026-07-06T09:00:00+00:00,2026-07-06T09:00:00+00:00,,,submitted,open,,recruitee,IT
+Employer 131,People Analytics Specialist,Milan,people_analytics,withdrawn,Easy Apply,2026-07-06T09:00:00+00:00,,2026-07-06T09:00:00+00:00,,,drafted,withdrawn,,lever,IT
+Employer 157,People Analytics Specialist,Milan,people_analytics,rejected,Easy Apply,2026-07-09T09:00:00+00:00,2026-07-12T09:00:00+00:00,2026-07-18T09:00:00+00:00,,,submitted,rejected,2026-07-18T09:00:00+00:00,personio,IT
+Employer 098,HR Advisor,Milan,hr_advisory,ghosted,Easy Apply,2026-07-11T09:00:00+00:00,2026-07-14T09:00:00+00:00,2026-07-14T09:00:00+00:00,,,submitted,ghosted,,personio,IT
+Employer 177,HR Advisor,Milan,hr_advisory,rejected,Job board,2026-07-11T09:00:00+00:00,2026-07-12T09:00:00+00:00,2026-07-13T09:00:00+00:00,,,interview,rejected,2026-07-13T09:00:00+00:00,greenhouse,IT
+Employer 043,People Analytics Specialist,Kraków,people_analytics,rejected,Company site,2026-07-12T09:00:00+00:00,2026-07-14T09:00:00+00:00,2026-07-18T09:00:00+00:00,,,screening,rejected,2026-07-18T09:00:00+00:00,workable,PL
+Employer 087,HR Advisor,Amsterdam,hr_advisory,ghosted,Easy Apply,2026-07-13T09:00:00+00:00,2026-07-17T09:00:00+00:00,2026-07-17T09:00:00+00:00,,,submitted,ghosted,,greenhouse,NL
+Employer 195,HR Advisor,Barcelona,hr_advisory,rejected,Easy Apply,2026-07-13T09:00:00+00:00,2026-07-16T09:00:00+00:00,2026-07-27T09:00:00+00:00,,,submitted,rejected,2026-07-27T09:00:00+00:00,recruitee,ES
+Employer 104,HR Advisor,Kraków,hr_advisory,rejected,Company site,2026-07-14T09:00:00+00:00,2026-07-15T09:00:00+00:00,2026-07-21T09:00:00+00:00,,,submitted,rejected,2026-07-21T09:00:00+00:00,smartrecruiters,PL
+Employer 158,People Analytics Specialist,Milan,people_analytics,rejected,Easy Apply,2026-07-14T09:00:00+00:00,2026-07-18T09:00:00+00:00,2026-07-19T09:00:00+00:00,,,screening,rejected,2026-07-19T09:00:00+00:00,lever,IT
+Employer 068,HR Advisor,Milan,hr_advisory,submitted,Recruiter,2026-07-16T09:00:00+00:00,2026-07-20T09:00:00+00:00,2026-07-20T09:00:00+00:00,,,submitted,open,,lever,IT
+Employer 092,People Analytics Specialist,Milan,people_analytics,rejected,Easy Apply,2026-07-16T09:00:00+00:00,2026-07-20T09:00:00+00:00,2026-07-23T09:00:00+00:00,,,submitted,rejected,2026-07-23T09:00:00+00:00,lever,IT
+Employer 021,HR Advisor,Amsterdam,hr_advisory,ghosted,Easy Apply,2026-07-18T09:00:00+00:00,2026-07-22T09:00:00+00:00,2026-07-22T09:00:00+00:00,,,submitted,ghosted,,smartrecruiters,NL
+Employer 010,HR Advisor,Amsterdam,hr_advisory,rejected,Recruiter,2026-07-22T09:00:00+00:00,2026-07-25T09:00:00+00:00,2026-08-01T09:00:00+00:00,,,submitted,rejected,2026-08-01T09:00:00+00:00,workable,NL
+Employer 072,People Analytics Specialist,Milan,people_analytics,ghosted,Recruiter,2026-07-22T09:00:00+00:00,2026-07-25T09:00:00+00:00,2026-07-25T09:00:00+00:00,,,submitted,ghosted,,lever,IT
+Employer 155,HR Advisor,Barcelona,hr_advisory,ghosted,Company site,2026-07-23T09:00:00+00:00,2026-07-25T09:00:00+00:00,2026-07-25T09:00:00+00:00,,,submitted,ghosted,,greenhouse,ES
+Employer 023,HR Advisor,Milan,hr_advisory,shortlisted,Easy Apply,2026-07-25T09:00:00+00:00,,2026-07-25T09:00:00+00:00,,,shortlisted,open,,lever,IT
+Employer 065,HR Advisor,Barcelona,hr_advisory,rejected,Easy Apply,2026-07-25T09:00:00+00:00,2026-07-28T09:00:00+00:00,2026-07-30T09:00:00+00:00,,,submitted,rejected,2026-07-30T09:00:00+00:00,workable,ES
+Employer 074,HR Operations Specialist,Kraków,hr_operations,rejected,Easy Apply,2026-07-25T09:00:00+00:00,2026-07-25T09:00:00+00:00,2026-07-29T09:00:00+00:00,,,submitted,rejected,2026-07-29T09:00:00+00:00,recruitee,PL
+Employer 025,People Analytics Specialist,Munich,people_analytics,screening,Company site,2026-07-26T09:00:00+00:00,2026-07-28T09:00:00+00:00,2026-08-05T09:00:00+00:00,,,screening,open,2026-08-05T09:00:00+00:00,greenhouse,DE
+Employer 196,People Analytics Specialist,Milan,people_analytics,rejected,Company site,2026-07-26T09:00:00+00:00,2026-07-30T09:00:00+00:00,2026-09-03T09:00:00+00:00,,,screening,rejected,2026-09-03T09:00:00+00:00,workable,IT
+Employer 037,HR Advisor,Amsterdam,hr_advisory,rejected,Company site,2026-07-27T09:00:00+00:00,2026-07-28T09:00:00+00:00,2026-08-21T09:00:00+00:00,,,screening,rejected,2026-08-21T09:00:00+00:00,recruitee,NL
+Employer 137,People Analytics Specialist,Milan,people_analytics,rejected,Easy Apply,2026-07-27T09:00:00+00:00,2026-07-31T09:00:00+00:00,2026-08-12T09:00:00+00:00,,,submitted,rejected,2026-08-12T09:00:00+00:00,greenhouse,IT
+Employer 145,HR Advisor,Kraków,hr_advisory,submitted,Company site,2026-07-28T09:00:00+00:00,2026-07-31T09:00:00+00:00,2026-07-31T09:00:00+00:00,,,submitted,open,,workable,PL
+Employer 124,HR Operations Specialist,Milan,hr_operations,rejected,Company site,2026-07-29T09:00:00+00:00,2026-07-29T09:00:00+00:00,2026-08-20T09:00:00+00:00,,,interview,rejected,2026-08-20T09:00:00+00:00,greenhouse,IT
+Employer 179,People Analytics Specialist,Kraków,people_analytics,submitted,Job board,2026-07-29T09:00:00+00:00,2026-07-29T09:00:00+00:00,2026-07-29T09:00:00+00:00,,,submitted,open,,workable,PL
+Employer 184,HR Advisor,Kraków,hr_advisory,rejected,Job board,2026-07-29T09:00:00+00:00,2026-07-31T09:00:00+00:00,2026-08-04T09:00:00+00:00,,,screening,rejected,2026-08-04T09:00:00+00:00,smartrecruiters,PL
+Employer 082,HR Advisor,Munich,hr_advisory,rejected,Company site,2026-08-02T09:00:00+00:00,2026-08-04T09:00:00+00:00,2026-08-09T09:00:00+00:00,,,submitted,rejected,2026-08-09T09:00:00+00:00,smartrecruiters,DE
+Employer 094,People Analytics Specialist,Kraków,people_analytics,rejected,Job board,2026-08-02T09:00:00+00:00,2026-08-03T09:00:00+00:00,2026-08-14T09:00:00+00:00,,,submitted,rejected,2026-08-14T09:00:00+00:00,smartrecruiters,PL
+Employer 148,HR Operations Specialist,Milan,hr_operations,rejected,Company site,2026-08-03T09:00:00+00:00,2026-08-05T09:00:00+00:00,2026-09-01T09:00:00+00:00,,,submitted,rejected,2026-09-01T09:00:00+00:00,workable,IT
+Employer 008,HR Operations Specialist,Amsterdam,hr_operations,rejected,Referral,2026-08-04T09:00:00+00:00,2026-08-06T09:00:00+00:00,2026-08-14T09:00:00+00:00,,,screening,rejected,2026-08-14T09:00:00+00:00,personio,NL
+Employer 117,People Analytics Specialist,Milan,people_analytics,rejected,Easy Apply,2026-08-04T09:00:00+00:00,2026-08-07T09:00:00+00:00,2026-08-20T09:00:00+00:00,,,screening,rejected,2026-08-20T09:00:00+00:00,personio,IT
+Employer 130,HR Advisor,Kraków,hr_advisory,rejected,Company site,2026-08-05T09:00:00+00:00,2026-08-09T09:00:00+00:00,2026-08-11T09:00:00+00:00,,,submitted,rejected,2026-08-11T09:00:00+00:00,greenhouse,PL
+Employer 182,People Analytics Specialist,Milan,people_analytics,rejected,Easy Apply,2026-08-05T09:00:00+00:00,2026-08-08T09:00:00+00:00,2026-08-11T09:00:00+00:00,,,submitted,rejected,2026-08-11T09:00:00+00:00,lever,IT
+Employer 026,HR Advisor,Kraków,hr_advisory,ghosted,Company site,2026-08-07T09:00:00+00:00,2026-08-08T09:00:00+00:00,2026-08-08T09:00:00+00:00,,,submitted,ghosted,,greenhouse,PL
+Employer 035,HR Advisor,Milan,hr_advisory,withdrawn,Company site,2026-08-07T09:00:00+00:00,,2026-08-07T09:00:00+00:00,,,shortlisted,withdrawn,,workable,IT
+Employer 185,HR Advisor,Kraków,hr_advisory,rejected,Company site,2026-08-07T09:00:00+00:00,2026-08-08T09:00:00+00:00,2026-08-15T09:00:00+00:00,,,submitted,rejected,2026-08-15T09:00:00+00:00,recruitee,PL
+Employer 014,People Analytics Specialist,Kraków,people_analytics,rejected,Company site,2026-08-08T09:00:00+00:00,2026-08-10T09:00:00+00:00,2026-08-12T09:00:00+00:00,,,submitted,rejected,2026-08-12T09:00:00+00:00,recruitee,PL
+Employer 052,People Analytics Specialist,Milan,people_analytics,rejected,Company site,2026-08-08T09:00:00+00:00,2026-08-11T09:00:00+00:00,2026-08-16T09:00:00+00:00,,,screening,rejected,2026-08-16T09:00:00+00:00,workable,IT
+Employer 134,HR Advisor,Milan,hr_advisory,ghosted,Easy Apply,2026-08-08T09:00:00+00:00,2026-08-08T09:00:00+00:00,2026-08-08T09:00:00+00:00,,,submitted,ghosted,,smartrecruiters,IT
+Employer 149,HR Advisor,Milan,hr_advisory,interview,Company site,2026-08-10T09:00:00+00:00,2026-08-14T09:00:00+00:00,2026-08-27T09:00:00+00:00,,,interview,open,2026-08-27T09:00:00+00:00,smartrecruiters,IT
+Employer 004,People Analytics Specialist,Milan,people_analytics,rejected,Company site,2026-08-14T09:00:00+00:00,2026-08-18T09:00:00+00:00,2026-08-22T09:00:00+00:00,,,screening,rejected,2026-08-22T09:00:00+00:00,workable,IT
+Employer 160,HR Advisor,Kraków,hr_advisory,rejected,Recruiter,2026-08-14T09:00:00+00:00,2026-08-17T09:00:00+00:00,2026-08-23T09:00:00+00:00,,,screening,rejected,2026-08-23T09:00:00+00:00,smartrecruiters,PL
+Employer 084,People Analytics Specialist,Kraków,people_analytics,withdrawn,Referral,2026-08-15T09:00:00+00:00,2026-08-17T09:00:00+00:00,2026-08-20T09:00:00+00:00,,,screening,withdrawn,2026-08-20T09:00:00+00:00,lever,PL
+Employer 101,HR Advisor,Munich,hr_advisory,submitted,Company site,2026-08-15T09:00:00+00:00,2026-08-15T09:00:00+00:00,2026-08-15T09:00:00+00:00,,,submitted,open,,workable,DE
+Employer 135,HR Advisor,Milan,hr_advisory,rejected,Recruiter,2026-08-16T09:00:00+00:00,2026-08-16T09:00:00+00:00,2026-09-09T09:00:00+00:00,,,submitted,rejected,2026-09-09T09:00:00+00:00,lever,IT
+Employer 097,People Analytics Specialist,Munich,people_analytics,rejected,Easy Apply,2026-08-18T09:00:00+00:00,2026-08-18T09:00:00+00:00,2026-08-22T09:00:00+00:00,,,submitted,rejected,2026-08-22T09:00:00+00:00,recruitee,DE
+Employer 154,HR Operations Specialist,Barcelona,hr_operations,offer,Referral,2026-08-18T09:00:00+00:00,2026-08-18T09:00:00+00:00,2026-08-19T09:00:00+00:00,,,offer,offer,2026-08-19T09:00:00+00:00,smartrecruiters,ES
+Employer 027,HR Advisor,Kraków,hr_advisory,withdrawn,Recruiter,2026-08-20T09:00:00+00:00,2026-08-20T09:00:00+00:00,2026-08-24T09:00:00+00:00,,,screening,withdrawn,2026-08-24T09:00:00+00:00,workable,PL
+Employer 011,HR Operations Specialist,Amsterdam,hr_operations,rejected,Easy Apply,2026-08-21T09:00:00+00:00,2026-08-21T09:00:00+00:00,2026-08-27T09:00:00+00:00,,,submitted,rejected,2026-08-27T09:00:00+00:00,smartrecruiters,NL
+Employer 144,HR Advisor,Munich,hr_advisory,rejected,Easy Apply,2026-08-21T09:00:00+00:00,2026-08-23T09:00:00+00:00,2026-08-31T09:00:00+00:00,,,submitted,rejected,2026-08-31T09:00:00+00:00,recruitee,DE
+Employer 046,HR Advisor,Milan,hr_advisory,ready,Easy Apply,2026-08-23T09:00:00+00:00,,2026-08-23T09:00:00+00:00,,,ready,open,,smartrecruiters,IT
+Employer 063,People Analytics Specialist,Kraków,people_analytics,ghosted,Company site,2026-08-23T09:00:00+00:00,2026-08-25T09:00:00+00:00,2026-08-25T09:00:00+00:00,,,submitted,ghosted,,smartrecruiters,PL
+Employer 070,HR Advisor,Munich,hr_advisory,ghosted,Company site,2026-08-23T09:00:00+00:00,2026-08-23T09:00:00+00:00,2026-08-23T09:00:00+00:00,,,submitted,ghosted,,lever,DE
+Employer 071,HR Operations Specialist,Munich,hr_operations,withdrawn,Recruiter,2026-08-24T09:00:00+00:00,,2026-08-24T09:00:00+00:00,,,shortlisted,withdrawn,,greenhouse,DE
+Employer 122,HR Advisor,Kraków,hr_advisory,screening,Easy Apply,2026-08-24T09:00:00+00:00,2026-08-26T09:00:00+00:00,2026-09-18T09:00:00+00:00,,,screening,open,2026-09-18T09:00:00+00:00,smartrecruiters,PL
+Employer 161,HR Operations Specialist,Milan,hr_operations,rejected,Company site,2026-08-24T09:00:00+00:00,2026-08-27T09:00:00+00:00,2026-09-10T09:00:00+00:00,,,submitted,rejected,2026-09-10T09:00:00+00:00,greenhouse,IT
+Employer 081,People Analytics Specialist,Kraków,people_analytics,withdrawn,Referral,2026-08-25T09:00:00+00:00,,2026-08-25T09:00:00+00:00,,,drafted,withdrawn,,recruitee,PL
+Employer 172,HR Advisor,Munich,hr_advisory,rejected,Job board,2026-08-25T09:00:00+00:00,2026-08-26T09:00:00+00:00,2026-09-02T09:00:00+00:00,,,submitted,rejected,2026-09-02T09:00:00+00:00,lever,DE
+Employer 038,HR Operations Specialist,Milan,hr_operations,rejected,Job board,2026-08-27T09:00:00+00:00,2026-08-30T09:00:00+00:00,2026-09-09T09:00:00+00:00,,,submitted,rejected,2026-09-09T09:00:00+00:00,lever,IT
+Employer 060,People Analytics Specialist,Kraków,people_analytics,rejected,Job board,2026-08-27T09:00:00+00:00,2026-08-30T09:00:00+00:00,2026-09-02T09:00:00+00:00,,,submitted,rejected,2026-09-02T09:00:00+00:00,workable,PL
+Employer 110,HR Advisor,Milan,hr_advisory,withdrawn,Job board,2026-08-27T09:00:00+00:00,,2026-08-27T09:00:00+00:00,,,drafted,withdrawn,,recruitee,IT
+Employer 050,People Analytics Specialist,Amsterdam,people_analytics,ghosted,Recruiter,2026-08-29T09:00:00+00:00,2026-09-02T09:00:00+00:00,2026-09-02T09:00:00+00:00,,,submitted,ghosted,,smartrecruiters,NL
+Employer 156,HR Advisor,Kraków,hr_advisory,ghosted,Company site,2026-08-29T09:00:00+00:00,2026-08-30T09:00:00+00:00,2026-08-30T09:00:00+00:00,,,submitted,ghosted,,lever,PL
+Employer 031,HR Operations Specialist,Milan,hr_operations,rejected,Job board,2026-08-31T09:00:00+00:00,2026-09-03T09:00:00+00:00,2026-09-22T09:00:00+00:00,,,screening,rejected,2026-09-22T09:00:00+00:00,greenhouse,IT
+Employer 138,HR Advisor,Kraków,hr_advisory,ghosted,Easy Apply,2026-09-01T09:00:00+00:00,2026-09-03T09:00:00+00:00,2026-09-03T09:00:00+00:00,,,submitted,ghosted,,lever,PL
+Employer 173,HR Advisor,Milan,hr_advisory,ready,Recruiter,2026-09-01T09:00:00+00:00,,2026-09-01T09:00:00+00:00,,,ready,open,,greenhouse,IT
+Employer 061,HR Advisor,Kraków,hr_advisory,rejected,Company site,2026-09-02T09:00:00+00:00,2026-09-05T09:00:00+00:00,2026-09-07T09:00:00+00:00,,,submitted,rejected,2026-09-07T09:00:00+00:00,workable,PL
+Employer 107,People Analytics Specialist,Kraków,people_analytics,rejected,Easy Apply,2026-09-02T09:00:00+00:00,2026-09-05T09:00:00+00:00,2026-09-09T09:00:00+00:00,,,submitted,rejected,2026-09-09T09:00:00+00:00,lever,PL
+Employer 123,HR Advisor,Milan,hr_advisory,rejected,Company site,2026-09-02T09:00:00+00:00,2026-09-02T09:00:00+00:00,2026-09-13T09:00:00+00:00,,,submitted,rejected,2026-09-13T09:00:00+00:00,personio,IT
+Employer 176,HR Advisor,Milan,hr_advisory,ready,Referral,2026-09-08T09:00:00+00:00,,2026-09-08T09:00:00+00:00,,,ready,open,,greenhouse,IT
+Employer 108,HR Advisor,Milan,hr_advisory,submitted,Company site,2026-09-09T09:00:00+00:00,2026-09-10T09:00:00+00:00,2026-09-10T09:00:00+00:00,,,submitted,open,,smartrecruiters,IT
+Employer 003,HR Advisor,Kraków,hr_advisory,rejected,Job board,2026-09-10T09:00:00+00:00,2026-09-12T09:00:00+00:00,2026-09-27T09:00:00+00:00,,,submitted,rejected,2026-09-27T09:00:00+00:00,workable,PL
+Employer 164,HR Operations Specialist,Amsterdam,hr_operations,rejected,Company site,2026-09-10T09:00:00+00:00,2026-09-11T09:00:00+00:00,2026-09-19T09:00:00+00:00,,,submitted,rejected,2026-09-19T09:00:00+00:00,lever,NL
+Employer 054,HR Advisor,Kraków,hr_advisory,withdrawn,Easy Apply,2026-09-11T09:00:00+00:00,,2026-09-11T09:00:00+00:00,,,drafted,withdrawn,,recruitee,PL
+Employer 102,People Analytics Specialist,Munich,people_analytics,rejected,Referral,2026-09-12T09:00:00+00:00,2026-09-14T09:00:00+00:00,2026-09-16T09:00:00+00:00,,,interview,rejected,2026-09-16T09:00:00+00:00,lever,DE
+Employer 062,HR Advisor,Milan,hr_advisory,rejected,Easy Apply,2026-09-14T09:00:00+00:00,2026-09-18T09:00:00+00:00,2026-09-29T09:00:00+00:00,,,screening,rejected,2026-09-29T09:00:00+00:00,greenhouse,IT
+Employer 069,People Analytics Specialist,Munich,people_analytics,rejected,Referral,2026-09-14T09:00:00+00:00,2026-09-18T09:00:00+00:00,2026-10-17T09:00:00+00:00,,,screening,rejected,2026-10-17T09:00:00+00:00,recruitee,DE
+Employer 022,HR Advisor,Milan,hr_advisory,rejected,Company site,2026-09-15T09:00:00+00:00,2026-09-17T09:00:00+00:00,2026-09-24T09:00:00+00:00,,,submitted,rejected,2026-09-24T09:00:00+00:00,workable,IT
+Employer 028,People Analytics Specialist,Barcelona,people_analytics,shortlisted,Easy Apply,2026-09-15T09:00:00+00:00,,2026-09-15T09:00:00+00:00,,,shortlisted,open,,greenhouse,ES
+Employer 032,HR Advisor,Amsterdam,hr_advisory,rejected,Referral,2026-09-15T09:00:00+00:00,2026-09-15T09:00:00+00:00,2026-09-23T09:00:00+00:00,,,screening,rejected,2026-09-23T09:00:00+00:00,workable,NL
+Employer 086,HR Operations Specialist,Barcelona,hr_operations,rejected,Recruiter,2026-09-15T09:00:00+00:00,2026-09-16T09:00:00+00:00,2026-09-18T09:00:00+00:00,,,submitted,rejected,2026-09-18T09:00:00+00:00,smartrecruiters,ES
+Employer 175,HR Advisor,Milan,hr_advisory,rejected,Company site,2026-09-15T09:00:00+00:00,2026-09-15T09:00:00+00:00,2026-09-24T09:00:00+00:00,,,screening,rejected,2026-09-24T09:00:00+00:00,workable,IT
+Employer 012,HR Advisor,Amsterdam,hr_advisory,screening,Company site,2026-09-17T09:00:00+00:00,2026-09-17T09:00:00+00:00,2026-09-27T09:00:00+00:00,,,screening,open,2026-09-27T09:00:00+00:00,recruitee,NL
+Employer 044,HR Advisor,Kraków,hr_advisory,rejected,Company site,2026-09-17T09:00:00+00:00,2026-09-21T09:00:00+00:00,2026-09-23T09:00:00+00:00,,,screening,rejected,2026-09-23T09:00:00+00:00,workable,PL
+Employer 112,HR Operations Specialist,Milan,hr_operations,ready,Recruiter,2026-09-17T09:00:00+00:00,,2026-09-17T09:00:00+00:00,,,ready,open,,lever,IT
+Employer 193,People Analytics Specialist,Amsterdam,people_analytics,withdrawn,Easy Apply,2026-09-17T09:00:00+00:00,,2026-09-17T09:00:00+00:00,,,drafted,withdrawn,,personio,NL
+Employer 075,HR Advisor,Milan,hr_advisory,rejected,Company site,2026-09-18T09:00:00+00:00,2026-09-19T09:00:00+00:00,2026-09-29T09:00:00+00:00,,,submitted,rejected,2026-09-29T09:00:00+00:00,greenhouse,IT
+Employer 116,HR Advisor,Munich,hr_advisory,rejected,Company site,2026-09-18T09:00:00+00:00,2026-09-20T09:00:00+00:00,2026-09-23T09:00:00+00:00,,,submitted,rejected,2026-09-23T09:00:00+00:00,personio,DE
+Employer 120,HR Operations Specialist,Amsterdam,hr_operations,ghosted,Easy Apply,2026-09-19T09:00:00+00:00,2026-09-21T09:00:00+00:00,2026-09-21T09:00:00+00:00,,,submitted,ghosted,,recruitee,NL
+Employer 115,People Analytics Specialist,Milan,people_analytics,ghosted,Easy Apply,2026-09-20T09:00:00+00:00,2026-09-22T09:00:00+00:00,2026-09-22T09:00:00+00:00,,,submitted,ghosted,,greenhouse,IT
+Employer 126,People Analytics Specialist,Milan,people_analytics,ghosted,Easy Apply,2026-09-21T09:00:00+00:00,2026-09-24T09:00:00+00:00,2026-09-24T09:00:00+00:00,,,submitted,ghosted,,lever,IT
+Employer 099,HR Advisor,Kraków,hr_advisory,rejected,Company site,2026-09-22T09:00:00+00:00,2026-09-23T09:00:00+00:00,2026-09-28T09:00:00+00:00,,,submitted,rejected,2026-09-28T09:00:00+00:00,personio,PL
+Employer 152,HR Operations Specialist,Milan,hr_operations,submitted,Company site,2026-09-22T09:00:00+00:00,2026-09-26T09:00:00+00:00,2026-09-26T09:00:00+00:00,,,submitted,open,,greenhouse,IT
+Employer 030,HR Advisor,Milan,hr_advisory,rejected,Job board,2026-09-27T09:00:00+00:00,2026-09-27T09:00:00+00:00,2026-10-08T09:00:00+00:00,,,submitted,rejected,2026-10-08T09:00:00+00:00,smartrecruiters,IT
+Employer 186,HR Operations Specialist,Milan,hr_operations,ready,Easy Apply,2026-09-27T09:00:00+00:00,,2026-09-27T09:00:00+00:00,,,ready,open,,greenhouse,IT
+Employer 018,HR Advisor,Amsterdam,hr_advisory,ghosted,Easy Apply,2026-09-28T09:00:00+00:00,2026-09-29T09:00:00+00:00,2026-09-29T09:00:00+00:00,,,submitted,ghosted,,personio,NL
+Employer 088,HR Operations Specialist,Barcelona,hr_operations,rejected,Company site,2026-09-28T09:00:00+00:00,2026-09-28T09:00:00+00:00,2026-10-27T09:00:00+00:00,,,submitted,rejected,2026-10-27T09:00:00+00:00,personio,ES
+Employer 132,People Analytics Specialist,Milan,people_analytics,rejected,Referral,2026-09-29T09:00:00+00:00,2026-09-30T09:00:00+00:00,2026-10-26T09:00:00+00:00,,,submitted,rejected,2026-10-26T09:00:00+00:00,workable,IT
+Employer 200,People Analytics Specialist,Kraków,people_analytics,rejected,Job board,2026-09-29T09:00:00+00:00,2026-10-02T09:00:00+00:00,2026-10-05T09:00:00+00:00,,,submitted,rejected,2026-10-05T09:00:00+00:00,greenhouse,PL
+Employer 121,HR Advisor,Milan,hr_advisory,ghosted,Easy Apply,2026-10-01T09:00:00+00:00,2026-10-04T09:00:00+00:00,2026-10-04T09:00:00+00:00,,,submitted,ghosted,,greenhouse,IT
+Employer 174,HR Advisor,Milan,hr_advisory,rejected,Job board,2026-10-03T09:00:00+00:00,2026-10-06T09:00:00+00:00,2026-10-07T09:00:00+00:00,,,screening,rejected,2026-10-07T09:00:00+00:00,greenhouse,IT
+Employer 183,HR Operations Specialist,Barcelona,hr_operations,ghosted,Company site,2026-10-04T09:00:00+00:00,2026-10-07T09:00:00+00:00,2026-10-07T09:00:00+00:00,,,submitted,ghosted,,workable,ES
+Employer 113,HR Advisor,Barcelona,hr_advisory,rejected,Easy Apply,2026-10-06T09:00:00+00:00,2026-10-08T09:00:00+00:00,2026-10-21T09:00:00+00:00,,,submitted,rejected,2026-10-21T09:00:00+00:00,greenhouse,ES
+Employer 106,HR Operations Specialist,Barcelona,hr_operations,interview,Referral,2026-10-09T09:00:00+00:00,2026-10-13T09:00:00+00:00,2026-10-20T09:00:00+00:00,,,interview,open,2026-10-20T09:00:00+00:00,workable,ES
+Employer 178,HR Advisor,Milan,hr_advisory,ghosted,Easy Apply,2026-10-09T09:00:00+00:00,2026-10-13T09:00:00+00:00,2026-10-13T09:00:00+00:00,,,submitted,ghosted,,lever,IT
+Employer 006,HR Operations Specialist,Kraków,hr_operations,submitted,Recruiter,2026-10-10T09:00:00+00:00,2026-10-14T09:00:00+00:00,2026-10-14T09:00:00+00:00,,,submitted,open,,personio,PL
+Employer 036,People Analytics Specialist,Kraków,people_analytics,rejected,Recruiter,2026-10-10T09:00:00+00:00,2026-10-14T09:00:00+00:00,2026-10-27T09:00:00+00:00,,,submitted,rejected,2026-10-27T09:00:00+00:00,workable,PL
+Employer 118,HR Advisor,Kraków,hr_advisory,offer,Referral,2026-10-11T09:00:00+00:00,2026-10-13T09:00:00+00:00,2026-10-15T09:00:00+00:00,,,offer,offer,2026-10-15T09:00:00+00:00,workable,PL
+Employer 076,HR Advisor,Milan,hr_advisory,ghosted,Company site,2026-10-12T09:00:00+00:00,2026-10-14T09:00:00+00:00,2026-10-14T09:00:00+00:00,,,submitted,ghosted,,smartrecruiters,IT
+Employer 078,HR Advisor,Kraków,hr_advisory,submitted,Referral,2026-10-13T09:00:00+00:00,2026-10-15T09:00:00+00:00,2026-10-15T09:00:00+00:00,,,submitted,open,,personio,PL
+Employer 114,People Analytics Specialist,Milan,people_analytics,submitted,Easy Apply,2026-10-13T09:00:00+00:00,2026-10-15T09:00:00+00:00,2026-10-15T09:00:00+00:00,,,submitted,open,,lever,IT
+Employer 147,People Analytics Specialist,Barcelona,people_analytics,ghosted,Company site,2026-10-13T09:00:00+00:00,2026-10-15T09:00:00+00:00,2026-10-15T09:00:00+00:00,,,submitted,ghosted,,personio,ES
+Employer 153,HR Advisor,Milan,hr_advisory,ghosted,Company site,2026-10-13T09:00:00+00:00,2026-10-17T09:00:00+00:00,2026-10-17T09:00:00+00:00,,,submitted,ghosted,,personio,IT
+Employer 064,HR Operations Specialist,Munich,hr_operations,offer,Referral,2026-10-14T09:00:00+00:00,2026-10-14T09:00:00+00:00,2026-11-07T09:00:00+00:00,,,offer,offer,2026-11-07T09:00:00+00:00,personio,DE
+Employer 133,HR Advisor,Kraków,hr_advisory,submitted,Easy Apply,2026-10-15T09:00:00+00:00,2026-10-17T09:00:00+00:00,2026-10-17T09:00:00+00:00,,,submitted,open,,greenhouse,PL
+Employer 066,People Analytics Specialist,Munich,people_analytics,withdrawn,Company site,2026-10-17T09:00:00+00:00,,2026-10-17T09:00:00+00:00,,,shortlisted,withdrawn,,lever,DE
+Employer 103,HR Advisor,Kraków,hr_advisory,rejected,Easy Apply,2026-10-17T09:00:00+00:00,2026-10-19T09:00:00+00:00,2026-10-23T09:00:00+00:00,,,screening,rejected,2026-10-23T09:00:00+00:00,personio,PL
+Employer 090,HR Operations Specialist,Milan,hr_operations,ghosted,Easy Apply,2026-10-18T09:00:00+00:00,2026-10-22T09:00:00+00:00,2026-10-22T09:00:00+00:00,,,submitted,ghosted,,lever,IT
+Employer 189,People Analytics Specialist,Milan,people_analytics,rejected,Easy Apply,2026-10-18T09:00:00+00:00,2026-10-22T09:00:00+00:00,2026-10-24T09:00:00+00:00,,,submitted,rejected,2026-10-24T09:00:00+00:00,greenhouse,IT
+Employer 162,HR Advisor,Kraków,hr_advisory,drafted,Recruiter,2026-10-19T09:00:00+00:00,,2026-10-19T09:00:00+00:00,,,drafted,open,,recruitee,PL
+Employer 111,HR Operations Specialist,Milan,hr_operations,rejected,Company site,2026-10-20T09:00:00+00:00,2026-10-21T09:00:00+00:00,2026-10-23T09:00:00+00:00,,,screening,rejected,2026-10-23T09:00:00+00:00,smartrecruiters,IT
+Employer 057,HR Advisor,Kraków,hr_advisory,ghosted,Easy Apply,2026-10-21T09:00:00+00:00,2026-10-21T09:00:00+00:00,2026-10-21T09:00:00+00:00,,,submitted,ghosted,,recruitee,PL
+Employer 125,HR Operations Specialist,Milan,hr_operations,drafted,Easy Apply,2026-10-22T09:00:00+00:00,,2026-10-22T09:00:00+00:00,,,drafted,open,,recruitee,IT
+Employer 029,People Analytics Specialist,Milan,people_analytics,rejected,Company site,2026-10-26T09:00:00+00:00,2026-10-29T09:00:00+00:00,2026-11-07T09:00:00+00:00,,,submitted,rejected,2026-11-07T09:00:00+00:00,workable,IT
+Employer 190,HR Advisor,Milan,hr_advisory,submitted,Easy Apply,2026-10-27T09:00:00+00:00,2026-10-30T09:00:00+00:00,2026-10-30T09:00:00+00:00,,,submitted,open,,recruitee,IT
+Employer 002,People Analytics Specialist,Munich,people_analytics,offer,Referral,2026-10-29T09:00:00+00:00,2026-11-02T09:00:00+00:00,2026-11-03T09:00:00+00:00,,,offer,offer,2026-11-03T09:00:00+00:00,smartrecruiters,DE
+Employer 016,HR Advisor,Milan,hr_advisory,submitted,Easy Apply,2026-10-29T09:00:00+00:00,2026-11-01T09:00:00+00:00,2026-11-01T09:00:00+00:00,,,submitted,open,,workable,IT
+Employer 083,People Analytics Specialist,Munich,people_analytics,submitted,Easy Apply,2026-10-30T09:00:00+00:00,2026-10-30T09:00:00+00:00,2026-10-30T09:00:00+00:00,,,submitted,open,,smartrecruiters,DE
+Employer 105,HR Advisor,Milan,hr_advisory,submitted,Company site,2026-10-31T09:00:00+00:00,2026-11-02T09:00:00+00:00,2026-11-02T09:00:00+00:00,,,submitted,open,,personio,IT
+Employer 187,HR Advisor,Milan,hr_advisory,submitted,Easy Apply,2026-11-01T09:00:00+00:00,2026-11-01T09:00:00+00:00,2026-11-01T09:00:00+00:00,,,submitted,open,,workable,IT
+Employer 077,HR Advisor,Amsterdam,hr_advisory,submitted,Easy Apply,2026-11-03T09:00:00+00:00,2026-11-07T09:00:00+00:00,2026-11-07T09:00:00+00:00,,,submitted,open,,recruitee,NL
+Employer 007,HR Advisor,Barcelona,hr_advisory,rejected,Referral,2026-11-07T09:00:00+00:00,2026-11-10T09:00:00+00:00,2026-11-30T09:00:00+00:00,,,interview,rejected,2026-11-30T09:00:00+00:00,smartrecruiters,ES
+Employer 039,HR Advisor,Kraków,hr_advisory,withdrawn,Referral,2026-11-08T09:00:00+00:00,,2026-11-08T09:00:00+00:00,,,shortlisted,withdrawn,,smartrecruiters,PL
+Employer 056,People Analytics Specialist,Milan,people_analytics,rejected,Easy Apply,2026-11-10T09:00:00+00:00,2026-11-12T09:00:00+00:00,2026-11-16T09:00:00+00:00,,,submitted,rejected,2026-11-16T09:00:00+00:00,greenhouse,IT
+Employer 151,People Analytics Specialist,Munich,people_analytics,drafted,Company site,2026-11-10T09:00:00+00:00,,2026-11-10T09:00:00+00:00,,,drafted,open,,lever,DE
+Employer 119,People Analytics Specialist,Munich,people_analytics,rejected,Easy Apply,2026-11-11T09:00:00+00:00,2026-11-14T09:00:00+00:00,2026-11-24T09:00:00+00:00,,,submitted,rejected,2026-11-24T09:00:00+00:00,greenhouse,DE
+Employer 020,HR Operations Specialist,Milan,hr_operations,rejected,Job board,2026-11-12T09:00:00+00:00,2026-11-12T09:00:00+00:00,2026-11-14T09:00:00+00:00,,,submitted,rejected,2026-11-14T09:00:00+00:00,lever,IT
+Employer 055,HR Advisor,Milan,hr_advisory,submitted,Easy Apply,2026-11-12T09:00:00+00:00,2026-11-15T09:00:00+00:00,2026-11-15T09:00:00+00:00,,,submitted,open,,personio,IT
+Employer 142,HR Advisor,Kraków,hr_advisory,rejected,Job board,2026-11-12T09:00:00+00:00,2026-11-16T09:00:00+00:00,2026-11-20T09:00:00+00:00,,,submitted,rejected,2026-11-20T09:00:00+00:00,lever,PL
+Employer 079,HR Advisor,Kraków,hr_advisory,submitted,Easy Apply,2026-11-13T09:00:00+00:00,2026-11-17T09:00:00+00:00,2026-11-17T09:00:00+00:00,,,submitted,open,,personio,PL
+Employer 140,People Analytics Specialist,Kraków,people_analytics,submitted,Easy Apply,2026-11-13T09:00:00+00:00,2026-11-15T09:00:00+00:00,2026-11-15T09:00:00+00:00,,,submitted,open,,workable,PL
+Employer 167,HR Operations Specialist,Milan,hr_operations,offer,Company site,2026-11-13T09:00:00+00:00,2026-11-17T09:00:00+00:00,2026-11-25T09:00:00+00:00,,,offer,offer,2026-11-25T09:00:00+00:00,greenhouse,IT
+Employer 169,HR Operations Specialist,Kraków,hr_operations,submitted,Job board,2026-11-13T09:00:00+00:00,2026-11-14T09:00:00+00:00,2026-11-14T09:00:00+00:00,,,submitted,open,,smartrecruiters,PL
+Employer 049,HR Advisor,Kraków,hr_advisory,submitted,Easy Apply,2026-11-16T09:00:00+00:00,2026-11-17T09:00:00+00:00,2026-11-17T09:00:00+00:00,,,submitted,open,,smartrecruiters,PL
+Employer 067,HR Operations Specialist,Milan,hr_operations,ready,Referral,2026-11-16T09:00:00+00:00,,2026-11-16T09:00:00+00:00,,,ready,open,,personio,IT
+Employer 042,HR Operations Specialist,Amsterdam,hr_operations,screening,Easy Apply,2026-11-17T09:00:00+00:00,2026-11-17T09:00:00+00:00,2026-11-18T09:00:00+00:00,,,screening,open,2026-11-18T09:00:00+00:00,lever,NL
+Employer 180,People Analytics Specialist,Barcelona,people_analytics,submitted,Company site,2026-11-18T09:00:00+00:00,2026-11-21T09:00:00+00:00,2026-11-21T09:00:00+00:00,,,submitted,open,,recruitee,ES
+Employer 024,HR Advisor,Kraków,hr_advisory,submitted,Recruiter,2026-11-19T09:00:00+00:00,2026-11-21T09:00:00+00:00,2026-11-21T09:00:00+00:00,,,submitted,open,,lever,PL
+Employer 199,HR Advisor,Milan,hr_advisory,rejected,Easy Apply,2026-11-19T09:00:00+00:00,2026-11-23T09:00:00+00:00,2026-11-28T09:00:00+00:00,,,interview,rejected,2026-11-28T09:00:00+00:00,lever,IT
+Employer 053,HR Advisor,Munich,hr_advisory,submitted,Company site,2026-11-21T09:00:00+00:00,2026-11-25T09:00:00+00:00,2026-11-25T09:00:00+00:00,,,submitted,open,,recruitee,DE
+Employer 163,HR Operations Specialist,Barcelona,hr_operations,withdrawn,Company site,2026-11-22T09:00:00+00:00,,2026-11-22T09:00:00+00:00,,,drafted,withdrawn,,recruitee,ES
+Employer 141,HR Advisor,Milan,hr_advisory,ready,Easy Apply,2026-11-23T09:00:00+00:00,,2026-11-23T09:00:00+00:00,,,ready,open,,greenhouse,IT
+Employer 166,HR Operations Specialist,Kraków,hr_operations,submitted,Easy Apply,2026-11-25T09:00:00+00:00,2026-11-29T09:00:00+00:00,2026-11-29T09:00:00+00:00,,,submitted,open,,greenhouse,PL
+Employer 095,HR Advisor,Milan,hr_advisory,submitted,Company site,2026-11-26T09:00:00+00:00,2026-11-30T09:00:00+00:00,2026-11-30T09:00:00+00:00,,,submitted,open,,smartrecruiters,IT
+Employer 040,HR Operations Specialist,Barcelona,hr_operations,rejected,Job board,2026-11-27T09:00:00+00:00,2026-11-28T09:00:00+00:00,2026-11-29T09:00:00+00:00,,,submitted,rejected,2026-11-29T09:00:00+00:00,smartrecruiters,ES
+Employer 045,People Analytics Specialist,Barcelona,people_analytics,rejected,Company site,2026-11-28T09:00:00+00:00,2026-11-30T09:00:00+00:00,2026-12-01T09:00:00+00:00,,,submitted,rejected,2026-12-01T09:00:00+00:00,recruitee,ES
+Employer 058,People Analytics Specialist,Milan,people_analytics,drafted,Job board,2026-11-28T09:00:00+00:00,,2026-11-28T09:00:00+00:00,,,drafted,open,,workable,IT
+Employer 073,HR Operations Specialist,Kraków,hr_operations,submitted,Easy Apply,2026-11-28T09:00:00+00:00,2026-12-01T09:00:00+00:00,2026-12-01T09:00:00+00:00,,,submitted,open,,lever,PL

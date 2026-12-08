@@ -8,6 +8,7 @@ on:
       - reports/**
       - deliverables/**
       - data/applications.csv
+      - data/job_search_sample.csv
       - web/**
       - site-assets/**
       - .github/workflows/pages.yml
@@ -37,6 +38,7 @@ jobs:
           cp deliverables/recruiting_funnel.xlsx deliverables/brief.pdf deliverables/brief.html site/
           cp -R web/* site/tool/
           cp data/applications.csv site/tool/sample_applications.csv
+          cp data/job_search_sample.csv site/tool/sample_job_search.csv
           if [ -f site-assets/og.png ]; then cp site-assets/og.png site/og.png; fi
       - uses: actions/configure-pages@v5
         with:

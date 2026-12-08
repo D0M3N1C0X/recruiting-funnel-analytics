@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'">
+<title>Job-search funnel check</title>
+<meta name="description" content="Where your applications stop, which channels bring a reply or an interview, and whether a difference is real or too small to tell, from your own application tracker. Nothing leaves the computer.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Job-search funnel check">
+<meta property="og:description" content="The recruiting funnel from the candidate's side: replies, interviews and offers by channel, country and role, with an exact test for chance. Reads the file in the browser.">
+<meta property="og:url" content="https://d0m3n1c0x.github.io/recruiting-funnel-analytics/tool/job-search.html">
+<meta property="og:image" content="https://d0m3n1c0x.github.io/recruiting-funnel-analytics/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="design/strumenti.css">
+<style>
+  #colonne, #risultati { display: none; }
+  .s-table th:first-child, .s-table td:first-child { text-align: left; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .note { color: var(--muted); font-size: 14px; margin-top: 10px; }
+  .notes { margin: 0; padding-left: 20px; color: var(--ink-2); }
+  .rules { border-left: 4px solid var(--warn); background: var(--warn-wash); border-radius: var(--radius-s); padding: 14px 18px; margin-top: 16px; }
+  .rules ul { margin: 6px 0 0; padding-left: 20px; }
+  .range { color: var(--muted); font-size: 13px; white-space: nowrap; }
+  .s-actions.run { margin-top: 14px; }
+  .s-drop.is-done span { color: var(--ink-2); }
+  .dim + .dim { margin-top: 22px; }
+  .dim h3 { margin: 0 0 8px; font-size: 17px; }
+  @media print { #carica, #colonne, .s-privacy, .s-actions { display: none !important; } #risultati { display: block !important; } }
+</style>
+</head>
+<body>
+<main class="s-page">
+  <div class="s-top">
+    <a class="s-brand" href="../" data-i18n="brand">Recruiting funnel analytics</a>
+    <div class="s-lang" data-lang-switch role="group" aria-label="Language · Lingua">
+      <button type="button" data-lang="en">EN</button><button type="button" data-lang="it">IT</button>
+    </div>
+  </div>
+
+  <header class="s-hero">
+    <p class="s-eyebrow" data-i18n="eyebrow">Job-search funnel check · the same funnel, from the candidate's side</p>
+    <h1 data-i18n="title">Where do my applications stop, and what brings an interview?</h1>
+    <p data-i18n-html="lead">Load your application tracker, one row per application. You get the funnel from sent to offer, how often employers answer and how fast, and which channels, countries and roles bring interviews, with a test that tells a real difference from luck. The export of <a href="https://github.com/D0M3N1C0X/job-search-agent">job-search-agent</a> (<code>jsa export</code>) loads as it is.</p>
+  </header>
+
+  <div class="s-privacy" role="note">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
+    <span data-i18n="privacy">Your file stays on this computer: it is read by this page and sent nowhere. Go offline after the page has loaded and it still works.</span>
+  </div>
+
+  <section class="s-card" id="carica" aria-labelledby="h-file">
+    <h2 id="h-file"><span class="s-step">1</span><span data-i18n="step1">Your application tracker</span></h2>
+    <p class="s-sub" data-i18n="step1sub">An Excel or CSV file, one row per application. A status column is enough; how far each application got and how it ended, kept apart, are better. Channel, where the posting was, country, role and the dates of sending and of the first answer add the rest.</p>
+    <label class="s-drop" id="drop">
+      <input type="file" id="file" accept=".xlsx,.csv,text/csv">
+      <strong data-i18n="drop">Choose the file, or drop it here</strong>
+      <span id="file-name" data-i18n="dropHint">.xlsx or .csv</span>
+    </label>
+    <div class="s-actions">
+      <button type="button" class="s-btn" id="esempio" data-i18n="sample">Try it on a synthetic job search: 200 applications</button>
+      <span class="s-why"><a href="template_job_search.csv" download data-i18n="template">Column template</a></span>
+    </div>
+    <div class="s-msg is-error" id="errore" role="alert"></div>
+  </section>
+
+  <section class="s-card" id="colonne" aria-labelledby="h-col">
+    <h2 id="h-col"><span class="s-step">2</span><span data-i18n="step2">Check the columns</span></h2>
+    <p class="s-sub" data-i18n="step2sub">The page matched your columns by name. Correct any it got wrong; the starred one is needed.</p>
+    <div class="s-map" id="mappa"></div>
+    <div class="s-actions run"><button type="button" class="s-btn is-primary" id="calcola" data-i18n="run">Show the results</button></div>
+    <div class="s-msg is-info" id="avviso" role="status"></div>
+  </section>
+
+  <div id="risultati" aria-live="polite">
+    <div class="s-kpis" id="kpis"></div>
+
+    <div class="s-card">
+      <h2 data-i18n="aboutTitle">Before the numbers</h2>
+      <ul class="notes" id="notes"></ul>
+    </div>
+
+    <div class="s-card">
+      <h2 data-i18n="funTitle">The funnel</h2>
+      <p class="s-sub" data-i18n="funSub">Of the applications that reached each step, how many went on, were turned down, got no answer, were withdrawn or are still open. The rate counts only the settled ones: an application still waiting has not failed yet.</p>
+      <div class="s-table-wrap" tabindex="0" role="region" data-i18n-attr="aria-label:funTitle"><table class="s-table" id="tab-fun"></table></div>
+    </div>
+
+    <div class="s-card" id="sez-groups">
+      <h2 data-i18n="grpTitle">What brings an interview?</h2>
+      <p class="s-sub" data-i18n="grpSub">Each channel, source, country and role against all the others. The range is where the interview rate plausibly lies (95%); the reading comes from an exact test, adjusted for how many values are compared.</p>
+      <div id="groups"></div>
+      <div class="rules">
+        <strong data-i18n="rulesTitle">A difference is a reason to try something, not a proof</strong>
+        <ul>
+          <li data-i18n="rule1">More or fewer interviews than the rest: the difference is larger than luck explains. Put more of your time where it is higher; ask what is different where it is lower.</li>
+          <li data-i18n="rule2">No clear difference: the numbers so far cannot tell the two apart. That is not the same as no difference.</li>
+          <li data-i18n="rule3">Too few to tell: fewer than ten applications on one side. Keep going and look again.</li>
+          <li data-i18n="rule4">The page sees only the file. A channel may do well because you use it for the roles that fit you best; the test cannot see that, you can.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="s-actions">
+      <button type="button" class="s-btn is-primary" id="scarica" data-i18n="download">Download the results (Excel)</button>
+      <button type="button" class="s-btn" id="stampa" data-i18n="print">Print</button>
+    </div>
+  </div>
+
+  <footer class="s-foot">
+    <p data-i18n-html="foot">The calculations are checked against a Python twin on every change, like the rest of <a href="https://github.com/D0M3N1C0X/recruiting-funnel-analytics">recruiting-funnel-analytics</a>. For employers: <a href="./">the funnel check for an ATS export</a>. Built by Domenico Perroni.</p>
+  </footer>
+</main>
+<script type="module" src="job-search-app.js"></script>
+</body>
+</html>

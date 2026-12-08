@@ -79,7 +79,8 @@ Object.assign(T.it, {
   rule4: "Se uno strumento ordina o filtra le candidature, è un sistema di IA ad alto rischio per l'AI Act (allegato III, 4(a)), e il datore di lavoro deve sorvegliarlo durante l'uso. Questa analisi è quella sorveglianza.",
   srcSub: "Candidati per assunzione e quota che supera lo screening dei CV: quanto lavoro di screening costa ogni canale ai recruiter.",
 });
-for (const k of ["funSub", "fairSub", "rulesTitle", "rule1", "rule2", "rule3", "rule4", "srcSub"]) {
+T.it.jobSearch = "Cerchi lavoro? Lo stesso funnel per le tue candidature";
+for (const k of ["jobSearch", "funSub", "fairSub", "rulesTitle", "rule1", "rule2", "rule3", "rule4", "srcSub"]) {
   T.en[k] ??= document.querySelector(`[data-i18n="${k}"]`)?.textContent ?? "";
 }
 
