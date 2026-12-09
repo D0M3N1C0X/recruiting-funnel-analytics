@@ -121,7 +121,7 @@ a changed copy stops the build.
 
 | | |
 |---|---|
-| **Takes from** | [hr-people-analytics](https://github.com/D0M3N1C0X/hr-people-analytics) (employee file) · [workforce-cost-model](https://github.com/D0M3N1C0X/workforce-cost-model) (cost per hire) · [strategic-workforce-plan](https://github.com/D0M3N1C0X/strategic-workforce-plan) (hires and months to fill) · [job-search-agent](https://github.com/D0M3N1C0X/job-search-agent) (a candidate's own funnel, coming) · [excel-twin](https://github.com/D0M3N1C0X/excel-twin) (the check that every Excel figure matches Python) |
+| **Takes from** | [hr-people-analytics](https://github.com/D0M3N1C0X/hr-people-analytics) (employee file) · [workforce-cost-model](https://github.com/D0M3N1C0X/workforce-cost-model) (cost per hire) · [strategic-workforce-plan](https://github.com/D0M3N1C0X/strategic-workforce-plan) (hires and months to fill) · [job-search-agent](https://github.com/D0M3N1C0X/job-search-agent) (a candidate's own funnel) · [excel-twin](https://github.com/D0M3N1C0X/excel-twin) (the check that every Excel figure matches Python) |
 | **Gives to** | the reader: it is where the chain ends |
 
 [See the whole map →](https://d0m3n1c0x.github.io/map/) · every arrow checked against the code
