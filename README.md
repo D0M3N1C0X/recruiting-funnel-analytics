@@ -7,6 +7,7 @@ lost, whether selection is fair at every stage, and which channels bring people 
 
 [Report](https://d0m3n1c0x.github.io/recruiting-funnel-analytics/) ·
 [Funnel check for your own ATS export](https://d0m3n1c0x.github.io/recruiting-funnel-analytics/tool/) ·
+[Job-search funnel, for candidates](https://d0m3n1c0x.github.io/recruiting-funnel-analytics/tool/job-search.html) ·
 [Excel model](https://d0m3n1c0x.github.io/recruiting-funnel-analytics/recruiting_funnel.xlsx) ·
 [One-page brief (PDF)](deliverables/brief.pdf)
 
@@ -70,6 +71,22 @@ analysis should *not* make.
 - **A flag is a reason to look, not a finding of discrimination.** The analysis does not see what candidates bring.
   If a tool ranks or filters CVs, it is a high-risk AI system under the AI Act (Annex III, point 4(a)), and the
   employer must monitor it in use; this screen, run each quarter, is that monitoring.
+
+## The same funnel, from the candidate's side
+
+[The job-search funnel](https://d0m3n1c0x.github.io/recruiting-funnel-analytics/tool/job-search.html) asks the
+employer's questions about one person's job search: where the applications stop (sent, screening, interview, offer),
+how often and how fast employers answer, and which channels, countries and roles bring interviews. It reads any
+tracker with a status column, and the export of [job-search-agent](https://github.com/D0M3N1C0X/job-search-agent)
+(`jsa export`) as it is; the file stays in the browser.
+
+One person's search is small, so the page is built for small numbers: each value is tested against all the others
+with **Fisher's exact test**, adjusted for the number of values compared (Holm), and fewer than ten applications on
+either side is reported as *too few to tell*. An application still waiting is left out of the rates rather than
+counted as a failure. On the [synthetic example](data/job_search_sample.csv) (200 applications, two effects planted,
+see [data/README.md](data/README.md)) it finds both, referrals higher and one-click applications lower, and nothing
+in the other 17 comparisons. [src/job_search.py](src/job_search.py) is the reference;
+[web/job_search.js](web/job_search.js) is checked against it on every change.
 
 ## Three engines, one answer
 

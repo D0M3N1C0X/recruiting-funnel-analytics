@@ -4,7 +4,7 @@ Everything in one command, deterministic:
     python src/run_all.py
 
 synthetic ATS (generate) -> funnel -> fairness -> channels and cost -> reports/, the workbook and the browser
-tool's test vectors.
+tool's test vectors; then the synthetic job search and the job-search page's test vectors.
 """
 import time
 
@@ -17,6 +17,8 @@ import config as C
 import fairness
 import funnel
 import generate
+import generate_job_search
+import job_search
 import report_html
 import robustness
 import sources
@@ -57,8 +59,11 @@ def main() -> None:
     build_brief.build()
     n_cases = tool_reference.write(apps)
     wb = build_workbook.build(apps, reqs)
+    n_search = generate_job_search.write()
+    n_search_cases = job_search.write()
     print(f"{n_reqs} requisitions, {n_apps} applications -> reports/; workbook ({len(wb.checks)} checks); "
-          f"{n_cases} browser tool cases ({time.perf_counter() - start:.1f}s)")
+          f"{n_cases} browser tool cases; job search: {n_search} applications, {n_search_cases} cases "
+          f"({time.perf_counter() - start:.1f}s)")
 
 
 def _raw(row: pd.Series) -> tuple:

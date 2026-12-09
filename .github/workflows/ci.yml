@@ -44,6 +44,8 @@ jobs:
         run: pytest -q
       - name: The browser tool's JavaScript reproduces Python
         run: node tests/js/check_engine.mjs
+      - name: The job-search page's JavaScript reproduces Python
+        run: node tests/js/check_job_search.mjs
 
   workbook:
     # The whole analysis, recalculated by a real spreadsheet engine and checked against Python.
