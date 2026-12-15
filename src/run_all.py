@@ -3,7 +3,8 @@ Everything in one command, deterministic:
 
     python src/run_all.py
 
-synthetic ATS (generate) -> funnel -> fairness -> channels and cost -> reports/, the workbook and the browser
+synthetic ATS (generate, generate_scores) -> funnel -> fairness -> channels and cost -> interview validity
+-> reports/, the workbook and the browser
 tool's test vectors; then the synthetic job search and the job-search page's test vectors.
 """
 import time
@@ -18,16 +19,19 @@ import fairness
 import funnel
 import generate
 import generate_job_search
+import generate_scores
 import job_search
 import report_html
 import robustness
 import sources
 import tool_reference
+import validity
 
 
 def main() -> None:
     start = time.perf_counter()
     n_reqs, n_apps = generate.write()
+    n_scores = generate_scores.write()
     apps, reqs = funnel.load()
     C.REPORTS.mkdir(exist_ok=True)
     st = funnel.stages(apps)
@@ -54,14 +58,16 @@ def main() -> None:
     rb["power"].round(6).to_csv(C.REPORTS / "robustness_power.csv", index=False)
     pd.DataFrame([rb["false_alarms"]]).to_csv(C.REPORTS / "robustness_false_alarms.csv", index=False)
     rb["horizon"].round(4).to_csv(C.REPORTS / "robustness_channel_horizon.csv", index=False)
-    build_report.write(st, lv, plan, ttf, reqs, fs, opens, q, cost, rb)
+    vd = validity.run(plan["fy2027_hires"].sum())
+    build_report.write(st, lv, plan, ttf, reqs, fs, opens, q, cost, rb, vd)
     report_html.build()
     build_brief.build()
     n_cases = tool_reference.write(apps)
     wb = build_workbook.build(apps, reqs)
     n_search = generate_job_search.write()
     n_search_cases = job_search.write()
-    print(f"{n_reqs} requisitions, {n_apps} applications -> reports/; workbook ({len(wb.checks)} checks); "
+    print(f"{n_reqs} requisitions, {n_apps} applications, {n_scores} interview scores -> reports/; "
+          f"workbook ({len(wb.checks)} checks); "
           f"{n_cases} browser tool cases; job search: {n_search} applications, {n_search_cases} cases "
           f"({time.perf_counter() - start:.1f}s)")
 

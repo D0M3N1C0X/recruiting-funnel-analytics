@@ -35,6 +35,21 @@ And for the robustness checks:
 - **A channel the horizon table says needs three years of hiring** cannot be judged on retention this year. Do not
   move budget on it; decide on cost per hire and keep tracking.
 
+## Once a year: is the interview still choosing well?
+
+The quarterly screen asks whether selection is fair; once a year, ask whether it is informative. After the review
+cycle that gives most of the year's hires a first performance rating:
+
+| Step | Owner | Output |
+|---|---|---|
+| Export the interview score of **every** candidate interviewed, with its format, from the ATS; join the hires' first rating from the HR system | People analytics | One file: candidate, requisition, format, score, and for hires the rating |
+| Run the validity study ([methodology, section 6](methodology.md)): hires-only and corrected validity, by format; Cleary's test by group | People analytics | The validity table, with intervals, and the groups too small to test |
+| Read it with the TA lead. If the corrected validity of a format is near zero, or the interval of the gain over the other format sits below break-even, review its guide; if one line does not fit a group, review the anchors with someone from that group's roles | TA lead + HRBP | A decision per format, recorded with the quarterly review |
+
+Two things to refuse. A correlation on hires only is not the interview's validity, and reporting it will kill a good
+interview. And a rating from the same manager who interviewed can flatter the interview; where possible use a second
+rater's rating, or note the overlap.
+
 ## Questions leaders will ask, and the answer the analysis supports
 
 | Question | Answer |
@@ -42,6 +57,7 @@ And for the robustness checks:
 | "Are we discriminating against older candidates?" | The CV screen passes candidates aged 50+ at about half the rate of those under 30, and it is not chance or where they applied. That is a reason to examine the screen, not a finding of discrimination: the analysis does not see what candidates bring. |
 | "So everything else is fair?" | Of the eleven other comparisons, seven could have detected a four-fifths gap and did not, and one only a larger gap. Three had too few decisions to detect even a large one; those stay open. |
 | "Should we cut agencies?" | Per hire who stayed, an agency costs €13,917 against €4,061 from the careers site. That case stands on cost alone. On retention, one year is too few to say, and the report does not claim it. |
+| "Should every role get the structured interview?" | Corrected for range restriction, its score predicts performance at 0.37 against 0.16 for the usual conversation. At about €591 of interviewer time per hire against roughly €2,583 of value in the first year, it breaks even at a gain of 0.05, far below what the pilot and the research both show. Roll it out, and keep scoring everyone so the next study can check it. |
 | "How many applicants do we need next year?" | About 26,510, for the workforce plan's 681 hires, at this year's yield by department. |
 
 ## Pitfalls that make the screen worthless

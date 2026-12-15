@@ -1,0 +1,5 @@
+dimension,group,reference,hires_group,hires_reference,intercept_diff,intercept_se,slope_diff,slope_se,reading
+gender,F,M,431,428,0.0467,0.0562,-0.0514,0.0565,one line fits both
+age_band,Under 30,30-49,402,453,0.1075,0.0563,0.0116,0.0563,one line fits both
+age_band,50+,30-49,4,453,,,,,too few hires to test
+career_break,1,0,121,738,0.0332,0.0808,-0.0439,0.0788,one line fits both

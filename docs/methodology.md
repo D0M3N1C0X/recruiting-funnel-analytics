@@ -119,7 +119,80 @@ does not.
 **Known limits.** One year of hires; exposure capped at year end; no adjustment for role mix by channel (agencies
 may fill harder roles). The rate ratio intervals are Wald intervals on the log scale, adequate at these counts.
 
-## 6. Three engines
+## 6. Interview validity ([src/validity.py](../src/validity.py))
+
+Fairness asks whether selection treats groups alike. Validity asks whether it chooses well, and an employer that
+cannot answer the second has no defence of the first: a screen that is fair and uninformative is a lottery.
+
+### The data and what is planted
+
+The organisation piloted a **structured interview** on half its requisitions, drawn at random, and kept the usual
+conversation on the others. Each scored candidate (everyone who reached the interview and did not withdraw) gets a
+score from [src/generate_scores.py](../src/generate_scores.py): every candidate has a true performance T, standard
+normal in the pool; the panel sees S = rT + sqrt(1 - r^2)e and moves the candidate on when S clears a bar. The bar is
+set so the share rejected is the share in applications.csv, and the scores are drawn consistently with who passed.
+A hire's T is their real performance rating from the employee file, ranked among the hires and mapped onto the
+distribution of T among candidates who clear the bar.
+
+| Planted | Value | Source |
+|---|---|---|
+| Validity of the structured interview, on true performance in the pool | 0.42 | Sackett, Zhang, Berry & Lievens (2022), *Journal of Applied Psychology* 107(11) |
+| Validity of the unstructured interview | 0.19 | same |
+| Group differences in score, either format | none | |
+
+The scores have a seed of their own (`SCORE_SEED`), so the ATS and every earlier number are unchanged.
+
+### Why hires only is the wrong reading, and the correction
+
+Performance is only observed for hires, and hires passed the interview. Among them the score varies less than among
+candidates, so its correlation with performance is smaller than in the pool the interview has to sort: the
+**direct range restriction** problem. Thorndike's Case II correction puts the spread back:
+
+    R = (r / u) / sqrt(1 + r^2 (1/u^2 - 1)),   u = SD(score among hires) / SD(score among everyone scored)
+
+The ATS holds every candidate's score, so u is measured, not assumed; that is the practical reason to keep the scores
+of the people who were not hired. Intervals come from 2,000 bootstrap resamples of requisitions within each format.
+
+| Choice | Why | Alternative considered |
+|---|---|---|
+| Case II (direct restriction on the score) | Here the interview decides on the score, so the restriction is direct by construction | Case IV / indirect range restriction (Hunter, Schmidt & Le 2006): right when selection runs on something correlated with the score, as with a CV screen before it. On real data, the honest report gives both |
+| No correction for the rating's unreliability | The generator plants no rating error beyond its five whole steps; correcting for a reliability of 0.52, as meta-analyses do, would overstate validity here | On real data, the interrater reliability of ratings is the largest correction and the most argued about (Sackett and others 2022 argue for restraint); report it separately |
+| 200 redraws of the scores | One pilot can be lucky or unlucky; the spread over redraws separates what is wrong by design (hires only) from what is only noisy | A single analytic standard error: it says how wide, not whether the method is biased |
+
+**What the correction cannot recover.** A performance rating in five whole steps carries less than true performance,
+and an impression recorded as a whole number carries less than the panel saw. Over 200 redraws the corrected value
+averages below the planted one for both formats, and further below for the unstructured interview, whose score is a
+whole number. That is a finding, not a defect: recording a decimal from a scoring guide is part of what a structured
+interview buys.
+
+### Utility: what the gain is worth
+
+The Brogden-Cronbach-Gleser model: value per hire per year = gain in validity x SDy x mean standard score of the
+people the interview passes. SDy, the money value of one standard deviation of performance, is set at 40% of base
+pay, the rule of thumb in Schmidt & Hunter (1998). It is the softest number in the section: estimates differ widely
+with the complexity of the job, and utility figures computed this way have a record of
+running high (Sturman 2000 shows adjustments for taxes, discounting and variable costs can cut them by more than
+half). So the report also gives the **break-even**: the validity gain at which the extra interviewer time pays for
+itself, at 40% and at half of it. The decision rests on the break-even being far below what the pilot and the
+literature both show, not on the euro headline.
+
+Costs are stated in config.py: 1.5 extra interviewer hours per candidate at EUR 55, and EUR 1,500 to write and
+validate each interview guide, one per department and level.
+
+### Does it predict alike? Cleary's test
+
+Among hires, rating is regressed on score (standardised within format), group and their product. A non-zero group
+term means a common line would over- or under-predict one group at every score (intercept bias); a non-zero product,
+that the score predicts more steeply for one group (slope bias). Groups under 30 hires are not tested. Candidates
+aged 50+ fall under that line: four hires, because the CV screen stops most of them earlier. The interview's
+fairness for them cannot be checked until the CV screen is fixed, which is one more reason to fix it first.
+
+**Known limits.** One performance rating per hire, a few months into the job for the latest; the rating comes from
+the same managers who interviewed, which on real data can inflate validity (criterion contamination). The pilot is
+randomised by requisition, so the two formats differ only by chance in department and level mix; with real data,
+check the balance before comparing.
+
+## 7. Three engines
 
 The same answers are computed three ways, and CI fails if they disagree:
 
@@ -127,13 +200,16 @@ The same answers are computed three ways, and CI fails if they disagree:
   on three Python versions and fails if any committed output changes.
 - **Excel**: every figure is a live formula on the ATS export itself. LibreOffice recalculates the workbook in CI
   and 138 results are reconciled with Python to 1e-9 relative.
+- The **interview validity** analysis (section 6) is Python only: it is a once-a-year study, not a quarterly
+  screen, and has no place in the spreadsheet or the browser tool yet. Its arithmetic is checked by closed-form and
+  simulation tests instead.
 - **JavaScript**: the browser tool's engine is recomputed in Node on five slices of the data and compared with
   Python on 1,690 values.
 
 The three engines exist for a practical reason: an HR team will use the spreadsheet or the browser tool, not the
 Python, and a number that differs between the tool they use and the report they read is a number nobody trusts.
 
-## 7. What changes on real data
+## 8. What changes on real data
 
 | Here | On a real ATS |
 |---|---|
@@ -141,3 +217,5 @@ Python, and a number that differs between the tool they use and the report they 
 | Age band known for everyone | Age is often not collected; use voluntary equality monitoring, and report the response rate |
 | One year | Pool at least four quarters before reading small groups; track the same screen quarterly |
 | Planted truth | No truth: the robustness checks are what stands in for it |
+| Interview scores for every candidate | Many ATSs keep only the hire's scorecard; without the others' scores u cannot be measured and the correction rests on an assumed one. Keep every scorecard |
+| Ratings a year after hire for everyone | Ratings arrive on the review cycle; wait for one full cycle and use the first rating after six months in the job |

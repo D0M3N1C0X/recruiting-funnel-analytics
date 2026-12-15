@@ -62,8 +62,111 @@ def _robustness(rb: dict, gaps: pd.DataFrame) -> list[str]:
     return lines
 
 
+def _validity(vd: dict) -> list[str]:
+    """Section 5: the interview's validity, from validity.py."""
+    v = vd["validity"].set_index("format")
+    rs = vd["redraws"].set_index("format")
+    ut, dp, gp, rt = vd["utility"], vd["differential"], vd["gaps"], vd["retention"]
+    s, u, d = v.loc["Structured"], v.loc["Unstructured"], v.loc["Difference"]
+    few = dp[dp["reading"] == "too few hires to test"]
+    misfit = dp[dp["reading"] == "the common line misfits one group"]
+    half = C.SDY_SHARE / 2
+    be_half = ut["cost_per_hire"] / (half * ut["mean_base"] * ut["zbar"])
+    labels = {"F": "women", "M": "men", "Under 30": "under 30", "30-49": "30-49", "50+": "50+", "1": "a career break",
+              "0": "no career break"}
+    return [
+        "## 5. Does the interview pick people who do the job well?",
+        "",
+        f"Fairness asks whether selection treats groups alike; validity asks whether it chooses well. The organisation "
+        f"piloted a structured interview (the same questions, a scoring guide, five rated answers averaged) on half of "
+        f"its requisitions, drawn at random, and kept the usual conversation on the other half. {int(s.scored + u.scored):,} "
+        f"candidates were scored; the {int(s.hires + u.hires):,} hires carry a performance rating from the employee "
+        "file. The scores are synthetic, with the validity planted at the meta-analytic values (Sackett and others, "
+        f"2022): {C.PLANTED_VALIDITY['Structured']:.2f} structured, {C.PLANTED_VALIDITY['Unstructured']:.2f} unstructured.",
+        "",
+        "| Interview | Scored | Hires | Hires only | 95% interval | Spread kept (u) | Corrected | 95% interval | Planted |",
+        "|---|---:|---:|---:|---|---:|---:|---|---:|",
+        *[f"| {f} | {int(r.scored):,} | {int(r.hires)} | {r.naive:.2f} | {r.naive_low:.2f} to {r.naive_high:.2f} | "
+          f"{r.u:.2f} | {r.corrected:.2f} | {r.corrected_low:.2f} to {r.corrected_high:.2f} | {r.planted:.2f} |"
+          for f, r in ((f, v.loc[f]) for f in ("Structured", "Unstructured"))],
+        f"| Difference | | | {d.naive:.2f} | | | {d.corrected:.2f} | {d.corrected_low:.2f} to {d.corrected_high:.2f} | "
+        f"{d.planted:.2f} |",
+        "",
+        f"**Read among hires only, the structured interview looks weak: {s.naive:.2f}.** That is the number most "
+        "organisations would compute, and it is wrong by design. Performance is only seen for people the interview "
+        f"passed, so among them the score varies less: {s.u:.2f} of its spread in the pool for the structured "
+        f"interview, {u.u:.2f} for the unstructured. Putting the spread back (Thorndike's Case II, with the pool's "
+        f"spread from the ATS) gives **{s.corrected:.2f} against {u.corrected:.2f}**: the structured interview is worth "
+        f"about {d.corrected:.2f} of correlation more, with an interval from {d.corrected_low:.2f} to "
+        f"{d.corrected_high:.2f} that stays above zero.",
+        "",
+        f"**One pilot, or the method?** The same pilot drawn {C.REDRAWS} times with new scores:",
+        "",
+        "![Interview validity in 200 runs of the same pilot](figures/validity_redraws.svg)",
+        "",
+        "| Interview | Planted | Hires only, average | Corrected, average | Corrected, 90% of runs |",
+        "|---|---:|---:|---:|---|",
+        *[f"| {f} | {r.planted:.2f} | {r.naive_mean:.2f} | {r.corrected_mean:.2f} | {r.corrected_p05:.2f} to "
+          f"{r.corrected_p95:.2f} |" for f, r in ((f, rs.loc[f]) for f in ("Structured", "Unstructured"))],
+        "",
+        f"Reading hires only lands below half the truth in {100 * rs.loc['Structured', 'naive_share_below_half_truth']:.0f}% "
+        f"of runs for the structured interview. The correction gets most of the way, not all: a performance rating "
+        f"in five whole steps carries less than true performance, and so does an impression recorded as a whole "
+        f"number, which is why the unstructured interview recovers only {rs.loc['Unstructured', 'corrected_mean']:.2f} "
+        f"of its {C.PLANTED_VALIDITY['Unstructured']:.2f}. Recording one decimal from a scoring guide is part of what makes "
+        f"the structured interview better. The structured interview comes out ahead in "
+        f"{100 * rs.loc['Difference', 'structured_ahead']:.1f}% of runs.",
+        "",
+        f"**Is it worth the interviewers' time?** The Brogden-Cronbach-Gleser model turns validity into money: the "
+        f"gain in correlation, times what one standard deviation of performance is worth, times how far above average "
+        f"the people the interview passes score ({ut['zbar']:.2f} standard deviations, at its {_pct(ut['pass_rate'])} "
+        f"pass rate). With a standard deviation of performance worth {_pct(C.SDY_SHARE, 0)} of base pay "
+        f"({_eur(ut['sdy'])} on these hires' average of {_eur(ut['mean_base'])}), the structured interview is worth about "
+        f"**{_eur(ut['value_per_hire_year'])} per hire in the first year**. It costs "
+        f"{C.INTERVIEW_HOURS_EXTRA:g} more interviewer hours per candidate, {ut['interviews_per_hire']:.1f} candidates "
+        f"per hire, {_eur(C.INTERVIEWER_HOUR_EUR)} an hour: **{_eur(ut['cost_per_hire'])} per hire**, plus "
+        f"{_eur(ut['guide_cost'])} once for {ut['guides']} interview guides. It breaks even at a validity gain of "
+        f"**{ut['breakeven_gain']:.2f}**; at half the value per standard deviation ({_pct(half, 0)} of pay, the cautious "
+        f"reading), at {be_half:.2f}.",
+        "",
+        f"For the {ut['hires_next_year']:,.0f} hires the workforce plan asks for in FY2027, that is about "
+        f"€{ut['net_next_year'] / 1e6:.1f} million net in their first year at the estimated gain. At the bottom of the "
+        f"interval ({ut['low_gain']:.2f}) it would lose €{-ut['net_next_year_low'] / 1e6:.1f} million: one pilot does not prove the case on its "
+        "own. What makes the decision is that the pilot agrees with decades of studies of the same question, and that "
+        "the cost is small and reversible. Utility figures of this kind run high; the method notes say why and by how much.",
+        "",
+        "**Does the score predict alike for everyone?** Cleary's test asks whether one line from score to rating fits "
+        "both groups, or whether a common line would over- or under-predict one of them: the difference in intercept "
+        "and in slope between the groups' lines, in rating points per standard deviation of score.",
+        "",
+        "| Group | Against | Hires | Intercept difference | Slope difference | Reading |",
+        "|---|---|---:|---|---|---|",
+        *[f"| {labels[r.group].capitalize()} | {labels[r.reference]} | {r.hires_group} | "
+          + ("-" if r.hires_group < 30 else f"{r.intercept_diff:+.2f} (se {r.intercept_se:.2f})") + " | "
+          + ("-" if r.hires_group < 30 else f"{r.slope_diff:+.2f} (se {r.slope_se:.2f})") + f" | {r.reading} |"
+          for r in dp.itertuples()],
+        "",
+        ("One line fits every group that can be tested. " if not len(misfit) else
+         "The common line misfits " + ", ".join(labels[r.group] for r in misfit.itertuples()) + ". ")
+        + "".join(f"Candidates aged {labels[r.group]} cannot be tested: {r.hires_group} hires, because the CV screen "
+                  "(section 2) stops most of them before the interview. " for r in few.itertuples()),
+        "",
+        "Scores themselves, among everyone interviewed (standardised difference, 95% interval): "
+        + "; ".join(f"{labels[r.group]} against {labels[r.reference]} {r.d:+.2f} ({r.low:+.2f} to {r.high:+.2f}, "
+                    f"{r.scored_group:,} scored)" for r in gp.itertuples())
+        + ". None is planted and none is found; the 50+ interval is wide because so few reach the interview.",
+        "",
+        f"**And who stays?** Among the {rt['hires']} hires, the interview score and leaving by June correlate "
+        f"{rt['r']:+.2f} ({rt['low']:+.2f} to {rt['high']:+.2f}). The interview was built to predict performance, "
+        f"and in this organisation performance does not predict who leaves either ({rt['rating_r']:+.2f}). Retention is "
+        "the channel's question (section 3), not the interview's.",
+        "",
+    ]
+
+
 def write(st: pd.DataFrame, lv: pd.DataFrame, plan: pd.DataFrame, ttf: pd.DataFrame, reqs: pd.DataFrame,
-          fs: pd.DataFrame, opens: pd.DataFrame, q: pd.DataFrame, cost: pd.DataFrame, rb: dict | None = None) -> str:
+          fs: pd.DataFrame, opens: pd.DataFrame, q: pd.DataFrame, cost: pd.DataFrame, rb: dict | None = None,
+          vd: dict | None = None) -> str:
     apps = int(st.iloc[0]["reached"])
     hires = int(lv["hires"].sum())
     leaky = st.iloc[1:].sort_values("pass_rate").iloc[0]
@@ -196,6 +299,7 @@ def write(st: pd.DataFrame, lv: pd.DataFrame, plan: pd.DataFrame, ttf: pd.DataFr
         "all.",
         "",
         *(_robustness(rb, gaps) if rb else []),
+        *(_validity(vd) if vd else []),
         "---",
         "Synthetic data. Not legal advice.",
         "",
