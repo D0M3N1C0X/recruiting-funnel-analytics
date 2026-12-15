@@ -109,5 +109,47 @@ The base is workforce-cost-model's external recruitment cost per hire by country
 | Referral | 16 | 53 | 3.3 |
 | Agency | 17 | 54 | 3.2 |
 
+## 5. Does the interview pick people who do the job well?
+
+Fairness asks whether selection treats groups alike; validity asks whether it chooses well. The organisation piloted a structured interview (the same questions, a scoring guide, five rated answers averaged) on half of its requisitions, drawn at random, and kept the usual conversation on the other half. 6,156 candidates were scored; the 859 hires carry a performance rating from the employee file. The scores are synthetic, with the validity planted at the meta-analytic values (Sackett and others, 2022): 0.42 structured, 0.19 unstructured.
+
+| Interview | Scored | Hires | Hires only | 95% interval | Spread kept (u) | Corrected | 95% interval | Planted |
+|---|---:|---:|---:|---|---:|---:|---|---:|
+| Structured | 3,145 | 434 | 0.21 | 0.12 to 0.30 | 0.55 | 0.37 | 0.22 to 0.50 | 0.42 |
+| Unstructured | 3,011 | 425 | 0.12 | 0.02 to 0.21 | 0.73 | 0.16 | 0.03 to 0.29 | 0.19 |
+| Difference | | | 0.10 | | | 0.21 | 0.02 to 0.40 | 0.23 |
+
+**Read among hires only, the structured interview looks weak: 0.21.** That is the number most organisations would compute, and it is wrong by design. Performance is only seen for people the interview passed, so among them the score varies less: 0.55 of its spread in the pool for the structured interview, 0.73 for the unstructured. Putting the spread back (Thorndike's Case II, with the pool's spread from the ATS) gives **0.37 against 0.16**: the structured interview is worth about 0.21 of correlation more, with an interval from 0.02 to 0.40 that stays above zero.
+
+**One pilot, or the method?** The same pilot drawn 200 times with new scores:
+
+![Interview validity in 200 runs of the same pilot](figures/validity_redraws.svg)
+
+| Interview | Planted | Hires only, average | Corrected, average | Corrected, 90% of runs |
+|---|---:|---:|---:|---|
+| Structured | 0.42 | 0.24 | 0.39 | 0.27 to 0.49 |
+| Unstructured | 0.19 | 0.09 | 0.13 | 0.02 to 0.23 |
+
+Reading hires only lands below half the truth in 24% of runs for the structured interview. The correction gets most of the way, not all: a performance rating in five whole steps carries less than true performance, and so does an impression recorded as a whole number, which is why the unstructured interview recovers only 0.13 of its 0.19. Recording one decimal from a scoring guide is part of what makes the structured interview better. The structured interview comes out ahead in 99.5% of runs.
+
+**Is it worth the interviewers' time?** The Brogden-Cronbach-Gleser model turns validity into money: the gain in correlation, times what one standard deviation of performance is worth, times how far above average the people the interview passes score (0.80 standard deviations, at its 49.6% pass rate). With a standard deviation of performance worth 40% of base pay (€15,250 on these hires' average of €38,126), the structured interview is worth about **€2,583 per hire in the first year**. It costs 1.5 more interviewer hours per candidate, 7.2 candidates per hire, €55 an hour: **€591 per hire**, plus €52,500 once for 35 interview guides. It breaks even at a validity gain of **0.05**; at half the value per standard deviation (20% of pay, the cautious reading), at 0.10.
+
+For the 681 hires the workforce plan asks for in FY2027, that is about €1.3 million net in their first year at the estimated gain. At the bottom of the interval (0.02) it would lose €0.3 million: one pilot does not prove the case on its own. What makes the decision is that the pilot agrees with decades of studies of the same question, and that the cost is small and reversible. Utility figures of this kind run high; the method notes say why and by how much.
+
+**Does the score predict alike for everyone?** Cleary's test asks whether one line from score to rating fits both groups, or whether a common line would over- or under-predict one of them: the difference in intercept and in slope between the groups' lines, in rating points per standard deviation of score.
+
+| Group | Against | Hires | Intercept difference | Slope difference | Reading |
+|---|---|---:|---|---|---|
+| Women | men | 431 | +0.05 (se 0.06) | -0.05 (se 0.06) | one line fits both |
+| Under 30 | 30-49 | 402 | +0.11 (se 0.06) | +0.01 (se 0.06) | one line fits both |
+| 50+ | 30-49 | 4 | - | - | too few hires to test |
+| A career break | no career break | 121 | +0.03 (se 0.08) | -0.04 (se 0.08) | one line fits both |
+
+One line fits every group that can be tested. Candidates aged 50+ cannot be tested: 4 hires, because the CV screen (section 2) stops most of them before the interview. 
+
+Scores themselves, among everyone interviewed (standardised difference, 95% interval): women against men -0.01 (-0.06 to +0.04, 3,042 scored); 50+ against 30-49 +0.09 (-0.33 to +0.51, 22 scored); under 30 against 30-49 -0.02 (-0.07 to +0.03, 2,832 scored); a career break against no career break +0.05 (-0.03 to +0.12, 761 scored). None is planted and none is found; the 50+ interval is wide because so few reach the interview.
+
+**And who stays?** Among the 859 hires, the interview score and leaving by June correlate -0.01 (-0.08 to +0.05). The interview was built to predict performance, and in this organisation performance does not predict who leaves either (-0.01). Retention is the channel's question (section 3), not the interview's.
+
 ---
 Synthetic data. Not legal advice.

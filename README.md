@@ -3,7 +3,8 @@
 # recruiting-funnel-analytics
 
 **One year of recruiting at a 4,000-person employer, read from its applicant tracking system: where candidates are
-lost, whether selection is fair at every stage, and which channels bring people who stay, at what cost.**
+lost, whether selection is fair at every stage, whether the interview picks people who do the job well, and which
+channels bring people who stay, at what cost.**
 
 [Report](https://d0m3n1c0x.github.io/recruiting-funnel-analytics/) ·
 [Funnel check for your own ATS export](https://d0m3n1c0x.github.io/recruiting-funnel-analytics/tool/) ·
@@ -15,13 +16,14 @@ lost, whether selection is fair at every stage, and which channels bring people 
 |---|---|
 | Where are candidates lost? | The interview is the narrowest step: 15.9% go on. 9.8% of applicants withdraw along the way, the loss a recruiting team can act on |
 | Is selection fair? | One gap, at one stage: candidates aged 50+ pass the CV screen at 0.52 times the rate of those under 30, beyond chance. Women and men, and people with and without a career break: no gap anywhere |
+| Does the interview choose well? | Read among hires only, as most teams would, the structured interview correlates 0.21 with performance. Corrected for range restriction it is 0.37, against 0.16 for the usual conversation (planted: 0.42 and 0.19). Worth about €2,583 per hire in the first year, for €591 of interviewer time |
 | Which channels? | Referrals need 22.7 applicants per hire, the job board 48.8. Job-board and agency hires leave faster, but one year of hires is too few to confirm it |
 | At what cost? | Per hire who stayed, the careers site costs €4,061 and an agency €13,917; recruiting cost €4,684,177 in the year |
 | What does next year need? | The workforce plan's 681 FY2027 hires mean attracting about 26,510 applicants |
 
 The organisation is the portfolio's own: the employer in Milan, Kraków, Munich and Barcelona that
 [hr-people-analytics](https://github.com/D0M3N1C0X/hr-people-analytics) describes. Its 859 hires of FY2026 are the
-real people of that employee file; the other 33,960 candidates are synthetic, with three effects planted and stated
+real people of that employee file; the other 33,960 candidates are synthetic, with five effects planted and stated
 in [data/README.md](data/README.md), so every finding can be checked against the truth - including the ones the
 analysis should *not* make.
 
@@ -42,7 +44,14 @@ analysis should *not* make.
    [workforce-cost-model](https://github.com/D0M3N1C0X/workforce-cost-model)'s cost per hire by country plus each
    channel's own cost; and cost per hire who stayed.
 
-4. **Would it survive a sceptic?** ([src/robustness.py](src/robustness.py)). The checks a people analytics
+4. **Does the interview choose well?** ([src/validity.py](src/validity.py)). A structured interview piloted on half
+   the requisitions, drawn at random: how well each format's score predicts first-year performance, corrected for
+   **range restriction** (performance is only seen for people the interview passed, so hires-only correlations run
+   low by design; Thorndike's Case II puts the spread back from the scores of everyone interviewed); the same pilot
+   run 200 times to separate a biased method from an unlucky draw; what the gain is worth and where it breaks even
+   (Brogden-Cronbach-Gleser utility); and **Cleary's test** of whether one score-to-performance line fits women and
+   men, age bands and career breaks alike.
+5. **Would it survive a sceptic?** ([src/robustness.py](src/robustness.py)). The checks a people analytics
    colleague would ask for next: every comparison repeated *within* department and level (Cochran-Mantel-Haenszel),
    so a gap cannot be explained away by where people applied; the smallest gap each comparison could have detected
    (power), so a "no gap" on 22 decisions is read as *not enough data*; the whole screen rerun on 200 shuffles of
@@ -68,6 +77,11 @@ analysis should *not* make.
   three times as likely to have a career break; neither shows a gap, because neither was treated differently.
 - **It says when a year is not enough.** The planted channel effects point the right way and do not clear the
   adjustment; the report calls them a watch item rather than a reason to move budget.
+- **It refuses the hires-only reading of validity.** A correlation computed on hires is the number most teams
+  would report, and it puts the structured interview at half its worth; the report shows it next to the corrected
+  value and the truth, and says what the correction still cannot recover: a rating in five whole steps.
+- **It says who cannot be checked.** Four hires aged 50+ are too few to test whether the interview predicts alike
+  for them; the reason is the CV screen's gap, so the report sends the reader back to it.
 - **A flag is a reason to look, not a finding of discrimination.** The analysis does not see what candidates bring.
   If a tool ranks or filters CVs, it is a high-risk AI system under the AI Act (Annex III, point 4(a)), and the
   employer must monitor it in use; this screen, run each quarter, is that monitoring.
@@ -92,7 +106,7 @@ in the other 17 comparisons. [src/job_search.py](src/job_search.py) is the refer
 
 | | What | Checked by |
 |---|---|---|
-| Python | The pipeline: `python src/run_all.py` rebuilds the data, the report, the workbook and the tool's test cases, byte for byte | CI on Python 3.12, 3.13 and 3.14: rebuilding must change nothing |
+| Python | The pipeline: `python src/run_all.py` rebuilds the data, the report, the workbook and the tool's test cases, byte for byte. The interview validity study lives here only, checked by closed-form and simulation tests | CI on Python 3.12, 3.13 and 3.14: rebuilding must change nothing |
 | Excel | [recruiting_funnel.xlsx](deliverables/recruiting_funnel.xlsx): the ATS export on one sheet, every result a live formula on it (`COUNTIFS`, `NORM.S.DIST`, Holm with `RANK` and `MAXIFS`) | LibreOffice recalculates it in CI and 138 results are reconciled with Python |
 | Browser | [The funnel check](web/): load your own ATS export (CSV or Excel); it is read in the page and sent nowhere | Node recomputes five slices of the data and compares 1,690 values with Python |
 

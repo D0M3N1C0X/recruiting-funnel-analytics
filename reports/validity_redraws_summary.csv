@@ -1,0 +1,4 @@
+format,planted,naive_mean,corrected_mean,corrected_p05,corrected_p95,naive_share_below_half_truth,structured_ahead
+Structured,0.42,0.2436,0.3875,0.275,0.4898,0.235,
+Unstructured,0.19,0.0947,0.1316,0.0195,0.2304,0.495,
+Difference,0.23,,0.2559,0.1124,0.4086,,0.995

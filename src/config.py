@@ -27,9 +27,11 @@ WCM_SHA256 = "7a70c7db813539b8cb5600ad6ea172945dde4c80407c73f995dc6fac84ff2fc9" 
 
 ATS = DATA / "applications.csv"
 REQUISITIONS = DATA / "requisitions.csv"
+SCORES = DATA / "interview_scores.csv"
 
 FY_START, FY_END = date(2025, 7, 1), date(2026, 6, 30)
 SEED = 2026
+SCORE_SEED = 2027          # interview scores: a stream of their own, so the ATS above never changes
 
 COUNTRIES = ["IT", "PL", "DE", "ES"]
 DEPARTMENTS = ["Customer Service", "Operations", "Tech", "Sales", "Finance", "HR"]
@@ -74,3 +76,20 @@ PLANTED_AGE_CV = 0.55
 LEAVER_SOURCE_WEIGHT = {"Agency": 2.5, "Job board": 1.3}
 
 FOUR_FIFTHS = 0.80       # the four-fifths rule: a selection rate below 80% of the highest group's is a warning
+
+# ---- Interview validity (generate_scores.py, validity.py) --------------------------------------------------------
+# Half of the requisitions, drawn at random, ran a structured interview; the others an unstructured one.
+STRUCTURED_SHARE = 0.5
+# 4. Planted: how well each format's score tracks true job performance in the applicant pool (operational validity).
+#    The values are the meta-analytic estimates in Sackett, Zhang, Berry & Lievens (2022), Journal of Applied
+#    Psychology 107(11), 2040-2068: structured interviews 0.42, unstructured 0.19.
+PLANTED_VALIDITY = {"Structured": 0.42, "Unstructured": 0.19}
+# 5. Planted: neither format scores candidates differently by gender, age band or career break.
+REDRAWS = 200            # other draws of the scores (seeds SCORE_SEED + 1 ...), to show how much one pilot can vary
+
+# What a better hire is worth (Brogden-Cronbach-Gleser utility), illustrative and stated:
+SDY_SHARE = 0.40         # the money value of one standard deviation of performance, as a share of base pay: the
+                         # rule of thumb in Schmidt & Hunter (1998); an upper-end reading, see docs/methodology.md
+INTERVIEW_HOURS_EXTRA = 1.5   # interviewer hours a structured interview adds per candidate (guide, scoring, panel)
+INTERVIEWER_HOUR_EUR = 55     # loaded cost of an interviewer hour
+GUIDE_COST_EUR = 1500         # writing and validating one interview guide, per department and level, once

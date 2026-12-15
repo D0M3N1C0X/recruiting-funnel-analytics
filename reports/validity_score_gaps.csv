@@ -1,0 +1,5 @@
+dimension,group,reference,scored_group,scored_reference,d,low,high
+gender,F,M,3042,2966,-0.0137,-0.0643,0.0369
+age_band,50+,30-49,22,3302,0.0876,-0.3317,0.5069
+age_band,Under 30,30-49,2832,3302,-0.0204,-0.0706,0.0298
+career_break,1,0,761,5395,0.0457,-0.0302,0.1216
