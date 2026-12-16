@@ -18,9 +18,9 @@ channels bring people who stay, at what cost.**
 |---|---|
 | Where are candidates lost? | The interview is the narrowest step: 15.9% go on. 9.8% of applicants withdraw along the way, the loss a recruiting team can act on |
 | Is selection fair? | One gap, at one stage: candidates aged 50+ pass the CV screen at 0.52 times the rate of those under 30, beyond chance. Women and men, and people with and without a career break: no gap anywhere |
-| Does the interview choose well? | Read among hires only, as most teams would, the structured interview correlates 0.21 with performance. Corrected for range restriction it is 0.37, against 0.16 for the usual conversation (planted: 0.42 and 0.19). Worth about €2,583 per hire in the first year, for €591 of interviewer time |
+| Does the interview choose well? | Read among hires only, as most teams would, the structured interview correlates 0.21 with performance. Corrected for range restriction it is 0.37, against 0.16 for the usual conversation (planted: 0.42 and 0.19). Worth about €2,583 per hire in the first year if a standard deviation of performance is worth 40% of pay, €1,291 at the cautious 20%, for €591 of interviewer time |
 | Which channels? | Referrals need 22.7 applicants per hire, the job board 48.8. Job-board and agency hires leave faster, but one year of hires is too few to confirm it |
-| At what cost? | Per hire who stayed, the careers site costs €4,061 and an agency €13,917; recruiting cost €4,684,177 in the year |
+| At what cost? | Per hire who stayed, the careers site costs €4,061 and an agency €13,917; recruiting cost about €4.7 million in the year |
 | What does next year need? | The workforce plan's 681 FY2027 hires mean attracting about 26,510 applicants |
 | And on real data? | The same tests on Eurostat's figures for the four countries: women find work at 0.87 to 1.41 times the men's rate, no gap. But 45 of 196 single quarters cross four-fifths against 9 of 181 four-quarter averages: one ratio alone is often noise. Older job-seekers stay out of work longer in three of four countries, and Spain has 11.7 unemployed per vacancy against 1.5 in Germany, so next year's applicant plan should be made country by country ([section 6](reports/report.md#6-the-same-questions-on-the-real-labour-market)) |
 
