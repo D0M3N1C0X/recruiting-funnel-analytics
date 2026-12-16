@@ -12,6 +12,8 @@ channels bring people who stay, at what cost.**
 [Excel model](https://d0m3n1c0x.github.io/recruiting-funnel-analytics/recruiting_funnel.xlsx) ·
 [One-page brief (PDF)](deliverables/brief.pdf)
 
+<p align="center"><sub>Runs on <b>Velatura</b>, the fictional company this portfolio's HR projects share: 4,000 people in Milan, Kraków, Munich and Barcelona, one employee file, one org chart (<a href="https://github.com/D0M3N1C0X/hr-people-analytics/tree/main/data#org---the-organisation-the-portfolio-shares">the register</a>). <a href="https://d0m3n1c0x.github.io/cases/one-organisation.html">Read them as one story</a>.</sub></p>
+
 | Question | Answer |
 |---|---|
 | Where are candidates lost? | The interview is the narrowest step: 15.9% go on. 9.8% of applicants withdraw along the way, the loss a recruiting team can act on |
