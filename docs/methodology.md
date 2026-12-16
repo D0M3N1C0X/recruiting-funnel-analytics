@@ -209,7 +209,22 @@ The same answers are computed three ways, and CI fails if they disagree:
 The three engines exist for a practical reason: an HR team will use the spreadsheet or the browser tool, not the
 Python, and a number that differs between the tool they use and the report they read is a number nobody trusts.
 
-## 8. What changes on real data
+## 8. The real labour market ([src/public_data.py](../src/public_data.py))
+
+Section 6 of the report puts the first two questions to Eurostat's published statistics for the same four countries.
+
+| Choice | Why | Alternative rejected |
+|---|---|---|
+| Job-finding rate (unemployed in one quarter, employed in the next) as the market's selection rate | It is a pass rate in the same sense as a stage: people who were candidates, and the share who got through | Employment rates by sex: they mix who looks for work with who is hired |
+| Ratio only, no test of chance | Published aggregates are survey-weighted thousands with no sample size; a two-proportion test on them would be made up | Treating thousands as counts: p-values far too small |
+| A year's average next to single quarters | Shows how often the four-fifths rule fires on noise: the national version of section 2's phone screen | Single quarters only |
+| Rolling windows break at a missing quarter | 2021-Q1 is not published for Italy and Poland (the new survey regulation); a window across it would join two years | Joining the published quarters |
+| Duration of unemployment by age as the age proxy | Eurostat has no transitions by age; the share looking for under a year is the nearest published figure | Unemployment rates by age: they measure who loses work as much as who finds it |
+| Unemployment rate over vacancy rate | Available for all four countries (Italy publishes the rate, not vacancy counts) | Unemployed per vacancy from counts: not possible for Italy |
+
+None of it feeds the synthetic ATS or changes a number in sections 1-5.
+
+## 9. What changes on real data
 
 | Here | On a real ATS |
 |---|---|

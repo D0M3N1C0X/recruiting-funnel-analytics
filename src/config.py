@@ -14,6 +14,7 @@ DATA = ROOT / "data"
 REPORTS = ROOT / "reports"
 DELIVERABLES = ROOT / "deliverables"
 WEB = ROOT / "web"
+EUROSTAT = DATA / "public" / "eurostat"
 
 # ---- Inputs from the rest of the portfolio, pinned by checksum -------------------------------------------------
 SOURCE_EMPLOYEES = DATA / "source" / "employees.csv"
@@ -24,6 +25,14 @@ SWP_HIRES = DATA / "source" / "swp_hires_fy2027.csv"                            
 SWP_HIRES_SHA256 = "83a866f9c04c50c61e8e7fe28a7ef719833afe3001f08aeae9305f987172edec"   # FY2027 hires, at e8e531a
 WCM_CONFIG = DATA / "source" / "wcm_config.py.txt"                                     # workforce-cost-model
 WCM_SHA256 = "7a70c7db813539b8cb5600ad6ea172945dde4c80407c73f995dc6fac84ff2fc9"         # at commit bdcfa57
+
+# Eurostat snapshots read by public_data.py, written by fetch_eurostat.py on 16 December 2026. Real, published data.
+PUBLIC_SHA256 = {
+    "lfsi_long_q": "0c753c84cd7a6ca758250b2583a9e48821be591d81bd10112c8af50997277e85",
+    "lfsa_ugad": "45c1787a39df9ad47c777ec44f5bacfe74a4719c4800ffe7708d8cfba8d9d1bc",
+    "jvs_q_nace2": "2e8bceb3c8ebbe24ce966d3df9cea4a183f5df73964c66f39d023ddeb3c6ce87",
+    "une_rt_q": "8006b4a88c5503c32d52a8a42bb0d1a8d9cf5f162853f1583897dbedc9e3f2ff",
+}
 
 ATS = DATA / "applications.csv"
 REQUISITIONS = DATA / "requisitions.csv"

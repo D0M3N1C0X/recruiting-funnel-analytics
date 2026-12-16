@@ -3,6 +3,18 @@
 What changed in the analysis, newest first. Figures move only when the data or the method does, and every change
 that moves a published number says so here.
 
+## 2026-12-16: the same questions on the real labour market
+
+Added, without changing any earlier number:
+
+- **Section 6 of the report** ([src/public_data.py](src/public_data.py), snapshots in
+  [data/public/eurostat](data/public/eurostat), refreshed by [src/fetch_eurostat.py](src/fetch_eurostat.py)): the
+  four-fifths rule on Eurostat's job-finding rates of women and men in Italy, Poland, Germany and Spain (0.87 to
+  1.41 today, no gap; 45 of 196 single quarters cross four-fifths against 9 of 181 four-quarter averages, 8 of them
+  Poland's, ending in 2011-2014); the share of unemployed people looking for under a year, 50-64 against 25-49 (Spain 0.74,
+  EU 0.81); and unemployed per vacancy (Spain 11.7, Germany 1.5) against the ATS's flat 39-42 applicants per hire.
+- Methodology section 8; "What changes on real data" becomes section 9.
+
 ## 2026-12-15: does the interview choose well?
 
 Added, without changing any earlier number (the interview scores have a seed of their own):
