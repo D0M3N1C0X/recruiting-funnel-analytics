@@ -128,7 +128,8 @@ def _validity(vd: dict) -> list[str]:
         f"per hire, {_eur(C.INTERVIEWER_HOUR_EUR)} an hour: **{_eur(ut['cost_per_hire'])} per hire**, plus "
         f"{_eur(ut['guide_cost'])} once for {ut['guides']} interview guides. It breaks even at a validity gain of "
         f"**{ut['breakeven_gain']:.2f}**; at half the value per standard deviation ({_pct(half, 0)} of pay, the cautious "
-        f"reading), at {be_half:.2f}.",
+        f"reading), the interview is worth about {_eur(ut['value_per_hire_year'] / 2)} per hire and breaks even at "
+        f"{be_half:.2f}.",
         "",
         f"For the {ut['hires_next_year']:,.0f} hires the workforce plan asks for in FY2027, that is about "
         f"€{ut['net_next_year'] / 1e6:.1f} million net in their first year at the estimated gain. At the bottom of the "
@@ -372,7 +373,7 @@ def write(st: pd.DataFrame, lv: pd.DataFrame, plan: pd.DataFrame, ttf: pd.DataFr
         f"illustrative (agency fee {_pct(C.AGENCY_FEE, 0)} of base pay, referral bonus {_eur(C.REFERRAL_BONUS)}, "
         f"adverts per requisition {', '.join(f'{k} {_eur(v)}' for k, v in C.AD_COST.items())}). Per hire who stayed, "
         f"{cheap} is the cheapest channel ({_eur(cost.loc[cheap, 'cost_per_hire_who_stayed'])}) and {dear} the dearest "
-        f"({_eur(cost.loc[dear, 'cost_per_hire_who_stayed'])}). FY2026 recruiting cost {_eur(cost['total'].sum())} in "
+        f"({_eur(cost.loc[dear, 'cost_per_hire_who_stayed'])}). FY2026 recruiting cost about €{cost['total'].sum() / 1e6:.1f} million in "
         "all.",
         "",
         *(_robustness(rb, gaps) if rb else []),
