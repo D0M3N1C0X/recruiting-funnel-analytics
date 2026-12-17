@@ -22,6 +22,7 @@ channels bring people who stay, at what cost.**
 | Which channels? | Referrals need 22.7 applicants per hire, the job board 48.8. Job-board and agency hires leave faster, but one year of hires is too few to confirm it |
 | At what cost? | Per hire who stayed, the careers site costs €4,061 and an agency €13,917; recruiting cost €4,684,177 in the year |
 | What does next year need? | The workforce plan's 681 FY2027 hires mean attracting about 26,510 applicants |
+| And on real data? | The same tests on Eurostat's figures for the four countries: women find work at 0.87 to 1.41 times the men's rate, no gap. But 45 of 196 single quarters cross four-fifths against 9 of 181 four-quarter averages: one ratio alone is often noise. Older job-seekers stay out of work longer in three of four countries, and Spain has 11.7 unemployed per vacancy against 1.5 in Germany, so next year's applicant plan should be made country by country ([section 6](reports/report.md#6-the-same-questions-on-the-real-labour-market)) |
 
 The organisation is the portfolio's own: the employer in Milan, Kraków, Munich and Barcelona that
 [hr-people-analytics](https://github.com/D0M3N1C0X/hr-people-analytics) describes. Its 859 hires of FY2026 are the

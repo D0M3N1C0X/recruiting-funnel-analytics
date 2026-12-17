@@ -1,0 +1,5 @@
+file	url	retrieved
+lfsi_long_q	https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsi_long_q?format=JSON&lang=EN&geo=IT&geo=PL&geo=DE&geo=ES&geo=EU27_2020&wstatus=UNE_EMP&unit=PC_UNE&s_adj=NSA	2026-12-16
+lfsa_ugad	https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/lfsa_ugad?format=JSON&lang=EN&geo=IT&geo=PL&geo=DE&geo=ES&geo=EU27_2020&sex=T&sinceTimePeriod=2015	2026-12-16
+jvs_q_nace2	https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/jvs_q_nace2?format=JSON&lang=EN&geo=IT&geo=PL&geo=DE&geo=ES&geo=EU27_2020&nace_r2=B-S&sizeclas=TOTAL&s_adj=NSA&indic_em=JVR&sinceTimePeriod=2015-Q1	2026-12-16
+une_rt_q	https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/une_rt_q?format=JSON&lang=EN&geo=IT&geo=PL&geo=DE&geo=ES&geo=EU27_2020&sex=T&age=Y15-74&unit=PC_ACT&s_adj=NSA&sinceTimePeriod=2015-Q1	2026-12-16

@@ -151,5 +151,24 @@ Scores themselves, among everyone interviewed (standardised difference, 95% inte
 
 **And who stays?** Among the 859 hires, the interview score and leaving by June correlate -0.01 (-0.08 to +0.05). The interview was built to predict performance, and in this organisation performance does not predict who leaves either (-0.01). Retention is the channel's question (section 3), not the interview's.
 
+## 6. The same questions on the real labour market
+
+The ATS is synthetic; the four labour markets it recruits from are not. Eurostat publishes how many unemployed people find a job each quarter, how long they have been looking, and how many vacancies there are, so the report's first two questions can be put to real data. Snapshots in data/public/eurostat, pinned by checksum.
+
+**Women and men: no gap today, and a lesson about single quarters.** Of the people unemployed in one quarter, the share employed in the next is the labour market's own selection rate. Over the last four published quarters (2025-Q4 to 2026-Q3) women found work at 0.87 times the men's rate in Italy, 1.41 in Poland, 1.07 in Germany and 0.90 in Spain: none below four-fifths. Quarter by quarter the picture is noisier. Since 2010-Q2, in Italy, Poland and Spain, **45 of 196 single quarters cross four-fifths, but only 9 of 181 four-quarter averages do**, and 8 of those are Poland, ending between 2011-Q3 and 2014-Q3: a gap that lasted, then reversed (its single quarters range from 0.48 to 1.60). That is the phone screen of section 2 at national scale: a ratio below four-fifths on its own is often noise. Published aggregates give no sample size, so the half of section 2's test that measures chance cannot be run on them; on its own data an employer can, and should.
+
+| Country | Women find work, % a quarter | Men | Ratio | Quarters below four-fifths | Four-quarter averages below |
+|---|---:|---:|---:|---:|---:|
+| Italy | 8.0 | 9.2 | 0.87 | 12 of 65 | 1 of 59 |
+| Poland | 18.8 | 13.3 | 1.41 | 21 of 65 | 8 of 59 |
+| Germany | 26.2 | 24.6 | 1.07 | 0 of 22 | 0 of 19 |
+| Spain | 25.0 | 28.0 | 0.90 | 12 of 66 | 0 of 63 |
+
+**Age: older job-seekers stay out of work longer, most in Spain.** Eurostat has no job-finding rate by age; the nearest figure is the share of unemployed people looking for less than a year. In 2025 it was 43% at 50-64 against 43% at 25-49 in Italy, 63% at 50-64 against 72% at 25-49 in Poland, 59% at 50-64 against 73% at 25-49 in Germany, 52% at 50-64 against 71% at 25-49 in Spain (EU 0.81 as a ratio). Read as section 2 reads a stage, Spain falls below four-fifths. This cannot say that any employer screens older candidates out; it says that the gap the ATS shows at the CV screen (0.52) would land on people who already find work hardest. It also makes the four-fifths rule's blind spot concrete: a national ratio of 0.8-0.9 can hide employers well below it.
+
+**How hard each market is to hire in: 8 times as many jobseekers per vacancy in Spain as in Germany.** Unemployment rate over job vacancy rate, 2025-Q1 to 2025-Q4: 3.4 in Italy, 4.0 in Poland, 1.5 in Germany, 11.7 in Spain. The synthetic ATS draws about the same number of applicants per hire everywhere (40, 42, 40, 39). On real data the FY2027 estimate of section 1 should be made country by country: a search in Germany will draw fewer applicants than one in Spain, and the referral and agency channels of section 3 matter most where the market is tight.
+
+*Eurostat `lfsi_long_q` (transitions from unemployment to employment, % of the unemployed, not seasonally adjusted; 2021-Q1 not published for Italy and Poland, the break of the new survey regulation; Germany from 2021-Q2), `lfsa_ugad` (unemployed by age and duration, annual), `jvs_q_nace2` (job vacancy rate, industry, construction and services) and `une_rt_q` (unemployment rate, 15-74). The ratio of the two rates is unemployed people per vacancy up to the different denominators (labour force and jobs). `src/public_data.py`, refreshed by `src/fetch_eurostat.py`.*
+
 ---
-Synthetic data. Not legal advice.
+Synthetic data, except section 6 (Eurostat's published statistics). Not legal advice.

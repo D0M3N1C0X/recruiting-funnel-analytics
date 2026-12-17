@@ -1,6 +1,7 @@
 # The data
 
-Everything here is synthetic. Nothing describes a real person or a real employer.
+Everything here is synthetic except `public/eurostat/`: published national statistics, used in section 6 of the
+report to put the same questions to the real labour market. Nothing describes a real person or a real employer.
 
 | File | What it is | Where it comes from |
 |---|---|---|
@@ -14,6 +15,17 @@ Everything here is synthetic. Nothing describes a real person or a real employer
 | `source/wcm_config.py.txt` | The cost model's settings, read for `COST_PER_HIRE` (parsed, never executed) | [workforce-cost-model](https://github.com/D0M3N1C0X/workforce-cost-model) at `bdcfa57` |
 
 Every file in `source/` is checked against a SHA-256 pinned in `src/config.py`; a changed copy stops the build.
+
+| File in `public/eurostat/` | What it is |
+|---|---|
+| `lfsi_long_q.json` | Eurostat labour market transitions: the unemployed of one quarter who are employed in the next, % of the unemployed, by sex, not seasonally adjusted |
+| `lfsa_ugad.json` | Eurostat unemployed people by age and duration of unemployment, annual, from 2015 |
+| `jvs_q_nace2.json` | Eurostat job vacancy rate, industry, construction and services (`B-S`), all employer sizes, from 2015 |
+| `une_rt_q.json` | Eurostat unemployment rate, 15-74, % of the labour force, from 2015 |
+| `SOURCES.tsv` | Each snapshot's address and retrieval date (16 December 2026) |
+
+Written by `src/fetch_eurostat.py` for Italy, Poland, Germany, Spain and the EU, pinned by SHA-256 in
+`src/config.py` (`PUBLIC_SHA256`); the build reads the snapshots and never calls the API.
 
 ## How the ATS is built
 

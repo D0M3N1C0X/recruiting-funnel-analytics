@@ -5,6 +5,7 @@ data. Every figure here is also in a CSV next to it.
 import pandas as pd
 
 import config as C
+import public_data
 
 
 def _pct(x: float, d: int = 1) -> str:
@@ -164,9 +165,85 @@ def _validity(vd: dict) -> list[str]:
     ]
 
 
+def _public(pub: dict, fs: pd.DataFrame) -> list[str]:
+    """Section 6: the same questions on the real labour market of the four countries (Eurostat)."""
+    g, a, sl = pub["gender"], pub["age"], pub["slack"]
+    names = {"IT": "Italy", "PL": "Poland", "DE": "Germany", "ES": "Spain"}
+    flagged = g[g["below_quarter"] > 0]
+    q_all, q_below = int(flagged["quarters"].sum()), int(flagged["below_quarter"].sum())
+    y_all, y_below = int(flagged["years"].sum()), int(flagged["below_year"].sum())
+    persistent = g["below_year"].idxmax()
+    lo, hi = g.loc[persistent, "lowest"], g.loc[persistent, "highest"]
+    jf = public_data.job_finding_ratios(persistent)
+    below = jf.index[jf["ratio_4q"] < C.FOUR_FIFTHS]
+    run_from, run_to = below[0], below[-1]
+    cv = fs[(fs["stage"] == "CV screen") & (fs["group"] == "50+")].iloc[0]
+    older_below = [c for c in C.COUNTRIES if a.loc[c, "ratio"] < C.FOUR_FIFTHS]
+    tight, loose = sl["unemployed_per_vacancy"].idxmin(), sl["unemployed_per_vacancy"].idxmax()
+    return [
+        "## 6. The same questions on the real labour market",
+        "",
+        "The ATS is synthetic; the four labour markets it recruits from are not. Eurostat publishes how many unemployed "
+        "people find a job each quarter, how long they have been looking, and how many vacancies there are, so the "
+        "report's first two questions can be put to real data. Snapshots in data/public/eurostat, pinned by checksum.",
+        "",
+        "**Women and men: no gap today, and a lesson about single quarters.** Of the people unemployed in one quarter, "
+        "the share employed in the next is the labour market's own selection rate. Over the last four published "
+        f"quarters ({g['from'].iloc[0]} to {g['to'].iloc[0]}) women found work at "
+        f"{g.loc[C.COUNTRIES[0], 'ratio']:.2f} times the men's rate in {names[C.COUNTRIES[0]]}, "
+        + ", ".join(f"{g.loc[c, 'ratio']:.2f} in {names[c]}" for c in C.COUNTRIES[1:-1])
+        + f" and {g.loc[C.COUNTRIES[-1], 'ratio']:.2f} in {names[C.COUNTRIES[-1]]}: none below four-fifths. Quarter "
+        f"by quarter the picture is noisier. Since {g['first'].min()}, in "
+        f"{', '.join(names[c] for c in flagged.index[:-1])} and {names[flagged.index[-1]]}, "
+        f"**{q_below} of {q_all} single quarters cross four-fifths, but only {y_below} of {y_all} four-quarter "
+        f"averages do**, and {g.loc[persistent, 'below_year']} of those are {names[persistent]}, ending between "
+        f"{run_from} and {run_to}: a gap that lasted, then reversed (its single quarters range from {lo:.2f} to "
+        f"{hi:.2f}). That is the "
+        "phone screen of section 2 at national scale: a ratio below four-fifths on its own is often noise. Published "
+        "aggregates give no sample size, so the half of section 2's test that measures chance cannot be run on them; "
+        "on its own data an employer can, and should.",
+        "",
+        "| Country | Women find work, % a quarter | Men | Ratio | Quarters below four-fifths | Four-quarter averages "
+        "below |",
+        "|---|---:|---:|---:|---:|---:|",
+        *[f"| {names[c]} | {r.women:.1f} | {r.men:.1f} | {r.ratio:.2f} | {r.below_quarter} of {r.quarters} | "
+          f"{r.below_year} of {r.years} |" for c, r in g.iterrows()],
+        "",
+        f"**Age: older job-seekers stay out of work longer, most in {names[a.loc[C.COUNTRIES, 'ratio'].idxmin()]}.** "
+        "Eurostat has no job-finding rate by age; the nearest figure is the share of unemployed people looking for "
+        f"less than a year. In {public_data.AGE_YEAR} it was "
+        + ", ".join(f"{_pct(a.loc[c, 'older'], 0)} at 50-64 against {_pct(a.loc[c, 'younger'], 0)} at 25-49 in "
+                    f"{names[c]}" for c in C.COUNTRIES)
+        + f" (EU {a.loc['EU27_2020', 'ratio']:.2f} as a ratio). "
+        + (f"Read as section 2 reads a stage, {', '.join(names[c] for c in older_below)} "
+           f"{'falls' if len(older_below) == 1 else 'fall'} below four-fifths. " if older_below else "")
+        + "This cannot say that any employer screens older candidates out; it says that the gap the ATS shows at the "
+        f"CV screen ({cv.impact_ratio:.2f}) would land on people who already find work hardest. It also makes the "
+        "four-fifths rule's blind spot concrete: a national ratio of 0.8-0.9 can hide employers well below it.",
+        "",
+        f"**How hard each market is to hire in: {sl.loc[loose, 'unemployed_per_vacancy'] / sl.loc[tight, 'unemployed_per_vacancy']:.0f} "
+        f"times as many jobseekers per vacancy in {names[loose]} as in {names[tight]}.** Unemployment rate over job "
+        f"vacancy rate, {sl['from'].iloc[0]} to {sl['to'].iloc[0]}: "
+        + ", ".join(f"{sl.loc[c, 'unemployed_per_vacancy']:.1f} in {names[c]}" for c in C.COUNTRIES)
+        + ". The synthetic ATS draws about the same number of applicants per hire everywhere ("
+        + ", ".join(f"{sl.loc[c, 'per_hire']:.0f}" for c in C.COUNTRIES)
+        + f"). On real data the FY2027 estimate of section 1 should be made country by country: a search in "
+        f"{names[tight]} will draw fewer applicants than one in {names[loose]}, and the referral and agency channels "
+        "of section 3 matter most where the market is tight.",
+        "",
+        "*Eurostat `lfsi_long_q` (transitions from unemployment to employment, % of the unemployed, not seasonally "
+        "adjusted; 2021-Q1 not published for Italy and Poland, the break of the new survey regulation; Germany from "
+        "2021-Q2), `lfsa_ugad` (unemployed by age and duration, annual), `jvs_q_nace2` (job vacancy rate, industry, "
+        "construction and services) and `une_rt_q` (unemployment rate, 15-74). The ratio of the two rates is "
+        "unemployed people per vacancy up to the different denominators (labour force and jobs). "
+        "`src/public_data.py`, refreshed by `src/fetch_eurostat.py`.*",
+        "",
+    ]
+
+
 def write(st: pd.DataFrame, lv: pd.DataFrame, plan: pd.DataFrame, ttf: pd.DataFrame, reqs: pd.DataFrame,
           fs: pd.DataFrame, opens: pd.DataFrame, q: pd.DataFrame, cost: pd.DataFrame, rb: dict | None = None,
-          vd: dict | None = None) -> str:
+          vd: dict | None = None, pub: dict | None = None) -> str:
     apps = int(st.iloc[0]["reached"])
     hires = int(lv["hires"].sum())
     leaky = st.iloc[1:].sort_values("pass_rate").iloc[0]
@@ -300,8 +377,9 @@ def write(st: pd.DataFrame, lv: pd.DataFrame, plan: pd.DataFrame, ttf: pd.DataFr
         "",
         *(_robustness(rb, gaps) if rb else []),
         *(_validity(vd) if vd else []),
+        *(_public(pub, fs) if pub else []),
         "---",
-        "Synthetic data. Not legal advice.",
+        "Synthetic data, except section 6 (Eurostat's published statistics). Not legal advice.",
         "",
     ]
     text = "\n".join(lines)

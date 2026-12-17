@@ -21,6 +21,7 @@ import generate
 import generate_job_search
 import generate_scores
 import job_search
+import public_data
 import report_html
 import robustness
 import sources
@@ -59,7 +60,8 @@ def main() -> None:
     pd.DataFrame([rb["false_alarms"]]).to_csv(C.REPORTS / "robustness_false_alarms.csv", index=False)
     rb["horizon"].round(4).to_csv(C.REPORTS / "robustness_channel_horizon.csv", index=False)
     vd = validity.run(plan["fy2027_hires"].sum())
-    build_report.write(st, lv, plan, ttf, reqs, fs, opens, q, cost, rb, vd)
+    pub = public_data.run(apps)
+    build_report.write(st, lv, plan, ttf, reqs, fs, opens, q, cost, rb, vd, pub)
     report_html.build()
     build_brief.build()
     n_cases = tool_reference.write(apps)
