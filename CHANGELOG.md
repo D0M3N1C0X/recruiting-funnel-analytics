@@ -3,6 +3,13 @@
 What changed in the analysis, newest first. Figures move only when the data or the method does, and every change
 that moves a published number says so here.
 
+## [1.0.0] - 2026-12-21
+
+The first tagged release. It gathers everything below.
+
+- **For contributors and first-time readers**: a status line in the README that says how far the project has been
+  tested, [CONTRIBUTING.md](CONTRIBUTING.md), issue forms and a pull request template.
+
 ## 2026-12-16: the same questions on the real labour market
 
 Added, without changing any earlier number:
