@@ -30,6 +30,10 @@ real people of that employee file; the other 33,960 candidates are synthetic, wi
 in [data/README.md](data/README.md), so every finding can be checked against the truth - including the ones the
 analysis should *not* make.
 
+<!-- portfolio-status:start · generated from d0m3n1c0x.github.io/map/portfolio.json by tools/map.py; edit there, not here -->
+> **Status: synthetic demo.** Python, Excel and the browser tool give the same figures. The applicants are generated, so the gaps it finds say nothing about a real selection process. Last checked: 21 December 2026.
+<!-- portfolio-status:end -->
+
 ## What it does
 
 1. **The funnel** ([src/funnel.py](src/funnel.py)). Reached, went on, rejected and withdrew at each of six stages;
