@@ -9,7 +9,7 @@ data. Each section names the module that implements it.
 **The organisation is real within the portfolio; the candidates are not.** The 859 hires of FY2026 (1 July 2025 to
 30 June 2026) are the people in hr-people-analytics' employee file, with their real department, level, country,
 gender, age, pay and, where they left, exit date. Everyone else in the ATS - 33,960 candidates - is generated
-([src/generate.py](../src/generate.py)), with three effects planted and documented in
+([src/generate.py](../src/generate.py)), with five effects planted and documented in
 [data/README.md](../data/README.md).
 
 Why synthetic candidates around real hires, rather than all-synthetic? Because the hires are where every analysis

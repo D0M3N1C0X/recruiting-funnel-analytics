@@ -66,6 +66,8 @@ FIELDS = [
 ]
 
 _DATE = re.compile(r"^(\d{4})-(\d{2})-(\d{2})")
+# Day first: what Excel in Europe writes when it saves a CSV.
+_EUROPEAN = re.compile(r"(\d{1,2})[./-](\d{1,2})[./-](\d{4})(?!\d)")
 
 
 def _norm(v: object) -> str:
@@ -78,11 +80,13 @@ def _text(v: object) -> str | None:
 
 
 def _date(v: object) -> date | None:
-    m = _DATE.match(str("" if v is None else v).strip())
-    if not m:
+    text = str("" if v is None else v).strip()
+    m, european = _DATE.match(text), _EUROPEAN.match(text)
+    if not (m or european):
         return None
+    y, mo, d = (m[1], m[2], m[3]) if m else (european[3], european[2], european[1])
     try:
-        return date(int(m[1]), int(m[2]), int(m[3]))
+        return date(int(y), int(mo), int(d))
     except ValueError:
         return None
 

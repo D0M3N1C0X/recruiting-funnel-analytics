@@ -225,7 +225,7 @@ year's yield by department.</p>
 <li>Why the gap exists: the analysis does not see what candidates bring. That is what the re-review is for.</li>
 </ul></div>
 
-<footer>Synthetic candidates around the real hires of the portfolio's employee file; three effects planted and
+<footer>Synthetic candidates around the real hires of the portfolio's employee file; five effects planted and
 documented. Method, robustness checks and templates: <a href="{REPORT_URL}">{REPORT_URL.removeprefix("https://")}</a>
 · github.com/D0M3N1C0X/recruiting-funnel-analytics. Not legal advice.</footer>
 </main>
