@@ -21,7 +21,7 @@ const T = {
     h_furthest_stage: "Applied, CV screen, Phone screen, Interview, Offer, Hired", h_outcome: "Rejected, Withdrew, Not selected, Declined offer, Hired",
     h_gender: "F or M; other values are left out of the comparison", h_age_band: "Under 30, 30-49, 50+, or the age in years",
     h_career_break: "1 or 0, yes or no: a gap of a year or more in the CV",
-    errMissing: "These columns are needed: {cols}.", errRead: "The file could not be read: {msg}",
+    errMissing: "These columns are needed: {cols}.", errRead: "The file could not be read: {msg}", errEmpty: "The file has no rows.",
     errRows: "{n} rows could not be read and were left out, for example row {row}: {field} “{value}”.",
     errNone: "No row could be read. The stages and outcomes must use the names in the column hints.",
     kApps: "Applications", kHires: "Hires", kPer: "Applicants per hire", kGaps: "Gaps found",
@@ -52,7 +52,7 @@ const T = {
     h_furthest_stage: "Applied, CV screen, Phone screen, Interview, Offer, Hired", h_outcome: "Rejected, Withdrew, Not selected, Declined offer, Hired",
     h_gender: "F o M; gli altri valori restano fuori dal confronto", h_age_band: "Under 30, 30-49, 50+, o l'età in anni",
     h_career_break: "1 o 0, sì o no: una pausa di almeno un anno nel CV",
-    errMissing: "Servono queste colonne: {cols}.", errRead: "Il file non si legge: {msg}",
+    errMissing: "Servono queste colonne: {cols}.", errRead: "Il file non si legge: {msg}", errEmpty: "Il file non ha righe.",
     errRows: "{n} righe non si leggono e sono state escluse, per esempio la riga {row}: {field} «{value}».",
     errNone: "Nessuna riga leggibile. Fasi ed esiti devono usare i nomi indicati sotto le colonne.",
     kApps: "Candidature", kHires: "Assunzioni", kPer: "Candidati per assunzione", kGaps: "Divari trovati",
@@ -94,7 +94,10 @@ function message(id, text) { const el = $(id); el.textContent = text || ""; el.c
 
 async function load(file) {
   message("errore", "");
-  try { table = await readTable(file, { fields: FIELDS }); } catch (err) { message("errore", i18n.t("errRead", { msg: err.message })); return; }
+  let read;
+  try { read = await readTable(file, { fields: FIELDS }); } catch (err) { message("errore", i18n.t("errRead", { msg: err.message })); return; }
+  if (!read.rows.length) { message("errore", i18n.t("errEmpty")); return; }
+  table = read;
   $("file-name").textContent = file.name;
   $("drop").classList.add("is-done");
   mapping = matchColumns(table.headers, FIELDS, savedMapping("funnel", table.headers)).mapping;

@@ -9,7 +9,8 @@ Fixed, without changing any published number:
 
 - **The browser tools read files as Excel saves them**: a CSV in Excel's own encoding kept its accents broken, and a tab-separated
   "Unicode text" file, a title above the columns or a workbook whose first sheet is a cover note stopped the page.
-  `tests/js/check_table.mjs` now checks each of them in CI.
+  `tests/js/check_table.mjs` now checks each of them in CI. An empty file is
+  now named as such.
 - **The job-search page reads day-first dates** (04/06/2026), which is how Excel in Europe rewrites 2026-06-04 when it
   saves a CSV. Before, they were read as missing and the time to an answer vanished without a word.
 - The brief and the methodology said three planted effects; since the interview study there are five, as the README says.

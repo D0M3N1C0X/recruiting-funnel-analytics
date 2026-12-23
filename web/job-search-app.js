@@ -11,7 +11,7 @@ const en = {
   h_furthest_stage: "shortlisted, drafted, ready, submitted, screening, interview, offer (or a single status column)",
   h_outcome: "open, offer, rejected, withdrawn, ghosted",
   h_submitted_at: "YYYY-MM-DD or DD/MM/YYYY; a time after the date is ignored", h_first_reply_at: "the employer's first answer, a rejection included",
-  errMissing: "This column is needed: {cols}.", errRead: "The file could not be read: {msg}",
+  errMissing: "This column is needed: {cols}.", errRead: "The file could not be read: {msg}", errEmpty: "The file has no rows.",
   errRows: "{n} rows could not be read and were left out, for example row {row}: {field} “{value}”.",
   errNone: "No row could be read. The stages and outcomes must use the names in the column hints.",
   kSent: "Applications sent", kReply: "Answered", kInterview: "Interviews", kOffer: "Offers",
@@ -47,7 +47,7 @@ const it = {
   h_furthest_stage: "shortlisted, drafted, ready, submitted, screening, interview, offer (o un'unica colonna di stato)",
   h_outcome: "open, offer, rejected, withdrawn, ghosted",
   h_submitted_at: "AAAA-MM-GG o GG/MM/AAAA; l'ora dopo la data è ignorata", h_first_reply_at: "la prima risposta dell'azienda, anche un no",
-  errMissing: "Serve questa colonna: {cols}.", errRead: "Il file non si legge: {msg}",
+  errMissing: "Serve questa colonna: {cols}.", errRead: "Il file non si legge: {msg}", errEmpty: "Il file non ha righe.",
   errRows: "{n} righe non si leggono e sono state escluse, per esempio la riga {row}: {field} «{value}».",
   errNone: "Nessuna riga leggibile. Fasi ed esiti devono usare i nomi indicati sotto le colonne.",
   kSent: "Candidature inviate", kReply: "Con risposta", kInterview: "Colloqui", kOffer: "Offerte",
@@ -94,7 +94,10 @@ function message(id, text) { const el = $(id); el.textContent = text || ""; el.c
 
 async function load(file) {
   message("errore", "");
-  try { table = await readTable(file, { fields: FIELDS }); } catch (err) { message("errore", i18n.t("errRead", { msg: err.message })); return; }
+  let read;
+  try { read = await readTable(file, { fields: FIELDS }); } catch (err) { message("errore", i18n.t("errRead", { msg: err.message })); return; }
+  if (!read.rows.length) { message("errore", i18n.t("errEmpty")); return; }
+  table = read;
   $("file-name").textContent = file.name;
   $("drop").classList.add("is-done");
   mapping = matchColumns(table.headers, FIELDS, savedMapping("job-search", table.headers)).mapping;
