@@ -40,11 +40,12 @@ export const FIELDS = [
 
 const norm = (v) => String(v ?? "").trim().toLowerCase().replace(/\s+/g, " ");
 const text = (v) => { const s = v == null ? null : String(v).trim(); return s || null; };
-// A date as whole days since 1970, or null: only the YYYY-MM-DD at the start counts, as in Python.
+// A date as whole days since 1970, or null: YYYY-MM-DD, or the day-first 04/06/2026 that Excel in Europe writes when it
+// saves a CSV. A time after the date is ignored, as in Python.
 function day(v) {
-  const m = /^(\d{4})-(\d{2})-(\d{2})/.exec(String(v ?? "").trim());
-  if (!m) return null;
-  const [y, mo, d] = [Number(m[1]), Number(m[2]), Number(m[3])];
+  const s = String(v ?? "").trim(), m = /^(\d{4})-(\d{2})-(\d{2})/.exec(s), e = /^(\d{1,2})[./-](\d{1,2})[./-](\d{4})(?!\d)/.exec(s);
+  if (!m && !e) return null;
+  const [y, mo, d] = (m ? [m[1], m[2], m[3]] : [e[3], e[2], e[1]]).map(Number);
   const t = Date.UTC(y, mo - 1, d);
   const back = new Date(t);
   if (back.getUTCFullYear() !== y || back.getUTCMonth() !== mo - 1 || back.getUTCDate() !== d) return null;

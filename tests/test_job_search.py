@@ -46,6 +46,8 @@ def test_unknown_values_are_errors_not_guesses():
 def test_dates_keep_only_the_day_and_refuse_impossible_ones():
     r = row(furthest_stage="screening", submitted_at="2026-06-01T09:00:00+00:00", first_reply_at="2026-06-31")
     assert r["submitted_at"] == date(2026, 6, 1) and r["first_reply_at"] is None
+    r = row(furthest_stage="screening", submitted_at="04/06/2026", first_reply_at="31.6.2026")
+    assert r["submitted_at"] == date(2026, 6, 4) and r["first_reply_at"] is None  # as Excel saves it in Europe
 
 
 def test_the_funnel_counts_only_settled_applications_in_the_rate():

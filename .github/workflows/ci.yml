@@ -44,6 +44,8 @@ jobs:
         run: pytest -q
       - name: The browser tool's JavaScript reproduces Python
         run: node tests/js/check_engine.mjs
+      - name: The browser tool reads files as Excel saves them
+        run: node tests/js/check_table.mjs
       - name: The job-search page's JavaScript reproduces Python
         run: node tests/js/check_job_search.mjs
 
