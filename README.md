@@ -162,7 +162,7 @@ a changed copy stops the build.
   <img alt="Map of the portfolio with recruiting-funnel-analytics highlighted: takes from hr-people-analytics, workforce-cost-model, strategic-workforce-plan, job-search-agent, excel-twin; gives to nothing, it is where the chain ends." src="https://d0m3n1c0x.github.io/map/img/recruiting-funnel-analytics-light.svg" width="100%">
 </picture></a>
 
-**On its own:** A year of recruiting read from the applicant tracking system: drop-off at every stage, adverse impact, channel yield and cost per hire, in three engines that agree.
+**On its own:** A year of recruiting read from the applicant tracking system: drop-off at every stage, adverse impact, channel yield and cost per hire, in three engines that agree, and a tool that checks whether an employer's own interviews pick the people who do well.
 **In the system:** It closes the employer's year: the plan's hires become the applicants to attract, at the cost model's price.
 
 | | |
