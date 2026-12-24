@@ -120,7 +120,7 @@ footer.colophon{max-width:44rem; margin:3.5rem auto 0; padding-top:1.25rem; bord
 COLOPHON = ('<footer class="colophon">Generated from <code>reports/report.md</code> by '
             '<code>python3 src/run_all.py</code>. Synthetic data, fixed seed: no real candidate. '
             'Not legal advice. Source: <a href="https://github.com/D0M3N1C0X/recruiting-funnel-analytics">'
-            'recruiting-funnel-analytics</a> · <a href="tool/">funnel check for your own ATS export</a> · '
+            'recruiting-funnel-analytics</a> · <a href="tool/">interview check for your own interviews</a> · <a href="tool/funnel/">funnel check for your own ATS export</a> · '
             '<a href="recruiting_funnel.xlsx">Excel model</a> · <a href="brief.pdf">one-page brief (PDF)</a>.</footer>')
 
 SITE = "https://d0m3n1c0x.github.io/recruiting-funnel-analytics/"

@@ -1,4 +1,4 @@
-# Publishes the report, the Excel model and the funnel check to GitHub Pages.
+# Publishes the report, the Excel model and the browser tools to GitHub Pages.
 name: site
 
 on:
@@ -8,9 +8,12 @@ on:
       - reports/**
       - deliverables/**
       - data/applications.csv
+      - data/interview_cards.csv
+      - data/hire_results.csv
       - data/job_search_sample.csv
       - web/**
       - site-assets/**
+      - tools/build_site.py
       - .github/workflows/pages.yml
   workflow_dispatch:
 
@@ -29,14 +32,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - name: Assemble the site
-        run: |
-          mkdir -p site/tool
-          cp reports/index.html site/index.html
-          cp deliverables/recruiting_funnel.xlsx deliverables/brief.pdf deliverables/brief.html site/
-          cp -R web/* site/tool/
-          cp data/applications.csv site/tool/sample_applications.csv
-          cp data/job_search_sample.csv site/tool/sample_job_search.csv
-          if [ -f site-assets/og.png ]; then cp site-assets/og.png site/og.png; fi
+        run: python3 tools/build_site.py
       - uses: actions/configure-pages@v6
         with:
           enablement: true

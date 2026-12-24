@@ -5,13 +5,15 @@ Everything in one command, deterministic:
 
 synthetic ATS (generate, generate_scores) -> funnel -> fairness -> channels and cost -> interview validity
 -> reports/, the workbook and the browser
-tool's test vectors; then the synthetic job search and the job-search page's test vectors.
+tool's test vectors; the Interview check's example, trials and vectors;
+then the synthetic job search and the job-search page's test vectors.
 """
 import time
 
 import pandas as pd
 
 import build_brief
+import build_interview_sample
 import build_report
 import build_workbook
 import config as C
@@ -20,6 +22,8 @@ import funnel
 import generate
 import generate_job_search
 import generate_scores
+import interview_reference
+import interview_trials
 import job_search
 import public_data
 import report_html
@@ -33,6 +37,7 @@ def main() -> None:
     start = time.perf_counter()
     n_reqs, n_apps = generate.write()
     n_scores = generate_scores.write()
+    n_cards = build_interview_sample.write()
     apps, reqs = funnel.load()
     C.REPORTS.mkdir(exist_ok=True)
     st = funnel.stages(apps)
@@ -65,12 +70,15 @@ def main() -> None:
     report_html.build()
     build_brief.build()
     n_cases = tool_reference.write(apps)
+    interview_trials.write()
+    n_interview = interview_reference.write()
     wb = build_workbook.build(apps, reqs)
     n_search = generate_job_search.write()
     n_search_cases = job_search.write()
     print(f"{n_reqs} requisitions, {n_apps} applications, {n_scores} interview scores -> reports/; "
           f"workbook ({len(wb.checks)} checks); "
-          f"{n_cases} browser tool cases; job search: {n_search} applications, {n_search_cases} cases "
+          f"{n_cases} funnel cases; {n_cards} scorecards, "
+          f"{n_interview} interview cases; job search: {n_search} applications, {n_search_cases} cases "
           f"({time.perf_counter() - start:.1f}s)")
 
 

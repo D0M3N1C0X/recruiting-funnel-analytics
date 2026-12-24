@@ -23,6 +23,10 @@ python src/run_all.py           # rebuild every output from the source files
 python src/deterministic.py --check deliverables/recruiting_funnel.xlsx
 pytest -q                       # the test suite
 node tests/js/check_engine.mjs
+node tests/js/check_interview.mjs
+node tests/js/check_table.mjs
+node tests/js/check_job_search.mjs
+python tools/build_site.py && npm ci && npm run test:e2e   # the pages, in a real browser
 ruff check .                    # style
 ```
 

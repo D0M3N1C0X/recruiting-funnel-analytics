@@ -1,0 +1,9824 @@
+{
+ "example": {
+  "methods": {
+   "Structured": {
+    "validity": {
+     "scored": 3145,
+     "hires": 434,
+     "naive": 0.214487723011,
+     "u": 0.547470081185,
+     "link": 0.372282687918,
+     "lo": 0.220522350691,
+     "hi": 0.501536633472,
+     "p": 6.09361511658e-06,
+     "zbar": 0.771144230614,
+     "verdict": "yes"
+    },
+    "within": {
+     "department": {
+      "scored": 3145,
+      "hires": 434,
+      "naive": 0.208746669811,
+      "u": 0.546670801096,
+      "link": 0.363711145857,
+      "lo": 0.209567873588,
+      "hi": 0.495269558979,
+      "p": 1.22689743572e-05,
+      "zbar": 0.770789587004,
+      "verdict": "yes"
+     },
+     "level": {
+      "scored": 3145,
+      "hires": 434,
+      "naive": 0.214531626251,
+      "u": 0.549682552009,
+      "link": 0.371059488419,
+      "lo": 0.218815522741,
+      "hi": 0.500764810234,
+      "p": 6.86757331524e-06,
+      "zbar": 0.771430441396,
+      "verdict": "yes"
+     }
+    },
+    "criteria": [
+     {
+      "name": "problem_solving",
+      "scored": 3145,
+      "hires": 434,
+      "link": 0.482849401907,
+      "lo": 0.322352162217,
+      "hi": 0.643346641597,
+      "p": 3.71356330312e-09,
+      "mean": 2.9813990461,
+      "p_adjusted": 1.85678165156e-08,
+      "verdict": "yes"
+     },
+     {
+      "name": "role_knowledge",
+      "scored": 3145,
+      "hires": 434,
+      "link": 0.451703721163,
+      "lo": 0.293994571273,
+      "hi": 0.609412871053,
+      "p": 1.98109573889e-08,
+      "mean": 2.97853736089,
+      "p_adjusted": 7.92438295557e-08,
+      "verdict": "yes"
+     },
+     {
+      "name": "working_with_others",
+      "scored": 3145,
+      "hires": 434,
+      "link": 0.338718398674,
+      "lo": 0.18261493738,
+      "hi": 0.494821859967,
+      "p": 2.11119778476e-05,
+      "mean": 2.99475357711,
+      "p_adjusted": 6.33359335429e-05,
+      "verdict": "yes"
+     },
+     {
+      "name": "communication",
+      "scored": 3145,
+      "hires": 434,
+      "link": 0.224950100907,
+      "lo": 0.0808919358083,
+      "hi": 0.369008266007,
+      "p": 0.00220946853651,
+      "mean": 2.99507154213,
+      "p_adjusted": 0.00441893707303,
+      "verdict": "yes"
+     },
+     {
+      "name": "motivation",
+      "scored": 3145,
+      "hires": 434,
+      "link": 0.084480703733,
+      "lo": -0.0542500193425,
+      "hi": 0.223211426809,
+      "p": 0.232662274239,
+      "mean": 3.01081081081,
+      "p_adjusted": 0.232662274239,
+      "verdict": "unsure"
+     }
+    ],
+    "good": 4.0,
+    "thirds": [
+     {
+      "part": "low",
+      "from": 3.0,
+      "to": 3.3,
+      "hires": 144,
+      "good": 24,
+      "share": 0.166666666667,
+      "lo": 0.114633109158,
+      "hi": 0.236022648938
+     },
+     {
+      "part": "middle",
+      "from": 3.4,
+      "to": 3.6,
+      "hires": 113,
+      "good": 28,
+      "share": 0.247787610619,
+      "lo": 0.177360187137,
+      "hi": 0.334799275991
+     },
+     {
+      "part": "high",
+      "from": 3.7,
+      "to": 5.0,
+      "hires": 177,
+      "good": 56,
+      "share": 0.316384180791,
+      "lo": 0.252390734504,
+      "hi": 0.388178411399
+     }
+    ],
+    "agreement": {
+     "candidates": 3145,
+     "one": 0.4961542639,
+     "mean": 0.663239447791,
+     "apart": 0.739586645469,
+     "k": 2.0
+    },
+    "worth": {
+     "value": 3272.75357518,
+     "lo": 1292.41449227,
+     "hi": 5878.70763643,
+     "cost": 597.839861751,
+     "even": 0.0680055572669,
+     "even_low": 0.0510041679502,
+     "even_high": 0.1020083359
+    }
+   },
+   "Unstructured": {
+    "validity": {
+     "scored": 3011,
+     "hires": 425,
+     "naive": 0.11909941917,
+     "u": 0.731154865713,
+     "link": 0.161895619561,
+     "lo": 0.0331624287182,
+     "hi": 0.284209451886,
+     "p": 0.0139602751766,
+     "zbar": 0.729067385403,
+     "verdict": "yes"
+    },
+    "within": {
+     "department": {
+      "scored": 3011,
+      "hires": 425,
+      "naive": 0.11917005421,
+      "u": 0.731519348292,
+      "link": 0.161911867721,
+      "lo": 0.0324651732612,
+      "hi": 0.284870493679,
+      "p": 0.0144795753284,
+      "zbar": 0.728997530795,
+      "verdict": "yes"
+     },
+     "level": {
+      "scored": 3011,
+      "hires": 425,
+      "naive": 0.114233700028,
+      "u": 0.731971091505,
+      "link": 0.155188288915,
+      "lo": 0.0256152390856,
+      "hi": 0.278531133719,
+      "p": 0.0191321945918,
+      "zbar": 0.730131556567,
+      "verdict": "yes"
+     }
+    },
+    "criteria": [
+     {
+      "name": "problem_solving",
+      "scored": 0,
+      "hires": 0,
+      "link": null,
+      "lo": null,
+      "hi": null,
+      "p": null,
+      "mean": null,
+      "p_adjusted": null,
+      "verdict": "few"
+     },
+     {
+      "name": "role_knowledge",
+      "scored": 0,
+      "hires": 0,
+      "link": null,
+      "lo": null,
+      "hi": null,
+      "p": null,
+      "mean": null,
+      "p_adjusted": null,
+      "verdict": "few"
+     },
+     {
+      "name": "working_with_others",
+      "scored": 0,
+      "hires": 0,
+      "link": null,
+      "lo": null,
+      "hi": null,
+      "p": null,
+      "mean": null,
+      "p_adjusted": null,
+      "verdict": "few"
+     },
+     {
+      "name": "communication",
+      "scored": 0,
+      "hires": 0,
+      "link": null,
+      "lo": null,
+      "hi": null,
+      "p": null,
+      "mean": null,
+      "p_adjusted": null,
+      "verdict": "few"
+     },
+     {
+      "name": "motivation",
+      "scored": 0,
+      "hires": 0,
+      "link": null,
+      "lo": null,
+      "hi": null,
+      "p": null,
+      "mean": null,
+      "p_adjusted": null,
+      "verdict": "few"
+     }
+    ],
+    "good": 4.0,
+    "thirds": [
+     {
+      "part": "low",
+      "from": 3.0,
+      "to": 3.0,
+      "hires": 189,
+      "good": 44,
+      "share": 0.232804232804,
+      "lo": 0.178241770203,
+      "hi": 0.298011932618
+     },
+     {
+      "part": "high",
+      "from": 4.0,
+      "to": 5.0,
+      "hires": 236,
+      "good": 74,
+      "share": 0.313559322034,
+      "lo": 0.257754826827,
+      "hi": 0.375336130705
+     }
+    ],
+    "agreement": {
+     "candidates": 0,
+     "one": null,
+     "mean": null,
+     "apart": null,
+     "k": null
+    },
+    "worth": {
+     "value": 1345.57410311,
+     "lo": 183.750103514,
+     "hi": 3149.5591983,
+     "cost": 584.488235294,
+     "even": 0.07032394928,
+     "even_low": 0.05274296196,
+     "even_high": 0.10548592392
+    }
+   }
+  },
+  "difference": {
+   "link": 0.210387068356,
+   "lo": 0.0154720265231,
+   "hi": 0.392811893603
+  },
+  "passing": [
+   {
+    "column": "gender",
+    "group": "F",
+    "seen": 3042,
+    "passed": 1507,
+    "rate": 0.495397764629,
+    "top": false,
+    "ratio": 0.986803069099,
+    "p": 0.623932038409,
+    "p_adjusted": 1.0,
+    "verdict": "none"
+   },
+   {
+    "column": "gender",
+    "group": "M",
+    "seen": 2966,
+    "passed": 1489,
+    "rate": 0.5020229265,
+    "top": true,
+    "ratio": 1.0,
+    "p": null,
+    "p_adjusted": null,
+    "verdict": "top"
+   },
+   {
+    "column": "age_band",
+    "group": "30-49",
+    "seen": 3302,
+    "passed": 1639,
+    "rate": 0.496365838886,
+    "top": true,
+    "ratio": 1.0,
+    "p": null,
+    "p_adjusted": null,
+    "verdict": "top"
+   },
+   {
+    "column": "age_band",
+    "group": "50+",
+    "seen": 22,
+    "passed": 12,
+    "rate": 0.545454545455,
+    "top": false,
+    "ratio": 1.09889622275,
+    "p": 0.674745744345,
+    "p_adjusted": 1.0,
+    "verdict": "none"
+   },
+   {
+    "column": "age_band",
+    "group": "Under 30",
+    "seen": 2832,
+    "passed": 1400,
+    "rate": 0.494350282486,
+    "top": false,
+    "ratio": 0.995939373257,
+    "p": 0.877895916341,
+    "p_adjusted": 1.0,
+    "verdict": "none"
+   }
+  ],
+  "alike": [
+   {
+    "column": "gender",
+    "group": "M",
+    "against": "F",
+    "hires": 428,
+    "gap": -0.0468711222145,
+    "p_gap": 0.404126520801,
+    "slope": 0.0513801291634,
+    "p_slope": 0.363124145653,
+    "verdict": "alike"
+   },
+   {
+    "column": "age_band",
+    "group": "50+",
+    "against": "30-49",
+    "hires": 4,
+    "gap": null,
+    "p_gap": null,
+    "slope": null,
+    "p_slope": null,
+    "verdict": "few"
+   },
+   {
+    "column": "age_band",
+    "group": "Under 30",
+    "against": "30-49",
+    "hires": 402,
+    "gap": 0.107532297582,
+    "p_gap": 0.0561053196571,
+    "slope": 0.0116333093116,
+    "p_slope": 0.8363535373,
+    "verdict": "alike"
+   }
+  ]
+ },
+ "cases": [
+  {
+   "name": "forty hires",
+   "people": [
+    {
+     "id": "C000",
+     "score": 3.333333,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "Under 30",
+     "criteria": {
+      "q1": 3.0,
+      "q2": 4.0,
+      "q3": 3.0
+     },
+     "passed": true,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C001",
+     "score": 3.0,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "30-49",
+     "criteria": {
+      "q1": 2.5,
+      "q2": 4.0,
+      "q3": 2.5
+     },
+     "passed": true,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C002",
+     "score": 2.333333,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "50+",
+     "criteria": {
+      "q1": 2.5,
+      "q2": 2.5,
+      "q3": 2.0
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C003",
+     "score": 4.0,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "Under 30",
+     "criteria": {
+      "q1": 4.0,
+      "q2": 4.0,
+      "q3": 4.0
+     },
+     "passed": true,
+     "hired": true,
+     "result": 5.0
+    },
+    {
+     "id": "C004",
+     "score": 3.166667,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "30-49",
+     "criteria": {
+      "q1": 4.0,
+      "q2": 2.5,
+      "q3": 3.0
+     },
+     "passed": true,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C005",
+     "score": 2.833333,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "50+",
+     "criteria": {
+      "q1": 1.5,
+      "q2": 4.0,
+      "q3": 3.0
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C006",
+     "score": 3.0,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "Under 30",
+     "criteria": {
+      "q1": 3.0,
+      "q2": 3.0,
+      "q3": 3.0
+     },
+     "passed": true,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C007",
+     "score": 3.333333,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "30-49",
+     "criteria": {
+      "q1": 3.5,
+      "q2": 3.0,
+      "q3": 3.5
+     },
+     "passed": true,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C008",
+     "score": 2.666667,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "50+",
+     "criteria": {
+      "q1": 1.5,
+      "q2": 3.5,
+      "q3": 3.0
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C009",
+     "score": 2.833333,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "Under 30",
+     "criteria": {
+      "q1": 3.0,
+      "q2": 2.0,
+      "q3": 3.5
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C010",
+     "score": 3.166667,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "30-49",
+     "criteria": {
+      "q1": 3.0,
+      "q2": 3.5,
+      "q3": 3.0
+     },
+     "passed": true,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C011",
+     "score": 3.5,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "50+",
+     "criteria": {
+      "q1": 3.5,
+      "q2": 2.5,
+      "q3": 4.5
+     },
+     "passed": true,
+     "hired": true,
+     "result": 3.0
+    },
+    {
+     "id": "C012",
+     "score": 2.666667,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "Under 30",
+     "criteria": {
+      "q1": 3.5,
+      "q2": 2.0,
+      "q3": 2.5
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C013",
+     "score": 2.666667,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "30-49",
+     "criteria": {
+      "q1": 2.0,
+      "q2": 3.0,
+      "q3": 3.0
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C014",
+     "score": 3.5,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "50+",
+     "criteria": {
+      "q1": 3.5,
+      "q2": 3.5,
+      "q3": 3.5
+     },
+     "passed": true,
+     "hired": true,
+     "result": 4.0
+    },
+    {
+     "id": "C015",
+     "score": 3.833333,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "Under 30",
+     "criteria": {
+      "q1": 4.0,
+      "q2": 4.0,
+      "q3": 3.5
+     },
+     "passed": true,
+     "hired": true,
+     "result": 3.0
+    },
+    {
+     "id": "C016",
+     "score": 2.0,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "30-49",
+     "criteria": {
+      "q1": 1.5,
+      "q2": 2.0,
+      "q3": 2.5
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C017",
+     "score": 2.333333,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "50+",
+     "criteria": {
+      "q1": 2.0,
+      "q2": 3.0,
+      "q3": 2.0
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C018",
+     "score": 3.833333,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "Under 30",
+     "criteria": {
+      "q1": 4.5,
+      "q2": 3.5,
+      "q3": 3.5
+     },
+     "passed": true,
+     "hired": true,
+     "result": 4.0
+    },
+    {
+     "id": "C019",
+     "score": 2.666667,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "30-49",
+     "criteria": {
+      "q1": 3.0,
+      "q2": 3.0,
+      "q3": 2.0
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C020",
+     "score": 2.333333,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "50+",
+     "criteria": {
+      "q1": 2.5,
+      "q2": 3.0,
+      "q3": 1.5
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C021",
+     "score": 3.166667,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "Under 30",
+     "criteria": {
+      "q1": 3.5,
+      "q2": 3.0,
+      "q3": 3.0
+     },
+     "passed": true,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C022",
+     "score": 2.5,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "30-49",
+     "criteria": {
+      "q1": 2.5,
+      "q2": 2.0,
+      "q3": 3.0
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C023",
+     "score": 3.166667,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "50+",
+     "criteria": {
+      "q1": 3.5,
+      "q2": 2.5,
+      "q3": 3.5
+     },
+     "passed": true,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C024",
+     "score": 3.666667,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "Under 30",
+     "criteria": {
+      "q1": 3.5,
+      "q2": 3.5,
+      "q3": 4.0
+     },
+     "passed": true,
+     "hired": true,
+     "result": 3.0
+    },
+    {
+     "id": "C025",
+     "score": 3.833333,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "30-49",
+     "criteria": {
+      "q1": 4.0,
+      "q2": 4.0,
+      "q3": 3.5
+     },
+     "passed": true,
+     "hired": true,
+     "result": 3.0
+    },
+    {
+     "id": "C026",
+     "score": 3.0,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "50+",
+     "criteria": {
+      "q1": 2.5,
+      "q2": 3.0,
+      "q3": 3.5
+     },
+     "passed": true,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C027",
+     "score": 3.333333,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "Under 30",
+     "criteria": {
+      "q1": 3.0,
+      "q2": 4.0,
+      "q3": 3.0
+     },
+     "passed": true,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C028",
+     "score": 3.666667,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "30-49",
+     "criteria": {
+      "q1": 4.5,
+      "q2": 3.0,
+      "q3": 3.5
+     },
+     "passed": true,
+     "hired": true,
+     "result": 3.0
+    },
+    {
+     "id": "C029",
+     "score": 2.666667,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "50+",
+     "criteria": {
+      "q1": 2.0,
+      "q2": 3.5,
+      "q3": 2.5
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C030",
+     "score": 2.666667,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "Under 30",
+     "criteria": {
+      "q1": 2.5,
+      "q2": 3.0,
+      "q3": 2.5
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C031",
+     "score": 2.5,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "30-49",
+     "criteria": {
+      "q1": 2.5,
+      "q2": 2.5,
+      "q3": 2.5
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C032",
+     "score": 3.333333,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "50+",
+     "criteria": {
+      "q1": 2.5,
+      "q2": 4.0,
+      "q3": 3.5
+     },
+     "passed": true,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C033",
+     "score": 2.166667,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "Under 30",
+     "criteria": {
+      "q1": 1.5,
+      "q2": 2.5,
+      "q3": 2.5
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C034",
+     "score": 2.5,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "30-49",
+     "criteria": {
+      "q1": 3.0,
+      "q2": 2.5,
+      "q3": 2.0
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C035",
+     "score": 3.166667,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "50+",
+     "criteria": {
+      "q1": 3.0,
+      "q2": 4.0,
+      "q3": 2.5
+     },
+     "passed": true,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C036",
+     "score": 4.333333,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "Under 30",
+     "criteria": {
+      "q1": 4.5,
+      "q2": 4.0,
+      "q3": 4.5
+     },
+     "passed": true,
+     "hired": true,
+     "result": 5.0
+    },
+    {
+     "id": "C037",
+     "score": 3.0,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "30-49",
+     "criteria": {
+      "q1": 3.0,
+      "q2": 3.0,
+      "q3": 3.0
+     },
+     "passed": true,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C038",
+     "score": 4.0,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "50+",
+     "criteria": {
+      "q1": 4.0,
+      "q2": 4.0,
+      "q3": 4.0
+     },
+     "passed": true,
+     "hired": true,
+     "result": 4.0
+    },
+    {
+     "id": "C039",
+     "score": 3.833333,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "Under 30",
+     "criteria": {
+      "q1": 4.5,
+      "q2": 3.0,
+      "q3": 4.0
+     },
+     "passed": true,
+     "hired": true,
+     "result": 4.0
+    },
+    {
+     "id": "C040",
+     "score": 3.0,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "30-49",
+     "criteria": {
+      "q1": 4.0,
+      "q2": 1.5,
+      "q3": 3.5
+     },
+     "passed": true,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C041",
+     "score": 3.0,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "50+",
+     "criteria": {
+      "q1": 3.0,
+      "q2": 4.0,
+      "q3": 2.0
+     },
+     "passed": true,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C042",
+     "score": 3.666667,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "Under 30",
+     "criteria": {
+      "q1": 3.0,
+      "q2": 4.0,
+      "q3": 4.0
+     },
+     "passed": true,
+     "hired": true,
+     "result": 5.0
+    },
+    {
+     "id": "C043",
+     "score": 2.0,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "30-49",
+     "criteria": {
+      "q1": 1.0,
+      "q2": 2.5,
+      "q3": 2.5
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C044",
+     "score": 3.0,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "50+",
+     "criteria": {
+      "q1": 3.0,
+      "q2": 3.0,
+      "q3": 3.0
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C045",
+     "score": 3.5,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "Under 30",
+     "criteria": {
+      "q1": 4.0,
+      "q2": 3.5,
+      "q3": 3.0
+     },
+     "passed": true,
+     "hired": true,
+     "result": 4.0
+    },
+    {
+     "id": "C046",
+     "score": 1.666667,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "30-49",
+     "criteria": {
+      "q1": 1.0,
+      "q2": 2.5,
+      "q3": 1.5
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C047",
+     "score": 4.666667,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "50+",
+     "criteria": {
+      "q1": 5.0,
+      "q2": 4.0,
+      "q3": 5.0
+     },
+     "passed": true,
+     "hired": true,
+     "result": 5.0
+    },
+    {
+     "id": "C048",
+     "score": 2.333333,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "Under 30",
+     "criteria": {
+      "q1": 2.5,
+      "q2": 2.5,
+      "q3": 2.0
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C049",
+     "score": 4.0,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "30-49",
+     "criteria": {
+      "q1": 3.5,
+      "q2": 4.0,
+      "q3": 4.5
+     },
+     "passed": true,
+     "hired": true,
+     "result": 5.0
+    },
+    {
+     "id": "C050",
+     "score": 3.666667,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "50+",
+     "criteria": {
+      "q1": 4.0,
+      "q2": 3.5,
+      "q3": 3.5
+     },
+     "passed": true,
+     "hired": true,
+     "result": 4.0
+    },
+    {
+     "id": "C051",
+     "score": 3.333333,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "Under 30",
+     "criteria": {
+      "q1": 3.5,
+      "q2": 3.5,
+      "q3": 3.0
+     },
+     "passed": true,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C052",
+     "score": 1.5,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "30-49",
+     "criteria": {
+      "q1": 1.0,
+      "q2": 2.0,
+      "q3": 1.5
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C053",
+     "score": 3.5,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "50+",
+     "criteria": {
+      "q1": 3.0,
+      "q2": 3.5,
+      "q3": 4.0
+     },
+     "passed": true,
+     "hired": true,
+     "result": 3.0
+    },
+    {
+     "id": "C054",
+     "score": 3.333333,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "Under 30",
+     "criteria": {
+      "q1": 3.5,
+      "q2": 3.0,
+      "q3": 3.5
+     },
+     "passed": true,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C055",
+     "score": 3.666667,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "30-49",
+     "criteria": {
+      "q1": 3.5,
+      "q2": 4.0,
+      "q3": 3.5
+     },
+     "passed": true,
+     "hired": true,
+     "result": 4.0
+    },
+    {
+     "id": "C056",
+     "score": 3.166667,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "50+",
+     "criteria": {
+      "q1": 3.0,
+      "q2": 3.5,
+      "q3": 3.0
+     },
+     "passed": true,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C057",
+     "score": 3.0,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "Under 30",
+     "criteria": {
+      "q1": 2.5,
+      "q2": 2.5,
+      "q3": 4.0
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C058",
+     "score": 4.166667,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "30-49",
+     "criteria": {
+      "q1": 4.5,
+      "q2": 4.0,
+      "q3": 4.0
+     },
+     "passed": true,
+     "hired": true,
+     "result": 4.0
+    },
+    {
+     "id": "C059",
+     "score": 3.833333,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "50+",
+     "criteria": {
+      "q1": 4.0,
+      "q2": 5.0,
+      "q3": 2.5
+     },
+     "passed": true,
+     "hired": true,
+     "result": 4.0
+    },
+    {
+     "id": "C060",
+     "score": 3.666667,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "Under 30",
+     "criteria": {
+      "q1": 3.5,
+      "q2": 4.0,
+      "q3": 3.5
+     },
+     "passed": true,
+     "hired": true,
+     "result": 3.0
+    },
+    {
+     "id": "C061",
+     "score": 2.833333,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "30-49",
+     "criteria": {
+      "q1": 2.5,
+      "q2": 2.5,
+      "q3": 3.5
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C062",
+     "score": 2.166667,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "50+",
+     "criteria": {
+      "q1": 1.5,
+      "q2": 3.0,
+      "q3": 2.0
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C063",
+     "score": 2.833333,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "Under 30",
+     "criteria": {
+      "q1": 2.5,
+      "q2": 2.5,
+      "q3": 3.5
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C064",
+     "score": 3.166667,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "30-49",
+     "criteria": {
+      "q1": 3.0,
+      "q2": 3.0,
+      "q3": 3.5
+     },
+     "passed": true,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C065",
+     "score": 3.833333,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "50+",
+     "criteria": {
+      "q1": 3.5,
+      "q2": 4.5,
+      "q3": 3.5
+     },
+     "passed": true,
+     "hired": true,
+     "result": 4.0
+    },
+    {
+     "id": "C066",
+     "score": 3.833333,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "Under 30",
+     "criteria": {
+      "q1": 3.5,
+      "q2": 4.0,
+      "q3": 4.0
+     },
+     "passed": true,
+     "hired": true,
+     "result": 4.0
+    },
+    {
+     "id": "C067",
+     "score": 2.666667,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "30-49",
+     "criteria": {
+      "q1": 3.0,
+      "q2": 1.5,
+      "q3": 3.5
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C068",
+     "score": 2.0,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "50+",
+     "criteria": {
+      "q1": 2.5,
+      "q2": 2.5,
+      "q3": 1.0
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C069",
+     "score": 2.0,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "Under 30",
+     "criteria": {
+      "q1": 2.5,
+      "q2": 2.0,
+      "q3": 1.5
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C070",
+     "score": 4.5,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "30-49",
+     "criteria": {
+      "q1": 4.0,
+      "q2": 4.5,
+      "q3": 5.0
+     },
+     "passed": true,
+     "hired": true,
+     "result": 4.0
+    },
+    {
+     "id": "C071",
+     "score": 3.5,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "50+",
+     "criteria": {
+      "q1": 3.5,
+      "q2": 3.5,
+      "q3": 3.5
+     },
+     "passed": true,
+     "hired": true,
+     "result": 4.0
+    },
+    {
+     "id": "C072",
+     "score": 3.333333,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "Under 30",
+     "criteria": {
+      "q1": 4.0,
+      "q2": 3.0,
+      "q3": 3.0
+     },
+     "passed": true,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C073",
+     "score": 3.5,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "30-49",
+     "criteria": {
+      "q1": 3.0,
+      "q2": 4.0,
+      "q3": 3.5
+     },
+     "passed": true,
+     "hired": true,
+     "result": 3.0
+    },
+    {
+     "id": "C074",
+     "score": 2.166667,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "50+",
+     "criteria": {
+      "q1": 2.0,
+      "q2": 2.0,
+      "q3": 2.5
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C075",
+     "score": 3.5,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "Under 30",
+     "criteria": {
+      "q1": 4.5,
+      "q2": 3.0,
+      "q3": 3.0
+     },
+     "passed": true,
+     "hired": true,
+     "result": 4.0
+    },
+    {
+     "id": "C076",
+     "score": 3.166667,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "30-49",
+     "criteria": {
+      "q1": 3.5,
+      "q2": 3.5,
+      "q3": 2.5
+     },
+     "passed": true,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C077",
+     "score": 3.5,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "50+",
+     "criteria": {
+      "q1": 4.0,
+      "q2": 3.5,
+      "q3": 3.0
+     },
+     "passed": true,
+     "hired": true,
+     "result": 3.0
+    },
+    {
+     "id": "C078",
+     "score": 3.0,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "Under 30",
+     "criteria": {
+      "q1": 2.5,
+      "q2": 3.0,
+      "q3": 3.5
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C079",
+     "score": 2.333333,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "30-49",
+     "criteria": {
+      "q1": 3.0,
+      "q2": 2.0,
+      "q3": 2.0
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C080",
+     "score": 3.166667,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "50+",
+     "criteria": {
+      "q1": 4.0,
+      "q2": 3.5,
+      "q3": 2.0
+     },
+     "passed": true,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C081",
+     "score": 3.0,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "Under 30",
+     "criteria": {
+      "q1": 3.5,
+      "q2": 2.5,
+      "q3": 3.0
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C082",
+     "score": 2.833333,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "30-49",
+     "criteria": {
+      "q1": 4.0,
+      "q2": 2.0,
+      "q3": 2.5
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C083",
+     "score": 3.166667,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "50+",
+     "criteria": {
+      "q1": 2.5,
+      "q2": 3.0,
+      "q3": 4.0
+     },
+     "passed": true,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C084",
+     "score": 2.833333,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "Under 30",
+     "criteria": {
+      "q1": 3.0,
+      "q2": 2.5,
+      "q3": 3.0
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C085",
+     "score": 2.833333,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "30-49",
+     "criteria": {
+      "q1": 3.5,
+      "q2": 2.5,
+      "q3": 2.5
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C086",
+     "score": 2.666667,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "50+",
+     "criteria": {
+      "q1": 3.0,
+      "q2": 3.0,
+      "q3": 2.0
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C087",
+     "score": 2.833333,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "Under 30",
+     "criteria": {
+      "q1": 3.0,
+      "q2": 3.5,
+      "q3": 2.0
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C088",
+     "score": 3.333333,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "30-49",
+     "criteria": {
+      "q1": 4.0,
+      "q2": 3.5,
+      "q3": 2.5
+     },
+     "passed": true,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C089",
+     "score": 2.0,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "50+",
+     "criteria": {
+      "q1": 2.0,
+      "q2": 2.0,
+      "q3": 2.0
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C090",
+     "score": 3.0,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "Under 30",
+     "criteria": {
+      "q1": 3.5,
+      "q2": 3.5,
+      "q3": 2.0
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C091",
+     "score": 3.5,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "30-49",
+     "criteria": {
+      "q1": 3.5,
+      "q2": 4.0,
+      "q3": 3.0
+     },
+     "passed": true,
+     "hired": true,
+     "result": 5.0
+    },
+    {
+     "id": "C092",
+     "score": 3.333333,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "50+",
+     "criteria": {
+      "q1": 4.0,
+      "q2": 3.0,
+      "q3": 3.0
+     },
+     "passed": true,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C093",
+     "score": 2.833333,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "Under 30",
+     "criteria": {
+      "q1": 2.5,
+      "q2": 2.5,
+      "q3": 3.5
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C094",
+     "score": 3.0,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "30-49",
+     "criteria": {
+      "q1": 3.5,
+      "q2": 3.0,
+      "q3": 2.5
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C095",
+     "score": 3.0,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "50+",
+     "criteria": {
+      "q1": 2.5,
+      "q2": 3.5,
+      "q3": 3.0
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C096",
+     "score": 4.166667,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "Under 30",
+     "criteria": {
+      "q1": 3.5,
+      "q2": 4.5,
+      "q3": 4.5
+     },
+     "passed": true,
+     "hired": true,
+     "result": 4.0
+    },
+    {
+     "id": "C097",
+     "score": 3.0,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "30-49",
+     "criteria": {
+      "q1": 3.5,
+      "q2": 3.0,
+      "q3": 2.5
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C098",
+     "score": 3.333333,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "50+",
+     "criteria": {
+      "q1": 3.5,
+      "q2": 3.5,
+      "q3": 3.0
+     },
+     "passed": true,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C099",
+     "score": 3.0,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "Under 30",
+     "criteria": {
+      "q1": 2.5,
+      "q2": 4.5,
+      "q3": 2.0
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C100",
+     "score": 2.833333,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "30-49",
+     "criteria": {
+      "q1": 3.0,
+      "q2": 2.0,
+      "q3": 3.5
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C101",
+     "score": 2.833333,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "50+",
+     "criteria": {
+      "q1": 3.5,
+      "q2": 2.5,
+      "q3": 2.5
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C102",
+     "score": 2.5,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "Under 30",
+     "criteria": {
+      "q1": 4.0,
+      "q2": 1.5,
+      "q3": 2.0
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C103",
+     "score": 2.5,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "30-49",
+     "criteria": {
+      "q1": 3.5,
+      "q2": 1.0,
+      "q3": 3.0
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C104",
+     "score": 2.333333,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "50+",
+     "criteria": {
+      "q1": 2.5,
+      "q2": 2.5,
+      "q3": 2.0
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C105",
+     "score": 2.666667,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "Under 30",
+     "criteria": {
+      "q1": 2.5,
+      "q2": 2.5,
+      "q3": 3.0
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C106",
+     "score": 2.833333,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "30-49",
+     "criteria": {
+      "q1": 3.5,
+      "q2": 2.0,
+      "q3": 3.0
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C107",
+     "score": 2.166667,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "50+",
+     "criteria": {
+      "q1": 2.0,
+      "q2": 1.5,
+      "q3": 3.0
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C108",
+     "score": 2.833333,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "Under 30",
+     "criteria": {
+      "q1": 3.0,
+      "q2": 2.5,
+      "q3": 3.0
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C109",
+     "score": 3.5,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "30-49",
+     "criteria": {
+      "q1": 3.5,
+      "q2": 3.0,
+      "q3": 4.0
+     },
+     "passed": true,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C110",
+     "score": 2.333333,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "50+",
+     "criteria": {
+      "q1": 2.0,
+      "q2": 3.0,
+      "q3": 2.0
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C111",
+     "score": 2.0,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "Under 30",
+     "criteria": {
+      "q1": 2.5,
+      "q2": 2.0,
+      "q3": 1.5
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C112",
+     "score": 3.833333,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "30-49",
+     "criteria": {
+      "q1": 4.5,
+      "q2": 3.0,
+      "q3": 4.0
+     },
+     "passed": true,
+     "hired": true,
+     "result": 4.0
+    },
+    {
+     "id": "C113",
+     "score": 2.166667,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "50+",
+     "criteria": {
+      "q1": 2.0,
+      "q2": 2.0,
+      "q3": 2.5
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C114",
+     "score": 2.333333,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "Under 30",
+     "criteria": {
+      "q1": 2.0,
+      "q2": 2.5,
+      "q3": 2.5
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C115",
+     "score": 3.0,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "30-49",
+     "criteria": {
+      "q1": 3.5,
+      "q2": 2.5,
+      "q3": 3.0
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C116",
+     "score": 2.333333,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "50+",
+     "criteria": {
+      "q1": 2.0,
+      "q2": 2.5,
+      "q3": 2.5
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C117",
+     "score": 4.5,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "Under 30",
+     "criteria": {
+      "q1": 4.5,
+      "q2": 4.5,
+      "q3": 4.5
+     },
+     "passed": true,
+     "hired": true,
+     "result": 4.0
+    },
+    {
+     "id": "C118",
+     "score": 2.0,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "30-49",
+     "criteria": {
+      "q1": 3.0,
+      "q2": 1.5,
+      "q3": 1.5
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C119",
+     "score": 2.0,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "50+",
+     "criteria": {
+      "q1": 2.5,
+      "q2": 2.5,
+      "q3": 1.0
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C120",
+     "score": 3.0,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "Under 30",
+     "criteria": {
+      "q1": 3.0,
+      "q2": 3.0,
+      "q3": 3.0
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C121",
+     "score": 2.833333,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "30-49",
+     "criteria": {
+      "q1": 3.0,
+      "q2": 3.0,
+      "q3": 2.5
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C122",
+     "score": 2.5,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "50+",
+     "criteria": {
+      "q1": 2.5,
+      "q2": 3.0,
+      "q3": 2.0
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C123",
+     "score": 2.333333,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "Under 30",
+     "criteria": {
+      "q1": 3.0,
+      "q2": 1.5,
+      "q3": 2.5
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C124",
+     "score": 3.333333,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "30-49",
+     "criteria": {
+      "q1": 3.5,
+      "q2": 2.5,
+      "q3": 4.0
+     },
+     "passed": true,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C125",
+     "score": 3.0,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "50+",
+     "criteria": {
+      "q1": 3.0,
+      "q2": 3.0,
+      "q3": 3.0
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C126",
+     "score": 2.5,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "Under 30",
+     "criteria": {
+      "q1": 2.0,
+      "q2": 3.0,
+      "q3": 2.5
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C127",
+     "score": 3.666667,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "30-49",
+     "criteria": {
+      "q1": 3.5,
+      "q2": 3.5,
+      "q3": 4.0
+     },
+     "passed": true,
+     "hired": true,
+     "result": 4.0
+    },
+    {
+     "id": "C128",
+     "score": 3.833333,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "50+",
+     "criteria": {
+      "q1": 4.0,
+      "q2": 4.0,
+      "q3": 3.5
+     },
+     "passed": true,
+     "hired": true,
+     "result": 4.0
+    },
+    {
+     "id": "C129",
+     "score": 3.0,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "Under 30",
+     "criteria": {
+      "q1": 2.5,
+      "q2": 3.0,
+      "q3": 3.5
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C130",
+     "score": 3.833333,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "30-49",
+     "criteria": {
+      "q1": 4.5,
+      "q2": 3.0,
+      "q3": 4.0
+     },
+     "passed": true,
+     "hired": true,
+     "result": 5.0
+    },
+    {
+     "id": "C131",
+     "score": 3.666667,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "50+",
+     "criteria": {
+      "q1": 5.0,
+      "q2": 3.5,
+      "q3": 2.5
+     },
+     "passed": true,
+     "hired": true,
+     "result": 5.0
+    },
+    {
+     "id": "C132",
+     "score": 2.666667,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "Under 30",
+     "criteria": {
+      "q1": 2.0,
+      "q2": 3.0,
+      "q3": 3.0
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C133",
+     "score": 3.0,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "30-49",
+     "criteria": {
+      "q1": 2.5,
+      "q2": 3.0,
+      "q3": 3.5
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C134",
+     "score": 3.833333,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "50+",
+     "criteria": {
+      "q1": 3.5,
+      "q2": 4.0,
+      "q3": 4.0
+     },
+     "passed": true,
+     "hired": true,
+     "result": 5.0
+    },
+    {
+     "id": "C135",
+     "score": 3.333333,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "Under 30",
+     "criteria": {
+      "q1": 2.5,
+      "q2": 3.5,
+      "q3": 4.0
+     },
+     "passed": true,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C136",
+     "score": 3.0,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "30-49",
+     "criteria": {
+      "q1": 2.5,
+      "q2": 2.5,
+      "q3": 4.0
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C137",
+     "score": 3.166667,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "50+",
+     "criteria": {
+      "q1": 3.5,
+      "q2": 2.5,
+      "q3": 3.5
+     },
+     "passed": true,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C138",
+     "score": 3.333333,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "Under 30",
+     "criteria": {
+      "q1": 4.0,
+      "q2": 3.5,
+      "q3": 2.5
+     },
+     "passed": true,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C139",
+     "score": 3.333333,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "30-49",
+     "criteria": {
+      "q1": 3.0,
+      "q2": 2.5,
+      "q3": 4.5
+     },
+     "passed": true,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C140",
+     "score": 3.166667,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "50+",
+     "criteria": {
+      "q1": 3.0,
+      "q2": 2.5,
+      "q3": 4.0
+     },
+     "passed": true,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C141",
+     "score": 2.5,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "Under 30",
+     "criteria": {
+      "q1": 2.5,
+      "q2": 1.5,
+      "q3": 3.5
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C142",
+     "score": 2.5,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "30-49",
+     "criteria": {
+      "q1": 3.0,
+      "q2": 2.0,
+      "q3": 2.5
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C143",
+     "score": 3.166667,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "50+",
+     "criteria": {
+      "q1": 4.0,
+      "q2": 3.5,
+      "q3": 2.0
+     },
+     "passed": true,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C144",
+     "score": 3.0,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "Under 30",
+     "criteria": {
+      "q1": 3.0,
+      "q2": 2.5,
+      "q3": 3.5
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C145",
+     "score": 2.833333,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "30-49",
+     "criteria": {
+      "q1": 2.5,
+      "q2": 3.5,
+      "q3": 2.5
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C146",
+     "score": 3.166667,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "50+",
+     "criteria": {
+      "q1": 3.5,
+      "q2": 2.5,
+      "q3": 3.5
+     },
+     "passed": true,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C147",
+     "score": 2.166667,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "Under 30",
+     "criteria": {
+      "q1": 2.0,
+      "q2": 2.5,
+      "q3": 2.0
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C148",
+     "score": 3.333333,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "30-49",
+     "criteria": {
+      "q1": 3.5,
+      "q2": 3.5,
+      "q3": 3.0
+     },
+     "passed": true,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C149",
+     "score": 2.666667,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "50+",
+     "criteria": {
+      "q1": 2.5,
+      "q2": 3.0,
+      "q3": 2.5
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C150",
+     "score": 3.333333,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "Under 30",
+     "criteria": {
+      "q1": 4.5,
+      "q2": 3.5,
+      "q3": 2.0
+     },
+     "passed": true,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C151",
+     "score": 4.0,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "30-49",
+     "criteria": {
+      "q1": 4.0,
+      "q2": 4.5,
+      "q3": 3.5
+     },
+     "passed": true,
+     "hired": true,
+     "result": 4.0
+    },
+    {
+     "id": "C152",
+     "score": 3.0,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "50+",
+     "criteria": {
+      "q1": 2.0,
+      "q2": 4.0,
+      "q3": 3.0
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C153",
+     "score": 3.166667,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "Under 30",
+     "criteria": {
+      "q1": 4.0,
+      "q2": 3.0,
+      "q3": 2.5
+     },
+     "passed": true,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C154",
+     "score": 3.166667,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "30-49",
+     "criteria": {
+      "q1": 3.5,
+      "q2": 2.5,
+      "q3": 3.5
+     },
+     "passed": true,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C155",
+     "score": 3.666667,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "50+",
+     "criteria": {
+      "q1": 4.5,
+      "q2": 3.5,
+      "q3": 3.0
+     },
+     "passed": true,
+     "hired": true,
+     "result": 4.0
+    },
+    {
+     "id": "C156",
+     "score": 3.5,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "Under 30",
+     "criteria": {
+      "q1": 3.0,
+      "q2": 3.5,
+      "q3": 4.0
+     },
+     "passed": true,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C157",
+     "score": 2.833333,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "30-49",
+     "criteria": {
+      "q1": 3.0,
+      "q2": 2.0,
+      "q3": 3.5
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C158",
+     "score": 2.833333,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "50+",
+     "criteria": {
+      "q1": 2.5,
+      "q2": 2.5,
+      "q3": 3.5
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C159",
+     "score": 4.166667,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "Under 30",
+     "criteria": {
+      "q1": 4.0,
+      "q2": 4.5,
+      "q3": 4.0
+     },
+     "passed": true,
+     "hired": true,
+     "result": 5.0
+    }
+   ],
+   "sheets": [
+    {
+     "candidate": "C000",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C000",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C001",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C001",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C002",
+     "score": 2.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C002",
+     "score": 2.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C003",
+     "score": 3.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C003",
+     "score": 4.333333333333333,
+     "method": ""
+    },
+    {
+     "candidate": "C004",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C004",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C005",
+     "score": 2.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C005",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C006",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C006",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C007",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C007",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C008",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C008",
+     "score": 2.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C009",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C009",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C010",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C010",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C011",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C011",
+     "score": 4.0,
+     "method": ""
+    },
+    {
+     "candidate": "C012",
+     "score": 2.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C012",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C013",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C013",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C014",
+     "score": 3.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C014",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C015",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C015",
+     "score": 4.333333333333333,
+     "method": ""
+    },
+    {
+     "candidate": "C016",
+     "score": 1.6666666666666667,
+     "method": ""
+    },
+    {
+     "candidate": "C016",
+     "score": 2.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C017",
+     "score": 1.6666666666666667,
+     "method": ""
+    },
+    {
+     "candidate": "C017",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C018",
+     "score": 4.333333333333333,
+     "method": ""
+    },
+    {
+     "candidate": "C018",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C019",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C019",
+     "score": 2.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C020",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C020",
+     "score": 1.3333333333333333,
+     "method": ""
+    },
+    {
+     "candidate": "C021",
+     "score": 3.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C021",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C022",
+     "score": 2.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C022",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C023",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C023",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C024",
+     "score": 3.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C024",
+     "score": 3.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C025",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C025",
+     "score": 4.666666666666667,
+     "method": ""
+    },
+    {
+     "candidate": "C026",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C026",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C027",
+     "score": 3.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C027",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C028",
+     "score": 3.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C028",
+     "score": 3.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C029",
+     "score": 2.0,
+     "method": ""
+    },
+    {
+     "candidate": "C029",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C030",
+     "score": 2.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C030",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C031",
+     "score": 2.0,
+     "method": ""
+    },
+    {
+     "candidate": "C031",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C032",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C032",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C033",
+     "score": 2.0,
+     "method": ""
+    },
+    {
+     "candidate": "C033",
+     "score": 2.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C034",
+     "score": 2.0,
+     "method": ""
+    },
+    {
+     "candidate": "C034",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C035",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C035",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C036",
+     "score": 4.333333333333333,
+     "method": ""
+    },
+    {
+     "candidate": "C036",
+     "score": 4.333333333333333,
+     "method": ""
+    },
+    {
+     "candidate": "C037",
+     "score": 2.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C037",
+     "score": 3.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C038",
+     "score": 4.0,
+     "method": ""
+    },
+    {
+     "candidate": "C038",
+     "score": 4.0,
+     "method": ""
+    },
+    {
+     "candidate": "C039",
+     "score": 3.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C039",
+     "score": 4.0,
+     "method": ""
+    },
+    {
+     "candidate": "C040",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C040",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C041",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C041",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C042",
+     "score": 4.333333333333333,
+     "method": ""
+    },
+    {
+     "candidate": "C042",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C043",
+     "score": 2.0,
+     "method": ""
+    },
+    {
+     "candidate": "C043",
+     "score": 2.0,
+     "method": ""
+    },
+    {
+     "candidate": "C044",
+     "score": 3.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C044",
+     "score": 2.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C045",
+     "score": 3.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C045",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C046",
+     "score": 1.3333333333333333,
+     "method": ""
+    },
+    {
+     "candidate": "C046",
+     "score": 2.0,
+     "method": ""
+    },
+    {
+     "candidate": "C047",
+     "score": 4.666666666666667,
+     "method": ""
+    },
+    {
+     "candidate": "C047",
+     "score": 4.666666666666667,
+     "method": ""
+    },
+    {
+     "candidate": "C048",
+     "score": 2.0,
+     "method": ""
+    },
+    {
+     "candidate": "C048",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C049",
+     "score": 4.0,
+     "method": ""
+    },
+    {
+     "candidate": "C049",
+     "score": 4.0,
+     "method": ""
+    },
+    {
+     "candidate": "C050",
+     "score": 3.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C050",
+     "score": 3.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C051",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C051",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C052",
+     "score": 1.6666666666666667,
+     "method": ""
+    },
+    {
+     "candidate": "C052",
+     "score": 1.3333333333333333,
+     "method": ""
+    },
+    {
+     "candidate": "C053",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C053",
+     "score": 4.0,
+     "method": ""
+    },
+    {
+     "candidate": "C054",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C054",
+     "score": 3.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C055",
+     "score": 4.0,
+     "method": ""
+    },
+    {
+     "candidate": "C055",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C056",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C056",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C057",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C057",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C058",
+     "score": 4.666666666666667,
+     "method": ""
+    },
+    {
+     "candidate": "C058",
+     "score": 3.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C059",
+     "score": 3.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C059",
+     "score": 4.0,
+     "method": ""
+    },
+    {
+     "candidate": "C060",
+     "score": 3.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C060",
+     "score": 3.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C061",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C061",
+     "score": 2.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C062",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C062",
+     "score": 1.6666666666666667,
+     "method": ""
+    },
+    {
+     "candidate": "C063",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C063",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C064",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C064",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C065",
+     "score": 4.333333333333333,
+     "method": ""
+    },
+    {
+     "candidate": "C065",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C066",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C066",
+     "score": 4.333333333333333,
+     "method": ""
+    },
+    {
+     "candidate": "C067",
+     "score": 2.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C067",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C068",
+     "score": 1.6666666666666667,
+     "method": ""
+    },
+    {
+     "candidate": "C068",
+     "score": 2.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C069",
+     "score": 2.0,
+     "method": ""
+    },
+    {
+     "candidate": "C069",
+     "score": 2.0,
+     "method": ""
+    },
+    {
+     "candidate": "C070",
+     "score": 4.666666666666667,
+     "method": ""
+    },
+    {
+     "candidate": "C070",
+     "score": 4.333333333333333,
+     "method": ""
+    },
+    {
+     "candidate": "C071",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C071",
+     "score": 4.0,
+     "method": ""
+    },
+    {
+     "candidate": "C072",
+     "score": 3.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C072",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C073",
+     "score": 3.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C073",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C074",
+     "score": 2.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C074",
+     "score": 2.0,
+     "method": ""
+    },
+    {
+     "candidate": "C075",
+     "score": 4.0,
+     "method": ""
+    },
+    {
+     "candidate": "C075",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C076",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C076",
+     "score": 3.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C077",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C077",
+     "score": 4.0,
+     "method": ""
+    },
+    {
+     "candidate": "C078",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C078",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C079",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C079",
+     "score": 2.0,
+     "method": ""
+    },
+    {
+     "candidate": "C080",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C080",
+     "score": 3.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C081",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C081",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C082",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C082",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C083",
+     "score": 3.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C083",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C084",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C084",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C085",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C085",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C086",
+     "score": 2.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C086",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C087",
+     "score": 2.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C087",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C088",
+     "score": 3.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C088",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C089",
+     "score": 1.6666666666666667,
+     "method": ""
+    },
+    {
+     "candidate": "C089",
+     "score": 2.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C090",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C090",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C091",
+     "score": 3.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C091",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C092",
+     "score": 3.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C092",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C093",
+     "score": 2.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C093",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C094",
+     "score": 3.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C094",
+     "score": 2.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C095",
+     "score": 3.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C095",
+     "score": 2.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C096",
+     "score": 4.0,
+     "method": ""
+    },
+    {
+     "candidate": "C096",
+     "score": 4.333333333333333,
+     "method": ""
+    },
+    {
+     "candidate": "C097",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C097",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C098",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C098",
+     "score": 4.0,
+     "method": ""
+    },
+    {
+     "candidate": "C099",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C099",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C100",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C100",
+     "score": 2.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C101",
+     "score": 2.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C101",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C102",
+     "score": 2.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C102",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C103",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C103",
+     "score": 2.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C104",
+     "score": 2.0,
+     "method": ""
+    },
+    {
+     "candidate": "C104",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C105",
+     "score": 2.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C105",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C106",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C106",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C107",
+     "score": 1.6666666666666667,
+     "method": ""
+    },
+    {
+     "candidate": "C107",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C108",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C108",
+     "score": 2.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C109",
+     "score": 4.0,
+     "method": ""
+    },
+    {
+     "candidate": "C109",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C110",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C110",
+     "score": 2.0,
+     "method": ""
+    },
+    {
+     "candidate": "C111",
+     "score": 2.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C111",
+     "score": 1.6666666666666667,
+     "method": ""
+    },
+    {
+     "candidate": "C112",
+     "score": 3.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C112",
+     "score": 4.0,
+     "method": ""
+    },
+    {
+     "candidate": "C113",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C113",
+     "score": 1.3333333333333333,
+     "method": ""
+    },
+    {
+     "candidate": "C114",
+     "score": 2.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C114",
+     "score": 2.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C115",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C115",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C116",
+     "score": 2.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C116",
+     "score": 2.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C117",
+     "score": 4.666666666666667,
+     "method": ""
+    },
+    {
+     "candidate": "C117",
+     "score": 4.333333333333333,
+     "method": ""
+    },
+    {
+     "candidate": "C118",
+     "score": 2.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C118",
+     "score": 1.6666666666666667,
+     "method": ""
+    },
+    {
+     "candidate": "C119",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C119",
+     "score": 1.3333333333333333,
+     "method": ""
+    },
+    {
+     "candidate": "C120",
+     "score": 2.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C120",
+     "score": 3.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C121",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C121",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C122",
+     "score": 2.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C122",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C123",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C123",
+     "score": 1.6666666666666667,
+     "method": ""
+    },
+    {
+     "candidate": "C124",
+     "score": 3.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C124",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C125",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C125",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C126",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C126",
+     "score": 2.0,
+     "method": ""
+    },
+    {
+     "candidate": "C127",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C127",
+     "score": 4.333333333333333,
+     "method": ""
+    },
+    {
+     "candidate": "C128",
+     "score": 4.0,
+     "method": ""
+    },
+    {
+     "candidate": "C128",
+     "score": 3.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C129",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C129",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C130",
+     "score": 3.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C130",
+     "score": 4.0,
+     "method": ""
+    },
+    {
+     "candidate": "C131",
+     "score": 4.333333333333333,
+     "method": ""
+    },
+    {
+     "candidate": "C131",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C132",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C132",
+     "score": 2.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C133",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C133",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C134",
+     "score": 3.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C134",
+     "score": 4.0,
+     "method": ""
+    },
+    {
+     "candidate": "C135",
+     "score": 3.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C135",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C136",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C136",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C137",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C137",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C138",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C138",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C139",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C139",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C140",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C140",
+     "score": 3.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C141",
+     "score": 2.0,
+     "method": ""
+    },
+    {
+     "candidate": "C141",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C142",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C142",
+     "score": 2.0,
+     "method": ""
+    },
+    {
+     "candidate": "C143",
+     "score": 2.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C143",
+     "score": 4.0,
+     "method": ""
+    },
+    {
+     "candidate": "C144",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C144",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C145",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C145",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C146",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C146",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C147",
+     "score": 1.6666666666666667,
+     "method": ""
+    },
+    {
+     "candidate": "C147",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C148",
+     "score": 3.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C148",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C149",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C149",
+     "score": 2.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C150",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C150",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C151",
+     "score": 4.333333333333333,
+     "method": ""
+    },
+    {
+     "candidate": "C151",
+     "score": 3.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C152",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C152",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C153",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C153",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C154",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C154",
+     "score": 3.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C155",
+     "score": 3.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C155",
+     "score": 3.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C156",
+     "score": 3.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C156",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C157",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C157",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C158",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C158",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C159",
+     "score": 4.333333333333333,
+     "method": ""
+    },
+    {
+     "candidate": "C159",
+     "score": 4.0,
+     "method": ""
+    }
+   ],
+   "criteria": [
+    "q1",
+    "q2",
+    "q3"
+   ],
+   "expected": {
+    "methods": {
+     "": {
+      "validity": {
+       "scored": 160,
+       "hires": 40,
+       "naive": 0.387591878104,
+       "u": 0.498505906573,
+       "link": 0.644731483496,
+       "lo": 0.171646412258,
+       "hi": 0.84814289214,
+       "p": 0.0128599170781,
+       "zbar": 1.28468447183,
+       "verdict": "yes"
+      },
+      "within": {
+       "department": {
+        "scored": 160,
+        "hires": 40,
+        "naive": 0.386034924928,
+        "u": 0.497669482858,
+        "link": 0.643580506829,
+        "lo": 0.159791336018,
+        "hi": 0.849533970711,
+        "p": 0.0145740940471,
+        "zbar": 1.28126112639,
+        "verdict": "yes"
+       },
+       "level": {
+        "scored": 160,
+        "hires": 40,
+        "naive": 0.387591878104,
+        "u": 0.498505906573,
+        "link": 0.644731483496,
+        "lo": 0.171646412258,
+        "hi": 0.84814289214,
+        "p": 0.0128599170781,
+        "zbar": 1.28468447183,
+        "verdict": "yes"
+       }
+      },
+      "criteria": [
+       {
+        "name": "q1",
+        "scored": 160,
+        "hires": 40,
+        "link": 0.50742890039,
+        "lo": -0.00458663041439,
+        "hi": 1.0,
+        "p": 0.0520878914764,
+        "mean": 3.1125,
+        "p_adjusted": 0.0520878914764,
+        "verdict": "unsure"
+       },
+       {
+        "name": "q2",
+        "scored": 160,
+        "hires": 40,
+        "link": 0.519622380919,
+        "lo": 0.0778397887783,
+        "hi": 0.961404973059,
+        "p": 0.0211498101685,
+        "mean": 3.03125,
+        "p_adjusted": 0.042299620337,
+        "verdict": "yes"
+       },
+       {
+        "name": "q3",
+        "scored": 160,
+        "hires": 40,
+        "link": 0.52188311353,
+        "lo": 0.123430992492,
+        "hi": 0.920335234568,
+        "p": 0.0102548826451,
+        "mean": 3.01875,
+        "p_adjusted": 0.0307646479354,
+        "verdict": "yes"
+       }
+      ],
+      "good": 5.0,
+      "thirds": [
+       {
+        "part": "low",
+        "from": 3.5,
+        "to": 3.5,
+        "hires": 9,
+        "good": 1,
+        "share": 0.111111111111,
+        "lo": 0.0198908876385,
+        "hi": 0.434999705577
+       },
+       {
+        "part": "middle",
+        "from": 3.666667,
+        "to": 3.666667,
+        "hires": 9,
+        "good": 2,
+        "share": 0.222222222222,
+        "lo": 0.0632251071178,
+        "hi": 0.547411030893
+       },
+       {
+        "part": "high",
+        "from": 3.833333,
+        "to": 4.666667,
+        "hires": 22,
+        "good": 7,
+        "share": 0.318181818182,
+        "lo": 0.163605931814,
+        "hi": 0.52681402259
+       }
+      ],
+      "agreement": {
+       "candidates": 160,
+       "one": 0.437624548176,
+       "mean": 0.608816187413,
+       "apart": 0.616666666667,
+       "k": 2.0
+      },
+      "worth": {
+       "value": 9442.35238893,
+       "lo": 1675.88725159,
+       "hi": 16561.859252,
+       "cost": 330.0,
+       "even": 0.0225326677919,
+       "even_low": 0.0168995008439,
+       "even_high": 0.0337990016879
+      }
+     }
+    },
+    "difference": null,
+    "passing": [
+     {
+      "column": "gender",
+      "group": "F",
+      "seen": 80,
+      "passed": 41,
+      "rate": 0.5125,
+      "top": true,
+      "ratio": 1.0,
+      "p": null,
+      "p_adjusted": null,
+      "verdict": "top"
+     },
+     {
+      "column": "gender",
+      "group": "M",
+      "seen": 80,
+      "passed": 39,
+      "rate": 0.4875,
+      "top": false,
+      "ratio": 0.951219512195,
+      "p": 0.874433330093,
+      "p_adjusted": 1.0,
+      "verdict": "none"
+     },
+     {
+      "column": "age_band",
+      "group": "30-49",
+      "seen": 53,
+      "passed": 26,
+      "rate": 0.490566037736,
+      "top": false,
+      "ratio": 0.928571428571,
+      "p": 0.846071026471,
+      "p_adjusted": 1.0,
+      "verdict": "none"
+     },
+     {
+      "column": "age_band",
+      "group": "50+",
+      "seen": 53,
+      "passed": 28,
+      "rate": 0.528301886792,
+      "top": true,
+      "ratio": 1.0,
+      "p": null,
+      "p_adjusted": null,
+      "verdict": "top"
+     },
+     {
+      "column": "age_band",
+      "group": "Under 30",
+      "seen": 54,
+      "passed": 26,
+      "rate": 0.481481481481,
+      "top": false,
+      "ratio": 0.911375661376,
+      "p": 0.700465315196,
+      "p_adjusted": 1.0,
+      "verdict": "none"
+     }
+    ],
+    "alike": [
+     {
+      "column": "gender",
+      "group": "F",
+      "against": "M",
+      "hires": 17,
+      "gap": null,
+      "p_gap": null,
+      "slope": null,
+      "p_slope": null,
+      "verdict": "few"
+     },
+     {
+      "column": "age_band",
+      "group": "30-49",
+      "against": "50+",
+      "hires": 12,
+      "gap": null,
+      "p_gap": null,
+      "slope": null,
+      "p_slope": null,
+      "verdict": "few"
+     },
+     {
+      "column": "age_band",
+      "group": "Under 30",
+      "against": "50+",
+      "hires": 14,
+      "gap": null,
+      "p_gap": null,
+      "slope": null,
+      "p_slope": null,
+      "verdict": "few"
+     }
+    ]
+   }
+  },
+  {
+   "name": "twelve hires",
+   "people": [
+    {
+     "id": "C000",
+     "score": 2.666667,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "Under 30",
+     "criteria": {
+      "q1": 2.0,
+      "q2": 3.5,
+      "q3": 2.5
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C001",
+     "score": 3.166667,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "30-49",
+     "criteria": {
+      "q1": 3.0,
+      "q2": 3.0,
+      "q3": 3.5
+     },
+     "passed": true,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C002",
+     "score": 2.166667,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "50+",
+     "criteria": {
+      "q1": 3.0,
+      "q2": 1.0,
+      "q3": 2.5
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C003",
+     "score": 2.666667,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "Under 30",
+     "criteria": {
+      "q1": 2.0,
+      "q2": 3.0,
+      "q3": 3.0
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C004",
+     "score": 3.0,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "30-49",
+     "criteria": {
+      "q1": 1.5,
+      "q2": 3.5,
+      "q3": 4.0
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C005",
+     "score": 3.5,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "50+",
+     "criteria": {
+      "q1": 3.5,
+      "q2": 3.5,
+      "q3": 3.5
+     },
+     "passed": true,
+     "hired": true,
+     "result": 4.0
+    },
+    {
+     "id": "C006",
+     "score": 2.5,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "Under 30",
+     "criteria": {
+      "q1": 2.0,
+      "q2": 2.5,
+      "q3": 3.0
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C007",
+     "score": 2.5,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "30-49",
+     "criteria": {
+      "q1": 2.0,
+      "q2": 3.0,
+      "q3": 2.5
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C008",
+     "score": 2.833333,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "50+",
+     "criteria": {
+      "q1": 3.5,
+      "q2": 2.5,
+      "q3": 2.5
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C009",
+     "score": 2.666667,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "Under 30",
+     "criteria": {
+      "q1": 3.5,
+      "q2": 2.5,
+      "q3": 2.0
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C010",
+     "score": 4.0,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "30-49",
+     "criteria": {
+      "q1": 4.0,
+      "q2": 4.0,
+      "q3": 4.0
+     },
+     "passed": true,
+     "hired": true,
+     "result": 5.0
+    },
+    {
+     "id": "C011",
+     "score": 2.666667,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "50+",
+     "criteria": {
+      "q1": 2.0,
+      "q2": 2.5,
+      "q3": 3.5
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C012",
+     "score": 1.833333,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "Under 30",
+     "criteria": {
+      "q1": 2.0,
+      "q2": 1.5,
+      "q3": 2.0
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C013",
+     "score": 2.833333,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "30-49",
+     "criteria": {
+      "q1": 2.5,
+      "q2": 2.5,
+      "q3": 3.5
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C014",
+     "score": 3.5,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "50+",
+     "criteria": {
+      "q1": 3.5,
+      "q2": 3.5,
+      "q3": 3.5
+     },
+     "passed": true,
+     "hired": true,
+     "result": 4.0
+    },
+    {
+     "id": "C015",
+     "score": 3.5,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "Under 30",
+     "criteria": {
+      "q1": 4.0,
+      "q2": 3.5,
+      "q3": 3.0
+     },
+     "passed": true,
+     "hired": true,
+     "result": 4.0
+    },
+    {
+     "id": "C016",
+     "score": 3.166667,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "30-49",
+     "criteria": {
+      "q1": 3.0,
+      "q2": 2.5,
+      "q3": 4.0
+     },
+     "passed": true,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C017",
+     "score": 3.0,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "50+",
+     "criteria": {
+      "q1": 4.0,
+      "q2": 3.0,
+      "q3": 2.0
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C018",
+     "score": 3.833333,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "Under 30",
+     "criteria": {
+      "q1": 3.5,
+      "q2": 4.5,
+      "q3": 3.5
+     },
+     "passed": true,
+     "hired": true,
+     "result": 4.0
+    },
+    {
+     "id": "C019",
+     "score": 3.0,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "30-49",
+     "criteria": {
+      "q1": 2.5,
+      "q2": 2.5,
+      "q3": 4.0
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C020",
+     "score": 2.666667,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "50+",
+     "criteria": {
+      "q1": 3.0,
+      "q2": 3.0,
+      "q3": 2.0
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C021",
+     "score": 3.0,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "Under 30",
+     "criteria": {
+      "q1": 2.5,
+      "q2": 3.5,
+      "q3": 3.0
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C022",
+     "score": 2.666667,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "30-49",
+     "criteria": {
+      "q1": 3.0,
+      "q2": 2.5,
+      "q3": 2.5
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C023",
+     "score": 3.166667,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "50+",
+     "criteria": {
+      "q1": 3.5,
+      "q2": 2.0,
+      "q3": 4.0
+     },
+     "passed": true,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C024",
+     "score": 4.0,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "Under 30",
+     "criteria": {
+      "q1": 4.5,
+      "q2": 4.0,
+      "q3": 3.5
+     },
+     "passed": true,
+     "hired": true,
+     "result": 5.0
+    },
+    {
+     "id": "C025",
+     "score": 3.5,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "30-49",
+     "criteria": {
+      "q1": 4.5,
+      "q2": 3.5,
+      "q3": 2.5
+     },
+     "passed": true,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C026",
+     "score": 3.166667,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "50+",
+     "criteria": {
+      "q1": 3.5,
+      "q2": 2.0,
+      "q3": 4.0
+     },
+     "passed": true,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C027",
+     "score": 2.666667,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "Under 30",
+     "criteria": {
+      "q1": 2.5,
+      "q2": 2.5,
+      "q3": 3.0
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C028",
+     "score": 4.166667,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "30-49",
+     "criteria": {
+      "q1": 4.0,
+      "q2": 4.0,
+      "q3": 4.5
+     },
+     "passed": true,
+     "hired": true,
+     "result": 4.0
+    },
+    {
+     "id": "C029",
+     "score": 1.833333,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "50+",
+     "criteria": {
+      "q1": 3.0,
+      "q2": 1.0,
+      "q3": 1.5
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C030",
+     "score": 3.5,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "Under 30",
+     "criteria": {
+      "q1": 3.0,
+      "q2": 4.0,
+      "q3": 3.5
+     },
+     "passed": true,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C031",
+     "score": 4.0,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "30-49",
+     "criteria": {
+      "q1": 4.5,
+      "q2": 3.5,
+      "q3": 4.0
+     },
+     "passed": true,
+     "hired": true,
+     "result": 3.0
+    },
+    {
+     "id": "C032",
+     "score": 2.166667,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "50+",
+     "criteria": {
+      "q1": 2.0,
+      "q2": 2.0,
+      "q3": 2.5
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C033",
+     "score": 2.333333,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "Under 30",
+     "criteria": {
+      "q1": 1.5,
+      "q2": 3.0,
+      "q3": 2.5
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C034",
+     "score": 3.166667,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "30-49",
+     "criteria": {
+      "q1": 2.5,
+      "q2": 4.0,
+      "q3": 3.0
+     },
+     "passed": true,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C035",
+     "score": 3.5,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "50+",
+     "criteria": {
+      "q1": 3.5,
+      "q2": 3.5,
+      "q3": 3.5
+     },
+     "passed": true,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C036",
+     "score": 4.333333,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "Under 30",
+     "criteria": {
+      "q1": 4.5,
+      "q2": 4.5,
+      "q3": 4.0
+     },
+     "passed": true,
+     "hired": true,
+     "result": 5.0
+    },
+    {
+     "id": "C037",
+     "score": 3.333333,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "30-49",
+     "criteria": {
+      "q1": 3.0,
+      "q2": 3.5,
+      "q3": 3.5
+     },
+     "passed": true,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C038",
+     "score": 4.0,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "50+",
+     "criteria": {
+      "q1": 4.0,
+      "q2": 4.5,
+      "q3": 3.5
+     },
+     "passed": true,
+     "hired": true,
+     "result": 5.0
+    },
+    {
+     "id": "C039",
+     "score": 3.666667,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "Under 30",
+     "criteria": {
+      "q1": 3.0,
+      "q2": 4.0,
+      "q3": 4.0
+     },
+     "passed": true,
+     "hired": true,
+     "result": 4.0
+    },
+    {
+     "id": "C040",
+     "score": 3.5,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "30-49",
+     "criteria": {
+      "q1": 3.5,
+      "q2": 4.5,
+      "q3": 2.5
+     },
+     "passed": true,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C041",
+     "score": 3.5,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "50+",
+     "criteria": {
+      "q1": 3.0,
+      "q2": 3.5,
+      "q3": 4.0
+     },
+     "passed": true,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C042",
+     "score": 3.5,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "Under 30",
+     "criteria": {
+      "q1": 3.0,
+      "q2": 4.0,
+      "q3": 3.5
+     },
+     "passed": true,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C043",
+     "score": 2.666667,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "30-49",
+     "criteria": {
+      "q1": 2.0,
+      "q2": 3.0,
+      "q3": 3.0
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C044",
+     "score": 2.5,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "50+",
+     "criteria": {
+      "q1": 3.5,
+      "q2": 2.0,
+      "q3": 2.0
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C045",
+     "score": 2.333333,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "Under 30",
+     "criteria": {
+      "q1": 1.5,
+      "q2": 2.0,
+      "q3": 3.5
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C046",
+     "score": 2.666667,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "30-49",
+     "criteria": {
+      "q1": 3.0,
+      "q2": 2.5,
+      "q3": 2.5
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C047",
+     "score": 2.833333,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "50+",
+     "criteria": {
+      "q1": 2.5,
+      "q2": 3.0,
+      "q3": 3.0
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C048",
+     "score": 3.166667,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "Under 30",
+     "criteria": {
+      "q1": 3.0,
+      "q2": 4.0,
+      "q3": 2.5
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C049",
+     "score": 4.166667,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "30-49",
+     "criteria": {
+      "q1": 4.0,
+      "q2": 4.5,
+      "q3": 4.0
+     },
+     "passed": true,
+     "hired": true,
+     "result": 3.0
+    }
+   ],
+   "sheets": [
+    {
+     "candidate": "C000",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C000",
+     "score": 2.0,
+     "method": ""
+    },
+    {
+     "candidate": "C001",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C001",
+     "score": 3.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C002",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C002",
+     "score": 1.6666666666666667,
+     "method": ""
+    },
+    {
+     "candidate": "C003",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C003",
+     "score": 2.0,
+     "method": ""
+    },
+    {
+     "candidate": "C004",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C004",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C005",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C005",
+     "score": 3.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C006",
+     "score": 2.0,
+     "method": ""
+    },
+    {
+     "candidate": "C006",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C007",
+     "score": 2.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C007",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C008",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C008",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C009",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C009",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C010",
+     "score": 4.0,
+     "method": ""
+    },
+    {
+     "candidate": "C010",
+     "score": 4.0,
+     "method": ""
+    },
+    {
+     "candidate": "C011",
+     "score": 1.3333333333333333,
+     "method": ""
+    },
+    {
+     "candidate": "C011",
+     "score": 4.0,
+     "method": ""
+    },
+    {
+     "candidate": "C012",
+     "score": 2.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C012",
+     "score": 1.3333333333333333,
+     "method": ""
+    },
+    {
+     "candidate": "C013",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C013",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C014",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C014",
+     "score": 4.0,
+     "method": ""
+    },
+    {
+     "candidate": "C015",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C015",
+     "score": 4.0,
+     "method": ""
+    },
+    {
+     "candidate": "C016",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C016",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C017",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C017",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C018",
+     "score": 4.0,
+     "method": ""
+    },
+    {
+     "candidate": "C018",
+     "score": 3.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C019",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C019",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C020",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C020",
+     "score": 2.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C021",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C021",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C022",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C022",
+     "score": 2.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C023",
+     "score": 4.0,
+     "method": ""
+    },
+    {
+     "candidate": "C023",
+     "score": 2.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C024",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C024",
+     "score": 4.666666666666667,
+     "method": ""
+    },
+    {
+     "candidate": "C025",
+     "score": 3.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C025",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C026",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C026",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C027",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C027",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C028",
+     "score": 4.333333333333333,
+     "method": ""
+    },
+    {
+     "candidate": "C028",
+     "score": 4.0,
+     "method": ""
+    },
+    {
+     "candidate": "C029",
+     "score": 2.0,
+     "method": ""
+    },
+    {
+     "candidate": "C029",
+     "score": 1.6666666666666667,
+     "method": ""
+    },
+    {
+     "candidate": "C030",
+     "score": 3.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C030",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C031",
+     "score": 4.0,
+     "method": ""
+    },
+    {
+     "candidate": "C031",
+     "score": 4.0,
+     "method": ""
+    },
+    {
+     "candidate": "C032",
+     "score": 2.0,
+     "method": ""
+    },
+    {
+     "candidate": "C032",
+     "score": 2.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C033",
+     "score": 2.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C033",
+     "score": 2.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C034",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C034",
+     "score": 3.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C035",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C035",
+     "score": 3.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C036",
+     "score": 4.0,
+     "method": ""
+    },
+    {
+     "candidate": "C036",
+     "score": 4.666666666666667,
+     "method": ""
+    },
+    {
+     "candidate": "C037",
+     "score": 3.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C037",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C038",
+     "score": 4.333333333333333,
+     "method": ""
+    },
+    {
+     "candidate": "C038",
+     "score": 3.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C039",
+     "score": 4.0,
+     "method": ""
+    },
+    {
+     "candidate": "C039",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C040",
+     "score": 4.0,
+     "method": ""
+    },
+    {
+     "candidate": "C040",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C041",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C041",
+     "score": 4.333333333333333,
+     "method": ""
+    },
+    {
+     "candidate": "C042",
+     "score": 3.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C042",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C043",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C043",
+     "score": 2.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C044",
+     "score": 2.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C044",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C045",
+     "score": 2.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C045",
+     "score": 2.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C046",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C046",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C047",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C047",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C048",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C048",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C049",
+     "score": 4.333333333333333,
+     "method": ""
+    },
+    {
+     "candidate": "C049",
+     "score": 4.0,
+     "method": ""
+    }
+   ],
+   "criteria": [
+    "q1",
+    "q2",
+    "q3"
+   ],
+   "expected": {
+    "methods": {
+     "": {
+      "validity": {
+       "scored": 50,
+       "hires": 12,
+       "naive": 0.171498270145,
+       "u": 0.4666184101,
+       "link": 0.349530557471,
+       "lo": -0.730251597192,
+       "hi": 0.892617068792,
+       "p": 0.60332163438,
+       "zbar": 1.29249107411,
+       "verdict": "unsure"
+      },
+      "within": {
+       "department": {
+        "scored": 50,
+        "hires": 12,
+        "naive": -0.135866697414,
+        "u": 0.450630034502,
+        "link": -0.291142365681,
+        "lo": -0.899583728539,
+        "hi": 0.792398225839,
+        "p": 0.698992960815,
+        "zbar": 1.28416285351,
+        "verdict": "unsure"
+       },
+       "level": {
+        "scored": 50,
+        "hires": 12,
+        "naive": 0.171498270145,
+        "u": 0.4666184101,
+        "link": 0.349530557471,
+        "lo": -0.730251597192,
+        "hi": 0.892617068792,
+        "p": 0.60332163438,
+        "zbar": 1.29249107411,
+        "verdict": "unsure"
+       }
+      },
+      "criteria": [
+       {
+        "name": "q1",
+        "scored": 50,
+        "hires": 12,
+        "link": 0.35853722668,
+        "lo": -0.700754823201,
+        "hi": 1.0,
+        "p": 0.507083046195,
+        "mean": 3.03,
+        "p_adjusted": 1.0,
+        "verdict": "unsure"
+       },
+       {
+        "name": "q2",
+        "scored": 50,
+        "hires": 12,
+        "link": 0.425564915154,
+        "lo": -0.584726470777,
+        "hi": 1.0,
+        "p": 0.409033653349,
+        "mean": 3.11,
+        "p_adjusted": 1.0,
+        "verdict": "unsure"
+       },
+       {
+        "name": "q3",
+        "scored": 50,
+        "hires": 12,
+        "link": 0.163768689526,
+        "lo": -0.729400067746,
+        "hi": 1.0,
+        "p": 0.719316072482,
+        "mean": 3.14,
+        "p_adjusted": 1.0,
+        "verdict": "unsure"
+       }
+      ],
+      "good": 5.0,
+      "thirds": [
+       {
+        "part": "low",
+        "from": 3.5,
+        "to": 3.666667,
+        "hires": 4,
+        "good": 0,
+        "share": 0.0,
+        "lo": 0.0,
+        "hi": 0.489890836455
+       },
+       {
+        "part": "middle",
+        "from": 3.833333,
+        "to": 3.833333,
+        "hires": 1,
+        "good": 0,
+        "share": 0.0,
+        "lo": 0.0,
+        "hi": 0.793450685623
+       },
+       {
+        "part": "high",
+        "from": 4.0,
+        "to": 4.333333,
+        "hires": 7,
+        "good": 4,
+        "share": 0.571428571429,
+        "lo": 0.250458364528,
+        "hi": 0.841780144749
+       }
+      ],
+      "agreement": {
+       "candidates": 50,
+       "one": 0.400385550247,
+       "mean": 0.571821881733,
+       "apart": 0.613333333333,
+       "k": 2.0
+      },
+      "worth": {
+       "value": 5150.12243252,
+       "lo": -14346.4238026,
+       "hi": 17536.233829,
+       "cost": 343.75,
+       "even": 0.0233297617105,
+       "even_low": 0.0174973212829,
+       "even_high": 0.0349946425657
+      }
+     }
+    },
+    "difference": null,
+    "passing": [
+     {
+      "column": "gender",
+      "group": "F",
+      "seen": 25,
+      "passed": 13,
+      "rate": 0.52,
+      "top": true,
+      "ratio": 1.0,
+      "p": null,
+      "p_adjusted": null,
+      "verdict": "top"
+     },
+     {
+      "column": "gender",
+      "group": "M",
+      "seen": 25,
+      "passed": 11,
+      "rate": 0.44,
+      "top": false,
+      "ratio": 0.846153846154,
+      "p": 0.777511985061,
+      "p_adjusted": 1.0,
+      "verdict": "none"
+     },
+     {
+      "column": "age_band",
+      "group": "30-49",
+      "seen": 17,
+      "passed": 10,
+      "rate": 0.588235294118,
+      "top": true,
+      "ratio": 1.0,
+      "p": null,
+      "p_adjusted": null,
+      "verdict": "top"
+     },
+     {
+      "column": "age_band",
+      "group": "50+",
+      "seen": 16,
+      "passed": 7,
+      "rate": 0.4375,
+      "top": false,
+      "ratio": 0.74375,
+      "p": 0.493508292072,
+      "p_adjusted": 1.0,
+      "verdict": "watch"
+     },
+     {
+      "column": "age_band",
+      "group": "Under 30",
+      "seen": 17,
+      "passed": 7,
+      "rate": 0.411764705882,
+      "top": false,
+      "ratio": 0.7,
+      "p": 0.493508292072,
+      "p_adjusted": 1.0,
+      "verdict": "watch"
+     }
+    ],
+    "alike": [
+     {
+      "column": "gender",
+      "group": "M",
+      "against": "F",
+      "hires": 5,
+      "gap": null,
+      "p_gap": null,
+      "slope": null,
+      "p_slope": null,
+      "verdict": "few"
+     },
+     {
+      "column": "age_band",
+      "group": "30-49",
+      "against": "Under 30",
+      "hires": 4,
+      "gap": null,
+      "p_gap": null,
+      "slope": null,
+      "p_slope": null,
+      "verdict": "few"
+     },
+     {
+      "column": "age_band",
+      "group": "50+",
+      "against": "Under 30",
+      "hires": 3,
+      "gap": null,
+      "p_gap": null,
+      "slope": null,
+      "p_slope": null,
+      "verdict": "few"
+     }
+    ]
+   }
+  },
+  {
+   "name": "hires only",
+   "people": [
+    {
+     "id": "C003",
+     "score": 3.166667,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "Under 30",
+     "criteria": {
+      "q1": 3.5,
+      "q2": 2.5,
+      "q3": 3.5
+     },
+     "passed": true,
+     "hired": true,
+     "result": 4.0
+    },
+    {
+     "id": "C008",
+     "score": 4.0,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "50+",
+     "criteria": {
+      "q1": 4.0,
+      "q2": 4.5,
+      "q3": 3.5
+     },
+     "passed": true,
+     "hired": true,
+     "result": 4.0
+    },
+    {
+     "id": "C009",
+     "score": 3.333333,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "Under 30",
+     "criteria": {
+      "q1": 3.5,
+      "q2": 3.5,
+      "q3": 3.0
+     },
+     "passed": true,
+     "hired": true,
+     "result": 3.0
+    },
+    {
+     "id": "C013",
+     "score": 3.0,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "30-49",
+     "criteria": {
+      "q1": 3.0,
+      "q2": 3.0,
+      "q3": 3.0
+     },
+     "passed": true,
+     "hired": true,
+     "result": 4.0
+    },
+    {
+     "id": "C015",
+     "score": 4.0,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "Under 30",
+     "criteria": {
+      "q1": 4.0,
+      "q2": 3.0,
+      "q3": 5.0
+     },
+     "passed": true,
+     "hired": true,
+     "result": 5.0
+    },
+    {
+     "id": "C018",
+     "score": 3.333333,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "Under 30",
+     "criteria": {
+      "q1": 3.5,
+      "q2": 3.0,
+      "q3": 3.5
+     },
+     "passed": true,
+     "hired": true,
+     "result": 3.0
+    },
+    {
+     "id": "C019",
+     "score": 3.666667,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "30-49",
+     "criteria": {
+      "q1": 3.5,
+      "q2": 4.5,
+      "q3": 3.0
+     },
+     "passed": true,
+     "hired": true,
+     "result": 3.0
+    },
+    {
+     "id": "C020",
+     "score": 3.5,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "50+",
+     "criteria": {
+      "q1": 3.5,
+      "q2": 2.5,
+      "q3": 4.5
+     },
+     "passed": true,
+     "hired": true,
+     "result": 3.0
+    },
+    {
+     "id": "C021",
+     "score": 3.333333,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "Under 30",
+     "criteria": {
+      "q1": 2.5,
+      "q2": 4.0,
+      "q3": 3.5
+     },
+     "passed": true,
+     "hired": true,
+     "result": 4.0
+    },
+    {
+     "id": "C022",
+     "score": 3.5,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "30-49",
+     "criteria": {
+      "q1": 3.0,
+      "q2": 3.5,
+      "q3": 4.0
+     },
+     "passed": true,
+     "hired": true,
+     "result": 5.0
+    },
+    {
+     "id": "C023",
+     "score": 3.333333,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "50+",
+     "criteria": {
+      "q1": 4.0,
+      "q2": 3.0,
+      "q3": 3.0
+     },
+     "passed": true,
+     "hired": true,
+     "result": 4.0
+    },
+    {
+     "id": "C026",
+     "score": 3.833333,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "50+",
+     "criteria": {
+      "q1": 3.5,
+      "q2": 3.5,
+      "q3": 4.5
+     },
+     "passed": true,
+     "hired": true,
+     "result": 5.0
+    },
+    {
+     "id": "C027",
+     "score": 3.666667,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "Under 30",
+     "criteria": {
+      "q1": 4.0,
+      "q2": 3.5,
+      "q3": 3.5
+     },
+     "passed": true,
+     "hired": true,
+     "result": 3.0
+    },
+    {
+     "id": "C029",
+     "score": 3.166667,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "50+",
+     "criteria": {
+      "q1": 4.0,
+      "q2": 2.0,
+      "q3": 3.5
+     },
+     "passed": true,
+     "hired": true,
+     "result": 3.0
+    },
+    {
+     "id": "C030",
+     "score": 4.5,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "Under 30",
+     "criteria": {
+      "q1": 5.0,
+      "q2": 4.5,
+      "q3": 4.0
+     },
+     "passed": true,
+     "hired": true,
+     "result": 5.0
+    },
+    {
+     "id": "C031",
+     "score": 3.333333,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "30-49",
+     "criteria": {
+      "q1": 2.5,
+      "q2": 3.0,
+      "q3": 4.5
+     },
+     "passed": true,
+     "hired": true,
+     "result": 2.0
+    },
+    {
+     "id": "C033",
+     "score": 3.333333,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "Under 30",
+     "criteria": {
+      "q1": 3.0,
+      "q2": 3.5,
+      "q3": 3.5
+     },
+     "passed": true,
+     "hired": true,
+     "result": 4.0
+    },
+    {
+     "id": "C036",
+     "score": 3.333333,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "Under 30",
+     "criteria": {
+      "q1": 3.0,
+      "q2": 3.5,
+      "q3": 3.5
+     },
+     "passed": true,
+     "hired": true,
+     "result": 3.0
+    },
+    {
+     "id": "C037",
+     "score": 3.666667,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "30-49",
+     "criteria": {
+      "q1": 4.0,
+      "q2": 3.0,
+      "q3": 4.0
+     },
+     "passed": true,
+     "hired": true,
+     "result": 4.0
+    },
+    {
+     "id": "C038",
+     "score": 3.333333,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "50+",
+     "criteria": {
+      "q1": 3.5,
+      "q2": 3.0,
+      "q3": 3.5
+     },
+     "passed": true,
+     "hired": true,
+     "result": 4.0
+    },
+    {
+     "id": "C039",
+     "score": 4.166667,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "Under 30",
+     "criteria": {
+      "q1": 4.5,
+      "q2": 4.0,
+      "q3": 4.0
+     },
+     "passed": true,
+     "hired": true,
+     "result": 5.0
+    },
+    {
+     "id": "C043",
+     "score": 3.5,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "30-49",
+     "criteria": {
+      "q1": 4.0,
+      "q2": 3.5,
+      "q3": 3.0
+     },
+     "passed": true,
+     "hired": true,
+     "result": 4.0
+    },
+    {
+     "id": "C046",
+     "score": 3.5,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "30-49",
+     "criteria": {
+      "q1": 3.5,
+      "q2": 3.5,
+      "q3": 3.5
+     },
+     "passed": true,
+     "hired": true,
+     "result": 4.0
+    },
+    {
+     "id": "C048",
+     "score": 4.0,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "Under 30",
+     "criteria": {
+      "q1": 4.5,
+      "q2": 3.5,
+      "q3": 4.0
+     },
+     "passed": true,
+     "hired": true,
+     "result": 3.0
+    },
+    {
+     "id": "C053",
+     "score": 3.5,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "50+",
+     "criteria": {
+      "q1": 3.0,
+      "q2": 4.0,
+      "q3": 3.5
+     },
+     "passed": true,
+     "hired": true,
+     "result": 4.0
+    },
+    {
+     "id": "C055",
+     "score": 3.5,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "30-49",
+     "criteria": {
+      "q1": 4.0,
+      "q2": 2.5,
+      "q3": 4.0
+     },
+     "passed": true,
+     "hired": true,
+     "result": 3.0
+    },
+    {
+     "id": "C058",
+     "score": 3.5,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "30-49",
+     "criteria": {
+      "q1": 3.5,
+      "q2": 3.5,
+      "q3": 3.5
+     },
+     "passed": true,
+     "hired": true,
+     "result": 4.0
+    },
+    {
+     "id": "C059",
+     "score": 3.166667,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "50+",
+     "criteria": {
+      "q1": 2.5,
+      "q2": 3.0,
+      "q3": 4.0
+     },
+     "passed": true,
+     "hired": true,
+     "result": 3.0
+    },
+    {
+     "id": "C061",
+     "score": 3.666667,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "30-49",
+     "criteria": {
+      "q1": 4.0,
+      "q2": 4.5,
+      "q3": 2.5
+     },
+     "passed": true,
+     "hired": true,
+     "result": 4.0
+    },
+    {
+     "id": "C062",
+     "score": 3.666667,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "50+",
+     "criteria": {
+      "q1": 3.5,
+      "q2": 3.5,
+      "q3": 4.0
+     },
+     "passed": true,
+     "hired": true,
+     "result": 3.0
+    },
+    {
+     "id": "C063",
+     "score": 3.666667,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "Under 30",
+     "criteria": {
+      "q1": 3.5,
+      "q2": 3.5,
+      "q3": 4.0
+     },
+     "passed": true,
+     "hired": true,
+     "result": 3.0
+    },
+    {
+     "id": "C064",
+     "score": 3.333333,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "30-49",
+     "criteria": {
+      "q1": 3.5,
+      "q2": 3.0,
+      "q3": 3.5
+     },
+     "passed": true,
+     "hired": true,
+     "result": 4.0
+    },
+    {
+     "id": "C066",
+     "score": 3.333333,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "Under 30",
+     "criteria": {
+      "q1": 3.5,
+      "q2": 3.5,
+      "q3": 3.0
+     },
+     "passed": true,
+     "hired": true,
+     "result": 3.0
+    },
+    {
+     "id": "C067",
+     "score": 3.333333,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "30-49",
+     "criteria": {
+      "q1": 4.0,
+      "q2": 3.0,
+      "q3": 3.0
+     },
+     "passed": true,
+     "hired": true,
+     "result": 4.0
+    },
+    {
+     "id": "C068",
+     "score": 3.333333,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "50+",
+     "criteria": {
+      "q1": 3.5,
+      "q2": 3.5,
+      "q3": 3.0
+     },
+     "passed": true,
+     "hired": true,
+     "result": 4.0
+    },
+    {
+     "id": "C069",
+     "score": 3.5,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "Under 30",
+     "criteria": {
+      "q1": 3.5,
+      "q2": 4.0,
+      "q3": 3.0
+     },
+     "passed": true,
+     "hired": true,
+     "result": 3.0
+    },
+    {
+     "id": "C074",
+     "score": 3.333333,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "50+",
+     "criteria": {
+      "q1": 3.5,
+      "q2": 3.0,
+      "q3": 3.5
+     },
+     "passed": true,
+     "hired": true,
+     "result": 5.0
+    },
+    {
+     "id": "C076",
+     "score": 4.166667,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "30-49",
+     "criteria": {
+      "q1": 4.0,
+      "q2": 5.0,
+      "q3": 3.5
+     },
+     "passed": true,
+     "hired": true,
+     "result": 4.0
+    },
+    {
+     "id": "C079",
+     "score": 3.333333,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "30-49",
+     "criteria": {
+      "q1": 4.5,
+      "q2": 3.0,
+      "q3": 2.5
+     },
+     "passed": true,
+     "hired": true,
+     "result": 4.0
+    },
+    {
+     "id": "C084",
+     "score": 3.333333,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "Under 30",
+     "criteria": {
+      "q1": 3.5,
+      "q2": 3.0,
+      "q3": 3.5
+     },
+     "passed": true,
+     "hired": true,
+     "result": 4.0
+    },
+    {
+     "id": "C085",
+     "score": 3.5,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "30-49",
+     "criteria": {
+      "q1": 2.5,
+      "q2": 4.5,
+      "q3": 3.5
+     },
+     "passed": true,
+     "hired": true,
+     "result": 4.0
+    },
+    {
+     "id": "C087",
+     "score": 4.0,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "Under 30",
+     "criteria": {
+      "q1": 4.5,
+      "q2": 3.0,
+      "q3": 4.5
+     },
+     "passed": true,
+     "hired": true,
+     "result": 4.0
+    },
+    {
+     "id": "C088",
+     "score": 3.5,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "30-49",
+     "criteria": {
+      "q1": 4.0,
+      "q2": 3.5,
+      "q3": 3.0
+     },
+     "passed": true,
+     "hired": true,
+     "result": 4.0
+    },
+    {
+     "id": "C089",
+     "score": 3.833333,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "50+",
+     "criteria": {
+      "q1": 4.0,
+      "q2": 4.0,
+      "q3": 3.5
+     },
+     "passed": true,
+     "hired": true,
+     "result": 3.0
+    },
+    {
+     "id": "C090",
+     "score": 3.666667,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "Under 30",
+     "criteria": {
+      "q1": 2.0,
+      "q2": 5.0,
+      "q3": 4.0
+     },
+     "passed": true,
+     "hired": true,
+     "result": 4.0
+    },
+    {
+     "id": "C092",
+     "score": 3.5,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "50+",
+     "criteria": {
+      "q1": 3.5,
+      "q2": 3.0,
+      "q3": 4.0
+     },
+     "passed": true,
+     "hired": true,
+     "result": 4.0
+    },
+    {
+     "id": "C094",
+     "score": 3.5,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "30-49",
+     "criteria": {
+      "q1": 3.0,
+      "q2": 3.5,
+      "q3": 4.0
+     },
+     "passed": true,
+     "hired": true,
+     "result": 4.0
+    },
+    {
+     "id": "C100",
+     "score": 4.0,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "30-49",
+     "criteria": {
+      "q1": 3.0,
+      "q2": 4.5,
+      "q3": 4.5
+     },
+     "passed": true,
+     "hired": true,
+     "result": 4.0
+    },
+    {
+     "id": "C102",
+     "score": 3.166667,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "Under 30",
+     "criteria": {
+      "q1": 3.0,
+      "q2": 3.5,
+      "q3": 3.0
+     },
+     "passed": true,
+     "hired": true,
+     "result": 2.0
+    },
+    {
+     "id": "C103",
+     "score": 3.333333,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "30-49",
+     "criteria": {
+      "q1": 3.5,
+      "q2": 4.0,
+      "q3": 2.5
+     },
+     "passed": true,
+     "hired": true,
+     "result": 3.0
+    },
+    {
+     "id": "C104",
+     "score": 3.5,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "50+",
+     "criteria": {
+      "q1": 4.0,
+      "q2": 3.5,
+      "q3": 3.0
+     },
+     "passed": true,
+     "hired": true,
+     "result": 4.0
+    },
+    {
+     "id": "C105",
+     "score": 3.333333,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "Under 30",
+     "criteria": {
+      "q1": 3.5,
+      "q2": 3.0,
+      "q3": 3.5
+     },
+     "passed": true,
+     "hired": true,
+     "result": 3.0
+    },
+    {
+     "id": "C107",
+     "score": 3.166667,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "50+",
+     "criteria": {
+      "q1": 3.5,
+      "q2": 3.0,
+      "q3": 3.0
+     },
+     "passed": true,
+     "hired": true,
+     "result": 3.0
+    },
+    {
+     "id": "C109",
+     "score": 3.666667,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "30-49",
+     "criteria": {
+      "q1": 3.5,
+      "q2": 3.5,
+      "q3": 4.0
+     },
+     "passed": true,
+     "hired": true,
+     "result": 4.0
+    },
+    {
+     "id": "C110",
+     "score": 3.333333,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "50+",
+     "criteria": {
+      "q1": 4.0,
+      "q2": 3.5,
+      "q3": 2.5
+     },
+     "passed": true,
+     "hired": true,
+     "result": 4.0
+    },
+    {
+     "id": "C112",
+     "score": 3.166667,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "30-49",
+     "criteria": {
+      "q1": 4.5,
+      "q2": 2.5,
+      "q3": 2.5
+     },
+     "passed": true,
+     "hired": true,
+     "result": 3.0
+    },
+    {
+     "id": "C113",
+     "score": 4.0,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "50+",
+     "criteria": {
+      "q1": 4.5,
+      "q2": 3.5,
+      "q3": 4.0
+     },
+     "passed": true,
+     "hired": true,
+     "result": 4.0
+    },
+    {
+     "id": "C115",
+     "score": 4.0,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "30-49",
+     "criteria": {
+      "q1": 4.5,
+      "q2": 4.5,
+      "q3": 3.0
+     },
+     "passed": true,
+     "hired": true,
+     "result": 4.0
+    },
+    {
+     "id": "C116",
+     "score": 3.833333,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "50+",
+     "criteria": {
+      "q1": 4.0,
+      "q2": 3.5,
+      "q3": 4.0
+     },
+     "passed": true,
+     "hired": true,
+     "result": 3.0
+    },
+    {
+     "id": "C118",
+     "score": 4.0,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "30-49",
+     "criteria": {
+      "q1": 4.5,
+      "q2": 3.5,
+      "q3": 4.0
+     },
+     "passed": true,
+     "hired": true,
+     "result": 5.0
+    }
+   ],
+   "sheets": [
+    {
+     "candidate": "C000",
+     "score": 2.0,
+     "method": ""
+    },
+    {
+     "candidate": "C000",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C001",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C001",
+     "score": 2.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C002",
+     "score": 2.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C002",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C003",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C003",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C004",
+     "score": 2.0,
+     "method": ""
+    },
+    {
+     "candidate": "C004",
+     "score": 2.0,
+     "method": ""
+    },
+    {
+     "candidate": "C005",
+     "score": 2.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C005",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C006",
+     "score": 1.6666666666666667,
+     "method": ""
+    },
+    {
+     "candidate": "C006",
+     "score": 1.6666666666666667,
+     "method": ""
+    },
+    {
+     "candidate": "C007",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C007",
+     "score": 2.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C008",
+     "score": 4.333333333333333,
+     "method": ""
+    },
+    {
+     "candidate": "C008",
+     "score": 3.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C009",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C009",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C010",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C010",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C011",
+     "score": 2.0,
+     "method": ""
+    },
+    {
+     "candidate": "C011",
+     "score": 1.6666666666666667,
+     "method": ""
+    },
+    {
+     "candidate": "C012",
+     "score": 2.0,
+     "method": ""
+    },
+    {
+     "candidate": "C012",
+     "score": 2.0,
+     "method": ""
+    },
+    {
+     "candidate": "C013",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C013",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C014",
+     "score": 2.0,
+     "method": ""
+    },
+    {
+     "candidate": "C014",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C015",
+     "score": 4.0,
+     "method": ""
+    },
+    {
+     "candidate": "C015",
+     "score": 4.0,
+     "method": ""
+    },
+    {
+     "candidate": "C016",
+     "score": 2.0,
+     "method": ""
+    },
+    {
+     "candidate": "C016",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C017",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C017",
+     "score": 2.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C018",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C018",
+     "score": 3.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C019",
+     "score": 4.333333333333333,
+     "method": ""
+    },
+    {
+     "candidate": "C019",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C020",
+     "score": 3.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C020",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C021",
+     "score": 4.0,
+     "method": ""
+    },
+    {
+     "candidate": "C021",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C022",
+     "score": 3.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C022",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C023",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C023",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C024",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C024",
+     "score": 2.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C025",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C025",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C026",
+     "score": 4.0,
+     "method": ""
+    },
+    {
+     "candidate": "C026",
+     "score": 3.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C027",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C027",
+     "score": 4.0,
+     "method": ""
+    },
+    {
+     "candidate": "C028",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C028",
+     "score": 2.0,
+     "method": ""
+    },
+    {
+     "candidate": "C029",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C029",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C030",
+     "score": 4.666666666666667,
+     "method": ""
+    },
+    {
+     "candidate": "C030",
+     "score": 4.333333333333333,
+     "method": ""
+    },
+    {
+     "candidate": "C031",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C031",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C032",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C032",
+     "score": 2.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C033",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C033",
+     "score": 3.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C034",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C034",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C035",
+     "score": 2.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C035",
+     "score": 1.6666666666666667,
+     "method": ""
+    },
+    {
+     "candidate": "C036",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C036",
+     "score": 3.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C037",
+     "score": 3.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C037",
+     "score": 3.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C038",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C038",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C039",
+     "score": 4.333333333333333,
+     "method": ""
+    },
+    {
+     "candidate": "C039",
+     "score": 4.0,
+     "method": ""
+    },
+    {
+     "candidate": "C040",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C040",
+     "score": 2.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C041",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C041",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C042",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C042",
+     "score": 2.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C043",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C043",
+     "score": 3.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C044",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C044",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C045",
+     "score": 1.6666666666666667,
+     "method": ""
+    },
+    {
+     "candidate": "C045",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C046",
+     "score": 4.333333333333333,
+     "method": ""
+    },
+    {
+     "candidate": "C046",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C047",
+     "score": 2.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C047",
+     "score": 2.0,
+     "method": ""
+    },
+    {
+     "candidate": "C048",
+     "score": 4.0,
+     "method": ""
+    },
+    {
+     "candidate": "C048",
+     "score": 4.0,
+     "method": ""
+    },
+    {
+     "candidate": "C049",
+     "score": 1.6666666666666667,
+     "method": ""
+    },
+    {
+     "candidate": "C049",
+     "score": 1.3333333333333333,
+     "method": ""
+    },
+    {
+     "candidate": "C050",
+     "score": 2.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C050",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C051",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C051",
+     "score": 2.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C052",
+     "score": 2.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C052",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C053",
+     "score": 4.0,
+     "method": ""
+    },
+    {
+     "candidate": "C053",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C054",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C054",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C055",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C055",
+     "score": 3.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C056",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C056",
+     "score": 2.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C057",
+     "score": 2.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C057",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C058",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C058",
+     "score": 3.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C059",
+     "score": 3.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C059",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C060",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C060",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C061",
+     "score": 3.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C061",
+     "score": 3.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C062",
+     "score": 3.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C062",
+     "score": 3.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C063",
+     "score": 4.333333333333333,
+     "method": ""
+    },
+    {
+     "candidate": "C063",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C064",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C064",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C065",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C065",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C066",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C066",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C067",
+     "score": 2.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C067",
+     "score": 4.333333333333333,
+     "method": ""
+    },
+    {
+     "candidate": "C068",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C068",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C069",
+     "score": 3.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C069",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C070",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C070",
+     "score": 2.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C071",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C071",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C072",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C072",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C073",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C073",
+     "score": 1.3333333333333333,
+     "method": ""
+    },
+    {
+     "candidate": "C074",
+     "score": 3.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C074",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C075",
+     "score": 1.6666666666666667,
+     "method": ""
+    },
+    {
+     "candidate": "C075",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C076",
+     "score": 4.333333333333333,
+     "method": ""
+    },
+    {
+     "candidate": "C076",
+     "score": 4.0,
+     "method": ""
+    },
+    {
+     "candidate": "C077",
+     "score": 2.0,
+     "method": ""
+    },
+    {
+     "candidate": "C077",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C078",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C078",
+     "score": 1.6666666666666667,
+     "method": ""
+    },
+    {
+     "candidate": "C079",
+     "score": 4.0,
+     "method": ""
+    },
+    {
+     "candidate": "C079",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C080",
+     "score": 2.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C080",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C081",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C081",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C082",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C082",
+     "score": 2.0,
+     "method": ""
+    },
+    {
+     "candidate": "C083",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C083",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C084",
+     "score": 3.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C084",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C085",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C085",
+     "score": 3.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C086",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C086",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C087",
+     "score": 3.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C087",
+     "score": 4.333333333333333,
+     "method": ""
+    },
+    {
+     "candidate": "C088",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C088",
+     "score": 3.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C089",
+     "score": 4.333333333333333,
+     "method": ""
+    },
+    {
+     "candidate": "C089",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C090",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C090",
+     "score": 4.0,
+     "method": ""
+    },
+    {
+     "candidate": "C091",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C091",
+     "score": 2.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C092",
+     "score": 4.0,
+     "method": ""
+    },
+    {
+     "candidate": "C092",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C093",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C093",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C094",
+     "score": 3.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C094",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C095",
+     "score": 2.0,
+     "method": ""
+    },
+    {
+     "candidate": "C095",
+     "score": 1.3333333333333333,
+     "method": ""
+    },
+    {
+     "candidate": "C096",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C096",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C097",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C097",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C098",
+     "score": 1.6666666666666667,
+     "method": ""
+    },
+    {
+     "candidate": "C098",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C099",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C099",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C100",
+     "score": 4.0,
+     "method": ""
+    },
+    {
+     "candidate": "C100",
+     "score": 4.0,
+     "method": ""
+    },
+    {
+     "candidate": "C101",
+     "score": 1.3333333333333333,
+     "method": ""
+    },
+    {
+     "candidate": "C101",
+     "score": 2.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C102",
+     "score": 3.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C102",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C103",
+     "score": 3.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C103",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C104",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C104",
+     "score": 3.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C105",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C105",
+     "score": 3.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C106",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C106",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C107",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C107",
+     "score": 3.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C108",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C108",
+     "score": 2.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C109",
+     "score": 4.0,
+     "method": ""
+    },
+    {
+     "candidate": "C109",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C110",
+     "score": 4.0,
+     "method": ""
+    },
+    {
+     "candidate": "C110",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C111",
+     "score": 1.6666666666666667,
+     "method": ""
+    },
+    {
+     "candidate": "C111",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C112",
+     "score": 3.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C112",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C113",
+     "score": 4.0,
+     "method": ""
+    },
+    {
+     "candidate": "C113",
+     "score": 4.0,
+     "method": ""
+    },
+    {
+     "candidate": "C114",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C114",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C115",
+     "score": 4.0,
+     "method": ""
+    },
+    {
+     "candidate": "C115",
+     "score": 4.0,
+     "method": ""
+    },
+    {
+     "candidate": "C116",
+     "score": 3.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C116",
+     "score": 4.0,
+     "method": ""
+    },
+    {
+     "candidate": "C117",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C117",
+     "score": 2.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C118",
+     "score": 4.0,
+     "method": ""
+    },
+    {
+     "candidate": "C118",
+     "score": 4.0,
+     "method": ""
+    },
+    {
+     "candidate": "C119",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C119",
+     "score": 2.6666666666666665,
+     "method": ""
+    }
+   ],
+   "criteria": [
+    "q1",
+    "q2",
+    "q3"
+   ],
+   "expected": {
+    "methods": {
+     "": {
+      "validity": {
+       "scored": 60,
+       "hires": 60,
+       "naive": 0.39898452613,
+       "u": null,
+       "link": 0.39898452613,
+       "lo": 0.161412890893,
+       "hi": 0.592846725081,
+       "p": 0.00142589807837,
+       "zbar": null,
+       "verdict": "yes"
+      },
+      "within": {
+       "department": {
+        "scored": 60,
+        "hires": 60,
+        "naive": 0.389720735079,
+        "u": null,
+        "link": 0.389720735079,
+        "lo": 0.148454281376,
+        "hi": 0.587200104315,
+        "p": 0.00207581757352,
+        "zbar": null,
+        "verdict": "yes"
+       },
+       "level": {
+        "scored": 60,
+        "hires": 60,
+        "naive": 0.39898452613,
+        "u": null,
+        "link": 0.39898452613,
+        "lo": 0.161412890893,
+        "hi": 0.592846725081,
+        "p": 0.00142589807837,
+        "zbar": null,
+        "verdict": "yes"
+       }
+      },
+      "criteria": [
+       {
+        "name": "q1",
+        "scored": 60,
+        "hires": 60,
+        "link": 0.226723422763,
+        "lo": -0.0683535123465,
+        "hi": 0.521800357872,
+        "p": 0.132081199301,
+        "mean": 3.63333333333,
+        "p_adjusted": 0.264162398602,
+        "verdict": "unsure"
+       },
+       {
+        "name": "q2",
+        "scored": 60,
+        "hires": 60,
+        "link": 0.195942938086,
+        "lo": -0.0214517508597,
+        "hi": 0.413337627033,
+        "p": 0.0773016827688,
+        "mean": 3.48333333333,
+        "p_adjusted": 0.231905048307,
+        "verdict": "unsure"
+       },
+       {
+        "name": "q3",
+        "scored": 60,
+        "hires": 60,
+        "link": 0.193351868853,
+        "lo": -0.107761582405,
+        "hi": 0.49446532011,
+        "p": 0.20819727912,
+        "mean": 3.54166666667,
+        "p_adjusted": 0.264162398602,
+        "verdict": "unsure"
+       }
+      ],
+      "good": 4.0,
+      "thirds": [
+       {
+        "part": "low",
+        "from": 3.0,
+        "to": 3.166667,
+        "hires": 7,
+        "good": 2,
+        "share": 0.285714285714,
+        "lo": 0.0822189240041,
+        "hi": 0.641065548167
+       },
+       {
+        "part": "middle",
+        "from": 3.333333,
+        "to": 3.5,
+        "hires": 31,
+        "good": 21,
+        "share": 0.677419354839,
+        "lo": 0.501410093081,
+        "hi": 0.814305734336
+       },
+       {
+        "part": "high",
+        "from": 3.666667,
+        "to": 4.5,
+        "hires": 22,
+        "good": 15,
+        "share": 0.681818181818,
+        "lo": 0.47318597741,
+        "hi": 0.836394068186
+       }
+      ],
+      "agreement": {
+       "candidates": 120,
+       "one": 0.461572066028,
+       "mean": 0.631610410128,
+       "apart": 0.572222222222,
+       "k": 2.0
+      },
+      "worth": null
+     }
+    },
+    "difference": null,
+    "passing": [
+     {
+      "column": "gender",
+      "group": "F",
+      "seen": 29,
+      "passed": 29,
+      "rate": 1.0,
+      "top": true,
+      "ratio": 1.0,
+      "p": null,
+      "p_adjusted": null,
+      "verdict": "top"
+     },
+     {
+      "column": "gender",
+      "group": "M",
+      "seen": 31,
+      "passed": 31,
+      "rate": 1.0,
+      "top": false,
+      "ratio": 1.0,
+      "p": 1.0,
+      "p_adjusted": 1.0,
+      "verdict": "none"
+     },
+     {
+      "column": "age_band",
+      "group": "30-49",
+      "seen": 23,
+      "passed": 23,
+      "rate": 1.0,
+      "top": true,
+      "ratio": 1.0,
+      "p": null,
+      "p_adjusted": null,
+      "verdict": "top"
+     },
+     {
+      "column": "age_band",
+      "group": "50+",
+      "seen": 18,
+      "passed": 18,
+      "rate": 1.0,
+      "top": false,
+      "ratio": 1.0,
+      "p": 1.0,
+      "p_adjusted": 1.0,
+      "verdict": "none"
+     },
+     {
+      "column": "age_band",
+      "group": "Under 30",
+      "seen": 19,
+      "passed": 19,
+      "rate": 1.0,
+      "top": false,
+      "ratio": 1.0,
+      "p": 1.0,
+      "p_adjusted": 1.0,
+      "verdict": "none"
+     }
+    ],
+    "alike": [
+     {
+      "column": "gender",
+      "group": "F",
+      "against": "M",
+      "hires": 29,
+      "gap": null,
+      "p_gap": null,
+      "slope": null,
+      "p_slope": null,
+      "verdict": "few"
+     },
+     {
+      "column": "age_band",
+      "group": "50+",
+      "against": "30-49",
+      "hires": 18,
+      "gap": null,
+      "p_gap": null,
+      "slope": null,
+      "p_slope": null,
+      "verdict": "few"
+     },
+     {
+      "column": "age_band",
+      "group": "Under 30",
+      "against": "30-49",
+      "hires": 19,
+      "gap": null,
+      "p_gap": null,
+      "slope": null,
+      "p_slope": null,
+      "verdict": "few"
+     }
+    ]
+   }
+  },
+  {
+   "name": "too few",
+   "people": [
+    {
+     "id": "C000",
+     "score": 3.666667,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "Under 30",
+     "criteria": {
+      "q1": 4.5,
+      "q2": 3.0,
+      "q3": 3.5
+     },
+     "passed": true,
+     "hired": true,
+     "result": 4.0
+    },
+    {
+     "id": "C001",
+     "score": 3.666667,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "30-49",
+     "criteria": {
+      "q1": 3.5,
+      "q2": 3.5,
+      "q3": 4.0
+     },
+     "passed": true,
+     "hired": true,
+     "result": 4.0
+    },
+    {
+     "id": "C002",
+     "score": 3.5,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "50+",
+     "criteria": {
+      "q1": 3.5,
+      "q2": 4.0,
+      "q3": 3.0
+     },
+     "passed": true,
+     "hired": true,
+     "result": 2.0
+    },
+    {
+     "id": "C003",
+     "score": 2.166667,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "Under 30",
+     "criteria": {
+      "q1": 2.0,
+      "q2": 3.0,
+      "q3": 1.5
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C004",
+     "score": 4.0,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "30-49",
+     "criteria": {
+      "q1": 4.0,
+      "q2": 3.5,
+      "q3": 4.5
+     },
+     "passed": true,
+     "hired": true,
+     "result": 4.0
+    },
+    {
+     "id": "C005",
+     "score": 3.0,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "50+",
+     "criteria": {
+      "q1": 3.0,
+      "q2": 2.0,
+      "q3": 4.0
+     },
+     "passed": true,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C006",
+     "score": 3.166667,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "Under 30",
+     "criteria": {
+      "q1": 3.0,
+      "q2": 3.0,
+      "q3": 3.5
+     },
+     "passed": true,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C007",
+     "score": 2.0,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "30-49",
+     "criteria": {
+      "q1": 2.5,
+      "q2": 2.0,
+      "q3": 1.5
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C008",
+     "score": 3.0,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "50+",
+     "criteria": {
+      "q1": 3.5,
+      "q2": 2.5,
+      "q3": 3.0
+     },
+     "passed": true,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C009",
+     "score": 3.333333,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "Under 30",
+     "criteria": {
+      "q1": 3.5,
+      "q2": 4.0,
+      "q3": 2.5
+     },
+     "passed": true,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C010",
+     "score": 2.333333,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "30-49",
+     "criteria": {
+      "q1": 2.0,
+      "q2": 2.5,
+      "q3": 2.5
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C011",
+     "score": 2.666667,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "50+",
+     "criteria": {
+      "q1": 2.0,
+      "q2": 4.0,
+      "q3": 2.0
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C012",
+     "score": 2.666667,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "Under 30",
+     "criteria": {
+      "q1": 2.5,
+      "q2": 2.5,
+      "q3": 3.0
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C013",
+     "score": 3.333333,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "30-49",
+     "criteria": {
+      "q1": 2.5,
+      "q2": 4.0,
+      "q3": 3.5
+     },
+     "passed": true,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C014",
+     "score": 2.833333,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "50+",
+     "criteria": {
+      "q1": 3.0,
+      "q2": 3.5,
+      "q3": 2.0
+     },
+     "passed": true,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C015",
+     "score": 1.166667,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "Under 30",
+     "criteria": {
+      "q1": 1.5,
+      "q2": 1.0,
+      "q3": 1.0
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C016",
+     "score": 3.833333,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "30-49",
+     "criteria": {
+      "q1": 4.5,
+      "q2": 3.5,
+      "q3": 3.5
+     },
+     "passed": true,
+     "hired": true,
+     "result": 4.0
+    },
+    {
+     "id": "C017",
+     "score": 2.833333,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "50+",
+     "criteria": {
+      "q1": 3.0,
+      "q2": 3.0,
+      "q3": 2.5
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C018",
+     "score": 2.166667,
+     "method": "",
+     "department": "A",
+     "level": "L1",
+     "gender": "F",
+     "age_band": "Under 30",
+     "criteria": {
+      "q1": 2.0,
+      "q2": 2.0,
+      "q3": 2.5
+     },
+     "passed": false,
+     "hired": false,
+     "result": null
+    },
+    {
+     "id": "C019",
+     "score": 3.666667,
+     "method": "",
+     "department": "B",
+     "level": "L1",
+     "gender": "M",
+     "age_band": "30-49",
+     "criteria": {
+      "q1": 3.5,
+      "q2": 3.0,
+      "q3": 4.5
+     },
+     "passed": true,
+     "hired": true,
+     "result": 4.0
+    }
+   ],
+   "sheets": [
+    {
+     "candidate": "C000",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C000",
+     "score": 4.333333333333333,
+     "method": ""
+    },
+    {
+     "candidate": "C001",
+     "score": 4.0,
+     "method": ""
+    },
+    {
+     "candidate": "C001",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C002",
+     "score": 4.0,
+     "method": ""
+    },
+    {
+     "candidate": "C002",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C003",
+     "score": 2.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C003",
+     "score": 2.0,
+     "method": ""
+    },
+    {
+     "candidate": "C004",
+     "score": 4.0,
+     "method": ""
+    },
+    {
+     "candidate": "C004",
+     "score": 4.0,
+     "method": ""
+    },
+    {
+     "candidate": "C005",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C005",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C006",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C006",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C007",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C007",
+     "score": 1.3333333333333333,
+     "method": ""
+    },
+    {
+     "candidate": "C008",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C008",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C009",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C009",
+     "score": 3.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C010",
+     "score": 2.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C010",
+     "score": 2.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C011",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C011",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C012",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C012",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C013",
+     "score": 3.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C013",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C014",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C014",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C015",
+     "score": 1.3333333333333333,
+     "method": ""
+    },
+    {
+     "candidate": "C015",
+     "score": 1.0,
+     "method": ""
+    },
+    {
+     "candidate": "C016",
+     "score": 4.333333333333333,
+     "method": ""
+    },
+    {
+     "candidate": "C016",
+     "score": 3.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C017",
+     "score": 3.0,
+     "method": ""
+    },
+    {
+     "candidate": "C017",
+     "score": 2.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C018",
+     "score": 2.0,
+     "method": ""
+    },
+    {
+     "candidate": "C018",
+     "score": 2.3333333333333335,
+     "method": ""
+    },
+    {
+     "candidate": "C019",
+     "score": 3.6666666666666665,
+     "method": ""
+    },
+    {
+     "candidate": "C019",
+     "score": 3.6666666666666665,
+     "method": ""
+    }
+   ],
+   "criteria": [
+    "q1",
+    "q2",
+    "q3"
+   ],
+   "expected": {
+    "methods": {
+     "": {
+      "validity": {
+       "scored": 20,
+       "hires": 6,
+       "naive": null,
+       "u": null,
+       "link": null,
+       "lo": null,
+       "hi": null,
+       "p": null,
+       "zbar": null,
+       "verdict": "few"
+      },
+      "within": {
+       "department": {
+        "scored": 20,
+        "hires": 6,
+        "naive": null,
+        "u": null,
+        "link": null,
+        "lo": null,
+        "hi": null,
+        "p": null,
+        "zbar": null,
+        "verdict": "few"
+       },
+       "level": {
+        "scored": 20,
+        "hires": 6,
+        "naive": null,
+        "u": null,
+        "link": null,
+        "lo": null,
+        "hi": null,
+        "p": null,
+        "zbar": null,
+        "verdict": "few"
+       }
+      },
+      "criteria": [
+       {
+        "name": "q1",
+        "scored": 20,
+        "hires": 6,
+        "link": null,
+        "lo": null,
+        "hi": null,
+        "p": null,
+        "mean": 2.975,
+        "p_adjusted": null,
+        "verdict": "few"
+       },
+       {
+        "name": "q2",
+        "scored": 20,
+        "hires": 6,
+        "link": null,
+        "lo": null,
+        "hi": null,
+        "p": null,
+        "mean": 2.975,
+        "p_adjusted": null,
+        "verdict": "few"
+       },
+       {
+        "name": "q3",
+        "scored": 20,
+        "hires": 6,
+        "link": null,
+        "lo": null,
+        "hi": null,
+        "p": null,
+        "mean": 2.9,
+        "p_adjusted": null,
+        "verdict": "few"
+       }
+      ],
+      "good": 4.0,
+      "thirds": [],
+      "agreement": {
+       "candidates": 20,
+       "one": 0.664498141264,
+       "mean": 0.798436627582,
+       "apart": 0.5,
+       "k": 2.0
+      },
+      "worth": null
+     }
+    },
+    "difference": null,
+    "passing": [
+     {
+      "column": "gender",
+      "group": "F",
+      "seen": 10,
+      "passed": 7,
+      "rate": 0.7,
+      "top": true,
+      "ratio": 1.0,
+      "p": null,
+      "p_adjusted": null,
+      "verdict": "top"
+     },
+     {
+      "column": "gender",
+      "group": "M",
+      "seen": 10,
+      "passed": 5,
+      "rate": 0.5,
+      "top": false,
+      "ratio": 0.714285714286,
+      "p": 0.649916646821,
+      "p_adjusted": 0.649916646821,
+      "verdict": "watch"
+     }
+    ],
+    "alike": [
+     {
+      "column": "gender",
+      "group": "M",
+      "against": "F",
+      "hires": 2,
+      "gap": null,
+      "p_gap": null,
+      "slope": null,
+      "p_slope": null,
+      "verdict": "few"
+     },
+     {
+      "column": "age_band",
+      "group": "50+",
+      "against": "30-49",
+      "hires": 1,
+      "gap": null,
+      "p_gap": null,
+      "slope": null,
+      "p_slope": null,
+      "verdict": "few"
+     },
+     {
+      "column": "age_band",
+      "group": "Under 30",
+      "against": "30-49",
+      "hires": 1,
+      "gap": null,
+      "p_gap": null,
+      "slope": null,
+      "p_slope": null,
+      "verdict": "few"
+     }
+    ]
+   }
+  }
+ ],
+ "needed": [
+  [
+   0.19,
+   null,
+   216
+  ],
+  [
+   0.19,
+   0.55,
+   699
+  ],
+  [
+   0.19,
+   1.0,
+   216
+  ],
+  [
+   0.3,
+   null,
+   85
+  ],
+  [
+   0.3,
+   0.55,
+   268
+  ],
+  [
+   0.3,
+   1.0,
+   85
+  ],
+  [
+   0.42,
+   null,
+   43
+  ],
+  [
+   0.42,
+   0.55,
+   127
+  ],
+  [
+   0.42,
+   1.0,
+   43
+  ]
+ ],
+ "needed_two": [
+  [
+   0.42,
+   0.19,
+   null,
+   244
+  ],
+  [
+   0.42,
+   0.19,
+   0.55,
+   744
+  ]
+ ],
+ "stayed": [
+  [
+   "2025-01-01",
+   null,
+   "2025-12-31",
+   null
+  ],
+  [
+   "2025-01-01",
+   null,
+   "2026-01-01",
+   1
+  ],
+  [
+   "2025-01-01",
+   "2025-06-01",
+   "2025-07-01",
+   null
+  ],
+  [
+   "2025-01-01",
+   "2026-01-01",
+   "2026-06-01",
+   1
+  ],
+  [
+   "2025-01-01",
+   "2025-12-31",
+   "2026-06-01",
+   0
+  ],
+  [
+   "2025-01-01",
+   "2024-12-01",
+   "2026-06-01",
+   null
+  ],
+  [
+   "2025-01-01",
+   "2025-09-01",
+   "2025-08-01",
+   null
+  ],
+  [
+   null,
+   null,
+   "2026-01-01",
+   null
+  ]
+ ]
+}

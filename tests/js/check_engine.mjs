@@ -1,7 +1,7 @@
-// Recomputes with web/engine.js every case src/tool_reference.py computed, and fails at the first difference.
+// Recomputes with web/funnel/engine.js every case src/tool_reference.py computed, and fails at the first difference.
 // Each case goes through the tool's own column matching and parsing, from data/applications.csv.
 import { readFileSync } from "node:fs";
-import { analyse, canonicalRow, FIELDS } from "../../web/engine.js";
+import { analyse, canonicalRow, FIELDS } from "../../web/funnel/engine.js";
 import { parseCsv, matchColumns, applyMapping } from "../../web/design/table.js";
 
 const root = new URL("../../", import.meta.url);

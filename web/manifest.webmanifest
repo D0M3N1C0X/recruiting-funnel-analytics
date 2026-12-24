@@ -1,0 +1,11 @@
+{
+  "name": "Interview check",
+  "short_name": "Interview check",
+  "description": "Whether a company's own interviews pick the people who go on to do the job well, without uploading the files.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#faf5f4",
+  "theme_color": "#d7261e",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}

@@ -76,7 +76,7 @@ const it = {
   rule3: "Troppo poche: meno di dieci candidature da una parte. Continua e riguarda più avanti.",
   rule4: "La pagina vede solo il file. Un canale può rendere perché lo usi per i ruoli più adatti a te; il test non lo vede, tu sì.",
   download: "Scarica i risultati (Excel)", print: "Stampa",
-  foot: "I calcoli sono verificati contro un gemello Python a ogni modifica, come il resto di <a href=\"https://github.com/D0M3N1C0X/recruiting-funnel-analytics\">recruiting-funnel-analytics</a>. Per le aziende: <a href=\"./\">l'analisi del funnel da un export ATS</a>. Realizzato da Domenico Perroni.",
+  foot: "I calcoli sono verificati contro un gemello Python a ogni modifica, come il resto di <a href=\"https://github.com/D0M3N1C0X/recruiting-funnel-analytics\">recruiting-funnel-analytics</a>. Per le aziende: <a href=\"funnel/\">l'analisi del funnel da un export ATS</a>. Realizzato da Domenico Perroni.",
   xFunnel: "Funnel", xSummary: "Sintesi", fileOut: "funnel-ricerca-lavoro", pValue: "p", pAdj: "p, corretto",
 };
 // The static English text is in the HTML itself.
