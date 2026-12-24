@@ -62,6 +62,15 @@ and placed on the distribution of T among people who clear the bar. Nothing in a
 Women and men apply in different proportions by department, and career breaks are three times as common among women:
 composition that a careless analysis could mistake for treatment.
 
+## The scorecards of the Interview check
+
+`interview_cards.csv` and `hire_results.csv` are the example of the [Interview check](../web/), written by
+[src/build_interview_sample.py](../src/build_interview_sample.py). They hold the same interview scores, one row per
+interviewer: for a structured interview, five marks from 1 to 5 whose average is exactly the score in
+`interview_scores.csv`; for the others, one overall mark. The five criteria do not say equally much: problem solving and
+role knowledge are built to carry more of the later performance, communication less, and motivation close to nothing.
+The page should find the first ones and see no link for motivation.
+
 ## The synthetic job search
 
 `job_search_sample.csv` is the example for the job-search funnel page. Each application is drawn a channel, a

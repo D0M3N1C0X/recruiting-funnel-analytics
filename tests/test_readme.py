@@ -37,6 +37,7 @@ def test_readme_figures_match_the_report():
     assert f"{100 * st.loc['Interview', 'pass_rate']:.1f}%" in readme
     apps = pd.read_csv(C.ATS)
     derived = {"3.12", "3.13", "3.14",                   # Python versions
+               "30,000",                                  # the invented companies, tested in test_interview_check.py
                "4,000",                                   # the organisation's size, as hr-people-analytics states it
                f"{len(apps) - (apps['outcome'] == 'Hired').sum():,}"}      # candidates who were not hired
     data_readme = (C.ROOT / "data" / "README.md").read_text(encoding="utf-8")

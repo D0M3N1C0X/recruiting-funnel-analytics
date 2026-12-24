@@ -7,7 +7,8 @@ lost, whether selection is fair at every stage, whether the interview picks peop
 channels bring people who stay, at what cost.**
 
 [Report](https://d0m3n1c0x.github.io/recruiting-funnel-analytics/) ·
-[Funnel check for your own ATS export](https://d0m3n1c0x.github.io/recruiting-funnel-analytics/tool/) ·
+[Interview check for your own interviews](https://d0m3n1c0x.github.io/recruiting-funnel-analytics/tool/) ·
+[Funnel check for your own ATS export](https://d0m3n1c0x.github.io/recruiting-funnel-analytics/tool/funnel/) ·
 [Job-search funnel, for candidates](https://d0m3n1c0x.github.io/recruiting-funnel-analytics/tool/job-search.html) ·
 [Excel model](https://d0m3n1c0x.github.io/recruiting-funnel-analytics/recruiting_funnel.xlsx) ·
 [One-page brief (PDF)](deliverables/brief.pdf)
@@ -66,6 +67,28 @@ analysis should *not* make.
    four-fifths rule alone, 50.5%); and how many years of hiring each channel needs before it can be judged on
    retention.
 
+## Check your own interviews
+
+[The Interview check](https://d0m3n1c0x.github.io/recruiting-funnel-analytics/tool/) asks the fourth question about any company, from its own
+files: the interview scores, one row per scorecard, and how the people it hired turned out. English and Italian, Excel or
+CSV, nothing to install, and the files stay in the browser.
+
+| Section | What it answers |
+|---|---|
+| Data | Which column is which, what a good result means here (a performance rating, or still being there after a year), and what is wrong with the files |
+| Answer | Does the score say who will do well? A sentence, the link with its margin, corrected for having seen only the people hired; whether it holds within the same department or level; two types of interview compared |
+| Criteria | Which criteria on the scorecard carry the score, and whether two interviewers see the same person |
+| Fairness | Who gets through the interview, and whether the same score means the same thing for women and men and by age |
+| Value | What the interview is worth against what it costs, as a range, with the break-even |
+| Next interviews | A guide in Word, with questions and examples of weak and strong answers, and an Excel sheet the page reads back a year later; how many hires an answer takes |
+| Documents | A two-page note for management, the workbook, a printed page |
+
+It says "it is not possible to tell yet" when that is the answer, which with a few dozen hires is most of the time. On
+30,000 invented companies ([reports/interview_trials.csv](reports/interview_trials.csv)) its margin held the true link
+about 95 times in 100, and it said yes with no link at all in fewer than 3 cases in 100. It judges the way of
+interviewing: it gives no score to a candidate, names no interviewer, and must not be used to choose a person. The staff
+list that the portfolio's other HR tools keep on the device can supply the start and leaving dates.
+
 ## For the people who will use it
 
 | If you are | Start with |
@@ -113,9 +136,10 @@ in the other 17 comparisons. [src/job_search.py](src/job_search.py) is the refer
 
 | | What | Checked by |
 |---|---|---|
-| Python | The pipeline: `python src/run_all.py` rebuilds the data, the report, the workbook and the tool's test cases, byte for byte. The interview validity study lives here only, checked by closed-form and simulation tests | CI on Python 3.12, 3.13 and 3.14: rebuilding must change nothing |
+| Python | The pipeline: `python src/run_all.py` rebuilds the data, the report, the workbook and the tool's test cases, byte for byte. The interview validity study is checked by closed-form and simulation tests | CI on Python 3.12, 3.13 and 3.14: rebuilding must change nothing |
 | Excel | [recruiting_funnel.xlsx](deliverables/recruiting_funnel.xlsx): the ATS export on one sheet, every result a live formula on it (`COUNTIFS`, `NORM.S.DIST`, Holm with `RANK` and `MAXIFS`) | LibreOffice recalculates it in CI and 138 results are reconciled with Python |
-| Browser | [The funnel check](web/): load your own ATS export (CSV or Excel); it is read in the page and sent nowhere | Node recomputes five slices of the data and compares 1,690 values with Python |
+| Browser | [The funnel check](web/funnel/): load your own ATS export (CSV or Excel); it is read in the page and sent nowhere | Node recomputes five slices of the data and compares 1,690 values with Python |
+| Browser | [The Interview check](web/): [src/interview_check.py](src/interview_check.py) is the reference, [web/interview.js](web/interview.js) its twin | Node reads the example files as the page does and compares 940 values; a real browser runs the page from start to end |
 
 ## Run it
 
@@ -123,7 +147,8 @@ in the other 17 comparisons. [src/job_search.py](src/job_search.py) is the refer
 pip install -r requirements-dev.txt
 python src/run_all.py      # data/, reports/, deliverables/, tests/fixtures/
 pytest -q
-node tests/js/check_engine.mjs
+node tests/js/check_engine.mjs && node tests/js/check_interview.mjs
+python tools/build_site.py && npm ci && npm run test:e2e      # the pages, in a real browser
 ```
 
 Python 3.12 or newer. The inputs from the rest of the portfolio are copied into `data/source/` and pinned by SHA-256:

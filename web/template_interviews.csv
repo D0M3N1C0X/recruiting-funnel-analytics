@@ -1,0 +1,4 @@
+candidate,requisition,interview type,interviewer,department,role,level,gender,age,problem solving,knowledge of the job,working with others,outcome,employee ID
+C001,R1,Structured,I1,Sales,Account manager,L3,F,34,4,3,5,Hired,E100
+C001,R1,Structured,I2,Sales,Account manager,L3,F,34,4,4,4,Hired,E100
+C002,R1,Structured,I1,Sales,Account manager,L3,M,41,2,3,3,Rejected,

@@ -224,7 +224,34 @@ Section 6 of the report puts the first two questions to Eurostat's published sta
 
 None of it feeds the synthetic ATS or changes a number in sections 1-5.
 
-## 9. What changes on real data
+## 9. The Interview check ([src/interview_check.py](../src/interview_check.py))
+
+The page at `/tool/` asks section 6's question about a company's own interviews. The page's arithmetic is a twin of the
+Python, compared on every change.
+
+| Choice | Why | Alternative rejected |
+|---|---|---|
+| Fisher's interval on the hires, then carried through Case II | The page must give a margin, not only a figure; on invented companies it holds the true link 94 to 96 times in 100 from 20 to 400 hires | A bootstrap: slower in a browser and no better at these sizes |
+| Four answers: yes, no, reversed, cannot tell. "No" only when the whole interval lies below 0.10 | A small file rarely shows a link. "Not significant" read as "useless" would make companies drop interviews that work | A single significance flag |
+| No correction when only hires have a score | The spread of everyone interviewed is not known, and the page says so instead of assuming one | A default ratio from the literature |
+| Each criterion corrected for selection on the overall score (Case III), with an influence-function interval and Holm's adjustment | Among hires, someone weak on one criterion was strong on the others, so good criteria look useless or harmful. A plain correlation called sound criteria "reversed" in our trials | The correlation among hires |
+| Links repeated within department, role, level and country | Raters and jobs differ; a link that comes only from those differences is not the interview's | One pooled figure |
+| Agreement between interviewers as a one-way intraclass correlation, overall only | It says whether the score depends on who asks. Naming interviewers would turn a check of the method into a judgement of people | A table by interviewer |
+| Fair to each group: four-fifths and Fisher's exact test at the interview, then Cleary's regression with at least 30 hires per group; a group under 2% of candidates is never the yardstick | The largest rate often belongs to a handful of people | The highest rate, whoever has it |
+| "Still here after a year" counts only people who joined at least a year before the last day of the file | Counting recent leavers but not recent stayers would make it look as if more people leave | Every leaver |
+| Value from the scores of the people actually hired, as a range from 20% to 40% of pay | Nobody measures the worth of performance in euro; the range and the break-even say more than a point | One figure at 40% |
+
+How often it finds a link that is there, from [reports/interview_trials.csv](../reports/interview_trials.csv): with a true
+link of 0.42, 19% of the time with 20 hires, 35% with 40, 62% with 80, 87% with 150 and nearly always with 400. With no link it
+says yes in at most 3% of cases. This is why the page's usual answer to a small company is that it cannot tell yet.
+
+**Limits.** The correction assumes the link is a straight line and that people were hired mainly on the interview score;
+when they were hired on something the file does not show, it is approximate. A rating by the person who also held the
+interview inflates the link. It speaks only of people who reached the interview. It has been tried on invented companies
+and not yet on a real one's files. Loading real scorecards is a use of personal data: use codes, and follow the
+retention rules that apply to candidates.
+
+## 10. What changes on real data
 
 | Here | On a real ATS |
 |---|---|

@@ -44,10 +44,36 @@ jobs:
         run: pytest -q
       - name: The browser tool's JavaScript reproduces Python
         run: node tests/js/check_engine.mjs
+      - name: The Interview check's JavaScript reproduces Python
+        run: node tests/js/check_interview.mjs
       - name: The browser tool reads files as Excel saves them
         run: node tests/js/check_table.mjs
       - name: The job-search page's JavaScript reproduces Python
         run: node tests/js/check_job_search.mjs
+
+  browser:
+    # The pages in a real browser, on the site as it is published and on invented files.
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v7
+        with:
+          node-version: "24"
+          cache: npm
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - run: python3 tools/build_site.py
+      - run: npm run test:e2e
+      - uses: actions/upload-artifact@v7
+        if: failure()
+        with:
+          name: playwright-test-results
+          path: test-results/
+          if-no-files-found: ignore
+          retention-days: 7
 
   workbook:
     # The whole analysis, recalculated by a real spreadsheet engine and checked against Python.

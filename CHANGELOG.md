@@ -5,6 +5,16 @@ that moves a published number says so here.
 
 ## [Unreleased]
 
+Added, without changing any published number:
+
+- **The Interview check**, at [/tool/](https://d0m3n1c0x.github.io/recruiting-funnel-analytics/tool/): a company loads its own interview scores and how its hires turned out, and reads whether the interviews
+  pick the people who do the job well, which criteria carry the score, whether it treats groups alike, what it is worth,
+  and what to change. It writes the interview guide, the sheet to collect the next scores and a note for management. The
+  arithmetic is in [src/interview_check.py](src/interview_check.py), tried on 30,000 invented companies.
+- **The funnel check moved** from `/tool/` to [/tool/funnel/](https://d0m3n1c0x.github.io/recruiting-funnel-analytics/tool/funnel/), otherwise unchanged. The job-search page stays where it was.
+- `data/interview_cards.csv` and `data/hire_results.csv`: the interview study's scores written as scorecards, for the
+  example. Their averages are the scores already published.
+
 Fixed, without changing any published number:
 
 - **The browser tools read files as Excel saves them**: a CSV in Excel's own encoding kept its accents broken, and a tab-separated

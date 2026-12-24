@@ -11,7 +11,7 @@ worthless. The method behind every number is in [methodology.md](methodology.md)
 |---|---|---|---|
 | 1 | Request the ATS export for the quarter, plus the three previous ones | TA operations | [ATS data request](../templates/en/ats-data-request.md) sent to the ATS admin or vendor |
 | 2 | Map the ATS statuses to the six stages; check the export against the hires in the HR system | People analytics | A mapping table kept with the review record, and the count of hires that do not reconcile (target: zero) |
-| 2 | Run the screen: [the browser tool](https://d0m3n1c0x.github.io/recruiting-funnel-analytics/tool/), the Excel model or the Python pipeline | People analytics | The verdict table, the power reading for each comparison |
+| 2 | Run the screen: [the browser tool](https://d0m3n1c0x.github.io/recruiting-funnel-analytics/tool/funnel/), the Excel model or the Python pipeline | People analytics | The verdict table, the power reading for each comparison |
 | 3 | Read the results with the TA lead, using the decision table below | HRBP + TA lead | A decision for every row that is not "No gap" |
 | 3 | Complete the [quarterly review record](../templates/en/quarterly-review-record.md) and file it | HRBP | Signed record, retained with the previous quarters |
 | 4 | Act: recalibrate, investigate, or keep watching; brief workers' representatives where the process uses an automated tool | TA lead; HR director for anything reported to the vendor or the representatives | Actions with owners and dates in the record |
@@ -43,7 +43,7 @@ cycle that gives most of the year's hires a first performance rating:
 | Step | Owner | Output |
 |---|---|---|
 | Export the interview score of **every** candidate interviewed, with its format, from the ATS; join the hires' first rating from the HR system | People analytics | One file: candidate, requisition, format, score, and for hires the rating |
-| Run the validity study ([methodology, section 6](methodology.md)): hires-only and corrected validity, by format; Cleary's test by group | People analytics | The validity table, with intervals, and the groups too small to test |
+| Run the validity study with [the Interview check](https://d0m3n1c0x.github.io/recruiting-funnel-analytics/tool/) or the Python ([methodology, sections 6 and 9](methodology.md)): hires-only and corrected validity, by format; Cleary's test by group | People analytics | The validity table, with intervals, and the groups too small to test |
 | Read it with the TA lead. If the corrected validity of a format is near zero, or the interval of the gain over the other format sits below break-even, review its guide; if one line does not fit a group, review the anchors with someone from that group's roles | TA lead + HRBP | A decision per format, recorded with the quarterly review |
 
 Two things to refuse. A correlation on hires only is not the interview's validity, and reporting it will kill a good
