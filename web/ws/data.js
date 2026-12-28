@@ -28,7 +28,7 @@ function put(kind, f, roles) {
 export async function load(kind, file, quiet) {
   const { t } = A;
   try {
-    const table = await readTable(file, { fields: KNOWN[kind] });
+    const table = await readTable(file, { fields: KNOWN[kind], loose: true });
     if (!table.rows.length) throw new Error(t("eEmpty"));
     if (!quiet && A.S.sample) A.reset();
     put(kind, { name: file.name, headers: table.headers, rows: table.rows }, guessColumns(table, KNOWN[kind]));

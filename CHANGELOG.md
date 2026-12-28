@@ -5,6 +5,13 @@ that moves a published number says so here.
 
 ## [Unreleased]
 
+Fixed:
+
+- **Files are read by the same code in every HR tool** ([design/](https://github.com/D0M3N1C0X/d0m3n1c0x.github.io/tree/main/design)): figures, dates, women and men, countries. CI
+  checks that the copy here is the original.
+- Dates as Excel's day number, with the month in words or packed (`20260301`) are read; they counted as missing.
+- A CSV with a quotation mark never closed swallowed the rows after it; it is now refused, with the line.
+
 Added, without changing any published number:
 
 - **The Interview check**, at [/tool/](https://d0m3n1c0x.github.io/recruiting-funnel-analytics/tool/): a company loads its own interview scores and how its hires turned out, and reads whether the interviews

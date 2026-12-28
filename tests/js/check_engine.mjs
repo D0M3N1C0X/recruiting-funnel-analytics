@@ -24,8 +24,8 @@ function compare(a, b, path) {
   }
 }
 
-const { headers, rows: raw } = parseCsv(readFileSync(new URL(V.source, root), "utf8"));
-const { mapping, missing } = matchColumns(headers, FIELDS);
+const { headers, rows: raw } = parseCsv(readFileSync(new URL(V.source, root), "utf8"), undefined, { loose: true });
+const { mapping, missing } = matchColumns(headers, FIELDS, undefined, { loose: true });
 if (missing.length) { console.error("columns not matched:", missing); process.exit(1); }
 const parsed = applyMapping(raw, mapping).map((r, i) => {
   const x = canonicalRow(r);

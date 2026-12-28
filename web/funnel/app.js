@@ -95,12 +95,12 @@ function message(id, text) { const el = $(id); el.textContent = text || ""; el.c
 async function load(file) {
   message("errore", "");
   let read;
-  try { read = await readTable(file, { fields: FIELDS }); } catch (err) { message("errore", i18n.t("errRead", { msg: err.message })); return; }
+  try { read = await readTable(file, { fields: FIELDS, loose: true }); } catch (err) { message("errore", i18n.t("errRead", { msg: err.message })); return; }
   if (!read.rows.length) { message("errore", i18n.t("errEmpty")); return; }
   table = read;
   $("file-name").textContent = file.name;
   $("drop").classList.add("is-done");
-  mapping = matchColumns(table.headers, FIELDS, savedMapping("funnel", table.headers)).mapping;
+  mapping = matchColumns(table.headers, FIELDS, savedMapping("funnel", table.headers), { loose: true }).mapping;
   drawMapping();
   $("colonne").style.display = "block";
   $("risultati").style.display = "none";
@@ -126,7 +126,7 @@ function run() {
   message("errore", ""); message("avviso", "");
   const missing = FIELDS.filter((f) => f.required && !mapping[f.key]).map((f) => i18n.t(`f_${f.key}`));
   if (missing.length) { message("avviso", i18n.t("errMissing", { cols: missing.join(", ") })); return; }
-  rememberMapping("funnel", table.headers, mapping);
+  rememberMapping("funnel", table.headers, mapping, { device: true });
   const used = Object.fromEntries(Object.entries(mapping).filter(([, h]) => h));
   const rows = [], bad = [];
   applyMapping(table.rows, used).forEach((raw, i) => {
