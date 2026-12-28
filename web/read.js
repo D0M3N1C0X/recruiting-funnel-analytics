@@ -1,6 +1,7 @@
 // From the company's files to the candidates that interview.js reads: which column is which, what a mark, a date or a
 // "yes" looks like, one candidate out of several scorecards, and the hires joined to how they turned out.
 import { matchColumns, normalise } from "./design/table.js";
+import { dates } from "./design/values.js";
 import { genders } from "./shelf/shelf.js";
 import { mean, stayed } from "./interview.js";
 
@@ -43,23 +44,13 @@ const PASSED = /^(1|y|yes|true|si|sì|ok|pass|passed|hired?|advanced?|moved on|p
 const REJECTED = /^(0|n|no|false|ko|reject(ed)?|fail(ed)?|not (passed|hired|selected|suitable)|negative|scartat[oa]|respint[oa]|non (idone[oa]|superato|prosegue|assunt[oa]|selezionat[oa]|ammess[oa])|negativo|esclus[oa]|nie|nein)$/i;
 const ASIDE = /^(withdrew|withdrawn|ritirat[oa]|rinuncia|no show|pending|in corso|on hold|in attesa)$/i;
 
-export function dates(values) {
-  const EU = /^(\d{1,2})[/.-](\d{1,2})[/.-](\d{4}|\d{2})\b/, parts = values.map((v) => text(v).match(EU)).filter(Boolean);
-  const monthFirst = parts.some((p) => +p[2] > 12) && !parts.some((p) => +p[1] > 12);
-  return (v) => {
-    const iso = text(v).match(/^(\d{4})-(\d{1,2})-(\d{1,2})/), eu = text(v).match(EU);
-    if (!iso && !eu) return null;
-    const [y, m, d] = iso ? [+iso[1], +iso[2], +iso[3]] : [+eu[3] < 100 ? 2000 + +eu[3] : +eu[3], ...(monthFirst ? [+eu[1], +eu[2]] : [+eu[2], +eu[1]])];
-    const at = new Date(Date.UTC(y, m - 1, d));
-    return at.getUTCMonth() === m - 1 && at.getUTCDate() === d && y < 2090 ? at.toISOString().slice(0, 10) : null;
-  };
-}
+const days = (cells) => { const read = dates(cells); return (v) => read(v) ?? null; };
 const BANDS = ["Under 30", "30-49", "50+"];
 const band = (v) => { const n = mark(v); return n !== null && n >= 14 && n < 100 ? BANDS[n < 30 ? 0 : n < 50 ? 1 : 2] : text(v); };
 
 // ---- the columns --------------------------------------------------------------------------------------------------------
 const NOT_A_MARK = /(^|_)(id|code|codice|cod|number|numero|nr|n|date|data|year|anno|month|mese|age|eta|salary|ral|stipendio|pay|hours|ore|minutes|minuti|duration|durata|phone|telefono|cap|zip|row|riga)(_|$)/;
-export function guessColumns(file, fields) { return matchColumns(file.headers, fields).mapping; }
+export function guessColumns(file, fields) { return matchColumns(file.headers, fields, undefined, { loose: true }).mapping; }
 // The columns that look like marks and are not already something else: the criteria on the scorecard.
 export function findCriteria(file, roles) {
   const used = new Set(Object.values(roles).filter(Boolean));
@@ -94,7 +85,7 @@ export function read(S) {
   });
   // how the hires turned out: from their own file, or from the same rows
   const own = S.results, rm = own ? S.roles.results : m, source = own ? own.rows : rows, table = new Map();
-  const start = dates(rm.start ? source.map((r) => r[rm.start]) : []), left = dates(rm.left ? source.map((r) => r[rm.left]) : []);
+  const start = days(rm.start ? source.map((r) => r[rm.start]) : []), left = days(rm.left ? source.map((r) => r[rm.left]) : []);
   const words = new Map(Object.entries(S.words || {}).filter(([, v]) => v !== "" && v !== null).map(([w, v]) => [w, Number(v)]));
   const turn = S.best1 ? -1 : 1;
   const resultOf = (r) => {
@@ -131,7 +122,7 @@ export function read(S) {
     if (hired && found && found.rating === null && found.left) note.left_unrated++;
     if (hired && own && !row) note.unmatched++;
     people.push({ id, score: scores.length ? r6(mean(scores)) : null, method: first(g, m.method), hired, passed, criteria: Object.fromEntries(names.map((n) => [n, marks[n].length ? mean(marks[n]) : null])),
-      ...Object.fromEntries(WITHIN.map((c) => [c, first(g, m[c])])), gender: isWho ? isWho(first(g, m.gender)) : "", age: m.age ? band(first(g, m.age)) : "",
+      ...Object.fromEntries(WITHIN.map((c) => [c, first(g, m[c])])), gender: isWho ? isWho(first(g, m.gender)) || "" : "", age: m.age ? band(first(g, m.age)) : "",
       start: found ? found.start : null, rating: found ? found.rating : null, stay: found ? found.stay : null, result: found ? found[S.outcome === "stay" ? "stay" : "rating"] : null });
   }
   note.byHire = !m.decision;
@@ -143,6 +134,6 @@ export function read(S) {
 export function lastDay(S) {
   const f = S.results || S.cards, m = S.results ? S.roles.results : S.roles.cards, now = new Date().toISOString().slice(0, 10);
   let last = "";
-  for (const h of [m.start, m.left].filter(Boolean)) { const xs = f.rows.map((r) => r[h]), at = dates(xs); for (const x of xs) { const d = at(x); if (d && d <= now && d > last) last = d; } }
+  for (const h of [m.start, m.left].filter(Boolean)) { const xs = f.rows.map((r) => r[h]), at = days(xs); for (const x of xs) { const d = at(x); if (d && d <= now && d > last) last = d; } }
   return last;
 }

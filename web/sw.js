@@ -3,7 +3,7 @@
 const CACHE = "interview-check-tool", SCOPE = new URL(self.registration.scope);
 const FILES = ["./", "index.html", "app.css", "app.js", "interview.js", "read.js", "kit.js", "text.js", "charts.js", "docx.js", "workfile.js",
   "ws/data.js", "ws/answer.js", "ws/criteria.js", "ws/fairness.js", "ws/value.js", "ws/guide.js", "ws/documents.js",
-  "shelf/peek.js", "shelf/shelf.js", "shelf/strip.js", "shelf/shelf.css", "design/strumenti.css", "design/i18n.js", "design/table.js", "design/xlsx.js",
+  "shelf/peek.js", "shelf/shelf.js", "shelf/strip.js", "shelf/shelf.css", "design/strumenti.css", "design/i18n.js", "design/table.js", "design/values.js", "design/docx.js", "design/workfile.js", "design/xlsx.js",
   "sample_interview_cards.csv", "sample_hire_results.csv", "template_interviews.csv", "template_results.csv",
   "fonts/cabin-latin-wght-normal.woff2", "fonts/cabin-latin-ext-wght-normal.woff2", "icon.svg", "manifest.webmanifest"];
 self.addEventListener("install", (e) => {
